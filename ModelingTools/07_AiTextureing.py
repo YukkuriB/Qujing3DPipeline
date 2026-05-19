@@ -2974,8 +2974,10 @@ except Exception as e:
             ("Normal (法线)", "_N", "normal_file"),
             ("Albedo/Color (颜色)", "_A", "albedo_file"),
             ("Metallic (金属度)", "_M", "metallic_file"),
+            ("Roughness (粗糙度)", "_R", "roughness_file"),
             ("Specular (高光)", "_S", "specular_file"),
             ("AO (环境光遮蔽)", "_AO", "ao_file"),
+            ("Emission (自发光)", "_E", "emission_file"),
         ]
 
         # 存储选择结果
@@ -3043,8 +3045,10 @@ except Exception as e:
                     "normal_file": "_N",
                     "albedo_file": "_A",
                     "metallic_file": "_M",
+                    "roughness_file": "_R",
                     "specular_file": "_S",
-                    "ao_file": "_AO"
+                    "ao_file": "_AO",
+                    "emission_file": "_E"
                 }
 
                 suffix = suffix_map.get(key, "")

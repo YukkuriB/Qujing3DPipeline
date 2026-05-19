@@ -423,6 +423,25 @@ class AssetManager:
         if folder:
             self.base_path_var.set(folder)
     
+    def _makedirs_with_gitkeep(self, path, base_path=None):
+        """创建目录并在所有新建的目录中放置 .gitkeep"""
+        os.makedirs(path, exist_ok=True)
+        # 从 base_path 到 path 之间的每一层都确保有 .gitkeep
+        if base_path:
+            rel = os.path.relpath(path, base_path)
+            parts = rel.split(os.sep)
+            current = base_path
+            for part in parts:
+                current = os.path.join(current, part)
+                if os.path.isdir(current):
+                    gitkeep = os.path.join(current, ".gitkeep")
+                    if not os.path.exists(gitkeep):
+                        open(gitkeep, 'a').close()
+        else:
+            gitkeep = os.path.join(path, ".gitkeep")
+            if not os.path.exists(gitkeep):
+                open(gitkeep, 'a').close()
+
     def create_asset_structure(self):
         """创建资产文件夹结构"""
         try:
@@ -444,12 +463,12 @@ class AssetManager:
                 full_path = os.path.join(base_path, type_folder, asset_folder)
 
             # 创建主文件夹
-            os.makedirs(full_path, exist_ok=True)
+            self._makedirs_with_gitkeep(full_path, base_path)
 
             # 创建子文件夹结构
             for folder in self.config["folder_structure"]:
                 subfolder_path = os.path.join(full_path, folder)
-                os.makedirs(subfolder_path, exist_ok=True)
+                self._makedirs_with_gitkeep(subfolder_path, base_path)
 
             # 记录操作历史
             self.add_history("创建资产结构", full_path)
