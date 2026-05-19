@@ -1,0 +1,128 @@
+{
+  "api_key": "sk-u8S7D8UGK7kzu1zxFavVLK6V1LRgpOrl2HHV72zllxaJH6eo",
+  "api_base_url": "https://api.sydney-ai.com/v1",
+  "model_name": "gemini-3-pro-image-preview",
+  "description": "给右下角这个光滑的猫耳朵做那种塑料的毛，就像是手办上常出现的用塑料模拟的猫耳朵毛的效果。",
+  "selected_tags": [],
+  "size": "1024x1024",
+  "tags_list": [
+    "风格化",
+    "可爱",
+    "圆润",
+    "octane渲染",
+    "材质对比",
+    "分开摆放互不重合",
+    "四格摆放",
+    "白底",
+    "黑底",
+    "纯白底",
+    "中国风",
+    "单个",
+    "极简",
+    "游戏资产",
+    "没有任何面部",
+    "没有脸",
+    "中国风表面细节",
+    "中国风浮雕",
+    "细节丰富",
+    "Zbrush雕刻高模",
+    "3D render, Zbrush, Masterpiece",
+    "game-ready model",
+    "intricate details, ornate decorations, weathered surface, \nstorytelling elements, lived-in look, asymmetrical details,\nunexpected embellishments, hand-crafted feel, artisan touch,\nsubtle variations, organic imperfections, narrative details",
+    "high-poly sculpt, ZBrush style, highly detailed mesh,\nsculpted details, micro details, surface detail,\nhigh-resolution geometry, dense topology",
+    "tripleA Game Asset sculpt, ArtStation",
+    "摄影棚摄影，高清摄影，高质量图像，高质量打光，大师级摄影，高光，材质细节丰富",
+    "根据草图完成高质量资产设计图\n{\n  \"style_description\": {\n    \"art_style\": \"stylized low-poly 3D game assets\",\n    \"rendering\": {\n      \"type\": \"hand-painted texture style\",\n      \"shading\": \"soft ambient lighting with subtle gradients\",\n      \"finish\": \"matte with slight weathering\"\n    },\n    \"geometry\": {\n      \"polygon_count\": \"low to medium poly\",\n      \"shape_language\": \"faceted, angular surfaces with organic rounded forms\",\n      \"silhouette\": \"chunky, readable shapes\"\n    },\n    \"color_palette\": {\n      \"base_colors\": \"desaturated earth tones\",\n      \"accent_colors\": \"muted greens, purples, magentas, teals\",\n      \"contrast\": \"two-tone color schemes with base stone color and accent color\",\n      \"saturation\": \"low to medium\"\n    },\n    \"texture_details\": {\n      \"primary_material\": \"weathered stone or ancient carved material\",\n      \"pattern_style\": \"tribal, geometric, or organic carved patterns\",\n      \"pattern_application\": \"embedded into surface, not overlaid\",\n      \"wear\": \"subtle cracks, chips, and erosion\"\n    },\n    \"composition\": {\n      \"object_type\": \"stackable totems, statues, and decorative props\",\n      \"structure\": \"tiered or segmented vertical arrangements\",\n      \"scale_variation\": \"multiple size variants of similar objects\"\n    },\n    \"presentation\": {\n      \"background\": \"neutral gray gradient\",\n      \"layout\": \"lineup or turnaround view\",\n      \"lighting\": \"studio setup with soft shadows\"\n    },\n    \"theme\": {\n      \"aesthetic\": \"ancient mystical artifacts\",\n      \"cultural_inspiration\": \"fantasy game environment props\",\n      \"purpose\": \"background decoration or collectible items\"\n    }\n  }\n}"
+  ],
+  "tag_groups": {
+    "风格化圆润物体": [
+      "风格化",
+      "可爱",
+      "圆润",
+      "octane渲染",
+      "材质对比",
+      "白底"
+    ],
+    "中国风单个圆润物体": [
+      "风格化",
+      "可爱",
+      "圆润",
+      "octane渲染",
+      "材质对比",
+      "白底",
+      "中国风",
+      "单个"
+    ],
+    "中国风极简物体圆润": [
+      "风格化",
+      "可爱",
+      "圆润",
+      "octane渲染",
+      "材质对比",
+      "白底",
+      "中国风",
+      "单个",
+      "极简"
+    ],
+    "风格化圆润物体，无材质对比": [
+      "风格化",
+      "可爱",
+      "圆润",
+      "octane渲染",
+      "白底"
+    ],
+    "风格化圆润物体，无脸": [
+      "风格化",
+      "可爱",
+      "圆润",
+      "octane渲染",
+      "白底",
+      "没有任何面部",
+      "没有脸"
+    ],
+    "风格化圆润物体，中国风表面细节": [
+      "风格化",
+      "可爱",
+      "圆润",
+      "octane渲染",
+      "白底",
+      "没有任何面部",
+      "没有脸",
+      "中国风表面细节"
+    ],
+    "风格化圆润物体-中国风表面浮雕": [
+      "风格化",
+      "可爱",
+      "圆润",
+      "octane渲染",
+      "白底",
+      "没有任何面部",
+      "没有脸",
+      "中国风表面细节",
+      "中国风浮雕"
+    ],
+    "风格化圆润物体-细节丰富中国风浮雕": [
+      "风格化",
+      "可爱",
+      "圆润",
+      "octane渲染",
+      "白底",
+      "没有任何面部",
+      "没有脸",
+      "中国风浮雕",
+      "细节丰富"
+    ],
+    "风格化圆润物体-ZB雕刻": [
+      "风格化",
+      "可爱",
+      "圆润",
+      "octane渲染",
+      "白底",
+      "没有任何面部",
+      "没有脸",
+      "中国风浮雕",
+      "细节丰富",
+      "Zbrush雕刻高模"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "api_key": "sk-rsiqm65aPa9Oge6HqzOXBjredO6oMK3v9FrlWX6cn3iUd9ih",
+  "api_base_url": "https://api.sydney-ai.com/v1",
+  "model_name": "gemini-3-pro-image-preview",
+  "models_list": [
+    "gemini-2.5-flash-image",
+    "gemini-2.5-flash-image-vip",
+    "gemini-3-pro-image-preview-hd",
+    "gemini-3-pro-image-preview",
+    "gemini-3-pro-image-preview-vip"
+  ],
+  "api_mode": "chat",
+  "photoshop_path": "C:/Program Files/Adobe/Adobe Photoshop 2020/Photoshop.exe"
+}

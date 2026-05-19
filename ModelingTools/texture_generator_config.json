@@ -1,0 +1,16 @@
+{
+  "api_key": "tsk_S7_s_NEdnOZoRVsogiAH-LGJjdYtIrGSoEZjRVSthmY",
+  "api_base_url": "https://api.tripo3d.ai/v2/openapi",
+  "blender_path": "",
+  "settings": {
+    "model_version": "v3.0-20250812",
+    "prompt_type": "image",
+    "text_prompt": "wood texture, high quality",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "detailed",
+    "texture_alignment": "geometry",
+    "bake": true,
+    "texture_seed": ""
+  }
+}

@@ -1,0 +1,502 @@
+[
+  {
+    "timestamp": "2026-04-30 23:24:22",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Equipment\\Hat\\TestHat"
+  },
+  {
+    "timestamp": "2026-04-30 21:35:18",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Equipment\\Hat\\TestHat"
+  },
+  {
+    "timestamp": "2026-04-24 20:46:24",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Tutorial\\ArchitecturalElements_A"
+  },
+  {
+    "timestamp": "2026-04-24 18:01:14",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Tutorial\\ArchitecturalElements_A"
+  },
+  {
+    "timestamp": "2026-04-22 21:14:53",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Tutorial\\ArchitecturalElements_A"
+  },
+  {
+    "timestamp": "2026-04-22 21:14:24",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Tutorial\\ArchitecturalElements"
+  },
+  {
+    "timestamp": "2026-04-20 20:58:59",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Tutorial\\ArchitecturalElements"
+  },
+  {
+    "timestamp": "2026-04-20 20:50:29",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Tutorial\\ArchitecturalElements"
+  },
+  {
+    "timestamp": "2026-04-16 21:12:38",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Characters\\Tutorial\\ArchitecturalElements"
+  },
+  {
+    "timestamp": "2026-04-16 18:54:58",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Tutorial\\ChineseDesserts"
+  },
+  {
+    "timestamp": "2026-04-16 13:10:11",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Tutorial\\SeabedPlants"
+  },
+  {
+    "timestamp": "2026-04-16 12:32:21",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Tutorial\\ChineseDesserts"
+  },
+  {
+    "timestamp": "2026-04-16 12:32:08",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Characters\\Tutorial\\ChineseDesserts"
+  },
+  {
+    "timestamp": "2026-04-16 11:54:15",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Tutorial\\Platform"
+  },
+  {
+    "timestamp": "2026-04-15 17:57:29",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Tutorial\\Platform"
+  },
+  {
+    "timestamp": "2026-04-15 16:18:18",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Tutorial\\Platform"
+  },
+  {
+    "timestamp": "2026-04-15 16:17:55",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Characters\\Test\\TestStone"
+  },
+  {
+    "timestamp": "2026-03-31 20:21:18",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Test\\TestDragonStatue"
+  },
+  {
+    "timestamp": "2026-03-31 18:47:39",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Test\\TestWood"
+  },
+  {
+    "timestamp": "2026-03-31 18:26:08",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Test\\TestWood"
+  },
+  {
+    "timestamp": "2026-03-31 18:18:58",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Test\\TestWood"
+  },
+  {
+    "timestamp": "2026-03-31 18:10:52",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Test\\TestWood"
+  },
+  {
+    "timestamp": "2026-03-31 18:09:47",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Characters\\Test\\TestStone"
+  },
+  {
+    "timestamp": "2026-03-31 17:54:13",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Test\\TestDragonStatue"
+  },
+  {
+    "timestamp": "2026-03-31 17:52:00",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Test\\TestDragonStatue"
+  },
+  {
+    "timestamp": "2026-03-31 17:32:57",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Test\\TestDragonStatue"
+  },
+  {
+    "timestamp": "2026-03-31 17:32:43",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\TestDragonStatue\\NormalFish"
+  },
+  {
+    "timestamp": "2026-03-31 17:15:30",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Test\\TestCannon"
+  },
+  {
+    "timestamp": "2026-03-31 17:14:39",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Test\\TestCannon"
+  },
+  {
+    "timestamp": "2026-03-31 16:54:37",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Test\\TestCannon"
+  },
+  {
+    "timestamp": "2026-03-31 16:54:01",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Test\\TestCannon"
+  },
+  {
+    "timestamp": "2026-03-31 16:28:03",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Test\\TestCannon"
+  },
+  {
+    "timestamp": "2026-03-31 14:28:59",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Test\\TestCannon"
+  },
+  {
+    "timestamp": "2026-03-24 20:59:46",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Props\\Test\\TestCannon"
+  },
+  {
+    "timestamp": "2026-03-10 15:43:10",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Characters\\Mob\\NormalFish"
+  },
+  {
+    "timestamp": "2026-03-10 15:11:30",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Characters\\Mob\\NormalFish"
+  },
+  {
+    "timestamp": "2026-03-10 15:00:57",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Characters\\Mob\\Yaoyu"
+  },
+  {
+    "timestamp": "2026-03-10 11:58:38",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Characters\\Mob\\Yaoyu"
+  },
+  {
+    "timestamp": "2026-03-05 18:30:41",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Characters\\Taotie"
+  },
+  {
+    "timestamp": "2026-01-22 22:53:38",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Bamboo\\SmallTemple"
+  },
+  {
+    "timestamp": "2026-01-22 22:01:16",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Bamboo\\StoneProps1"
+  },
+  {
+    "timestamp": "2026-01-22 17:11:14",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Bamboo\\StoneProps1"
+  },
+  {
+    "timestamp": "2026-01-15 22:08:57",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Props\\Bamboo\\Wood_Structure"
+  },
+  {
+    "timestamp": "2026-01-15 21:03:53",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Props\\Bamboo\\Wood_Structure"
+  },
+  {
+    "timestamp": "2026-01-14 22:22:21",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Bamboo\\Drone_Delivery_Locker"
+  },
+  {
+    "timestamp": "2026-01-14 20:31:00",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Characters\\NPC\\Taotie"
+  },
+  {
+    "timestamp": "2026-01-14 17:27:10",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Characters\\NPC\\Taotie"
+  },
+  {
+    "timestamp": "2026-01-14 17:27:07",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Characters\\NPC\\Taotie"
+  },
+  {
+    "timestamp": "2026-01-14 16:51:12",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Bamboo\\Drone_Delivery_Locker"
+  },
+  {
+    "timestamp": "2026-01-14 15:55:31",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Bamboo\\Electrical_Appliances_Miscellaneous"
+  },
+  {
+    "timestamp": "2026-01-14 15:37:26",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Bamboo\\Electrical_Appliances_Miscellaneous"
+  },
+  {
+    "timestamp": "2026-01-14 14:49:56",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Bamboo\\Electrical_Appliances_Miscellaneous"
+  },
+  {
+    "timestamp": "2026-01-14 14:20:55",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Bamboo\\Computer"
+  },
+  {
+    "timestamp": "2026-01-13 22:17:27",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Bamboo\\Computer"
+  },
+  {
+    "timestamp": "2026-01-13 21:45:53",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Bamboo\\Common_Cargo"
+  },
+  {
+    "timestamp": "2026-01-13 21:26:28",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Bamboo\\Common_Cargo"
+  },
+  {
+    "timestamp": "2026-01-13 20:55:02",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Bamboo\\Common_Cargo"
+  },
+  {
+    "timestamp": "2026-01-13 19:16:50",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Bamboo\\Delivery_Tricycle"
+  },
+  {
+    "timestamp": "2026-01-13 17:31:13",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Bamboo\\Delivery_Tricycle"
+  },
+  {
+    "timestamp": "2026-01-13 17:31:06",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\FX\\Bamboo\\Delivery_Tricycle"
+  },
+  {
+    "timestamp": "2026-01-13 17:17:52",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Bamboo\\Tent_Main"
+  },
+  {
+    "timestamp": "2026-01-13 17:12:48",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Bamboo\\Tent_Main"
+  },
+  {
+    "timestamp": "2026-01-13 16:16:14",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Bamboo\\Tent_Main"
+  },
+  {
+    "timestamp": "2026-01-13 16:09:16",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Environment\\Bamboo\\Tent_Main"
+  },
+  {
+    "timestamp": "2026-01-13 13:00:12",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Environment\\Bamboo\\Tent_Main"
+  },
+  {
+    "timestamp": "2025-12-17 19:46:26",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Gameplay\\Result\\Teapot"
+  },
+  {
+    "timestamp": "2025-12-17 15:09:11",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Gameplay\\Result\\Teapot"
+  },
+  {
+    "timestamp": "2025-12-12 15:53:18",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\FX\\Honglonglong\\Feilian"
+  },
+  {
+    "timestamp": "2025-12-12 15:51:35",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\FX\\Honglonglong\\Feilian"
+  },
+  {
+    "timestamp": "2025-12-12 14:18:19",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\FX\\Honglonglong\\Feilian"
+  },
+  {
+    "timestamp": "2025-12-10 21:00:46",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\FX\\Donglonglong\\FireSplitter"
+  },
+  {
+    "timestamp": "2025-12-10 20:43:07",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\FX\\Donglonglong\\FireSplitter"
+  },
+  {
+    "timestamp": "2025-12-10 14:54:15",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\FX\\Donglonglong\\Zhurong"
+  },
+  {
+    "timestamp": "2025-12-10 14:54:01",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\FX\\Donglonglong\\Zhurong"
+  },
+  {
+    "timestamp": "2025-12-10 13:47:04",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\FX\\Donglonglong\\Zhurong"
+  },
+  {
+    "timestamp": "2025-12-09 20:30:11",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\FX\\General\\Stick"
+  },
+  {
+    "timestamp": "2025-12-09 20:26:01",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\FX\\General\\Stick"
+  },
+  {
+    "timestamp": "2025-12-09 17:23:18",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\FX\\General\\Ring"
+  },
+  {
+    "timestamp": "2025-12-09 17:18:46",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\FX\\General\\Ring"
+  },
+  {
+    "timestamp": "2025-12-03 16:50:24",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Gameplay\\Battle\\DepositionPosition"
+  },
+  {
+    "timestamp": "2025-11-29 17:39:37",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Gameplay\\Battle\\DepositionPosition"
+  },
+  {
+    "timestamp": "2025-11-28 21:04:37",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Props\\Wealth\\GoldenForg"
+  },
+  {
+    "timestamp": "2025-11-28 20:34:11",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Props\\Wealth\\GoldenForg"
+  },
+  {
+    "timestamp": "2025-11-28 19:11:13",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Gameplay\\Battle\\LootStation"
+  },
+  {
+    "timestamp": "2025-11-28 19:04:34",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Gameplay\\Battle\\LootStation"
+  },
+  {
+    "timestamp": "2025-11-27 21:29:11",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Gameplay\\Battle\\LootStation"
+  },
+  {
+    "timestamp": "2025-11-27 16:58:08",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Gameplay\\Battle\\Trigger"
+  },
+  {
+    "timestamp": "2025-11-25 17:48:26",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Gameplay\\Battle\\Trigger"
+  },
+  {
+    "timestamp": "2025-11-19 17:23:56",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Props\\TV\\DaliCola"
+  },
+  {
+    "timestamp": "2025-11-19 17:12:44",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Props\\TV\\DaliHat"
+  },
+  {
+    "timestamp": "2025-11-19 17:04:49",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Props\\TV\\DaliBing"
+  },
+  {
+    "timestamp": "2025-11-19 15:53:14",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Props\\TV\\TVMicrophone"
+  },
+  {
+    "timestamp": "2025-11-19 15:41:55",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Props\\TV\\DaliCola"
+  },
+  {
+    "timestamp": "2025-11-19 15:41:44",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Props\\TV\\DaliBing"
+  },
+  {
+    "timestamp": "2025-11-19 15:31:44",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Props\\TV\\DaliNeckTie"
+  },
+  {
+    "timestamp": "2025-11-19 15:14:05",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Props\\TV\\DaliHat"
+  },
+  {
+    "timestamp": "2025-11-19 14:51:27",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Props\\TV\\TVMicrophone"
+  },
+  {
+    "timestamp": "2025-11-19 14:43:45",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Props\\TV\\TVChair"
+  },
+  {
+    "timestamp": "2025-11-19 14:27:00",
+    "operation": "导入到Unity",
+    "path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models\\LLQ\\Props\\TV\\DaliGlass"
+  },
+  {
+    "timestamp": "2025-11-19 14:07:32",
+    "operation": "创建资产结构",
+    "path": "E:\\Project\\0Temp\\Modeling\\LLQ\\Props\\TV\\DaliNeckTie"
+  }
+]

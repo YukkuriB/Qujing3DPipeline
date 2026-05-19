@@ -1,0 +1,27 @@
+{
+    "sbsbaker_path": "C:\\Program Files\\Adobe\\Adobe Substance 3D Designer\\sbsbaker.exe",
+    "output_name": "TestDragonStatue_{bakerName}",
+    "resolution_width": 12,
+    "resolution_height": 12,
+    "output_format": "png",
+    "normal_format": 1,
+    "antialiasing": 2,
+    "dilation_width": 4,
+    "apply_diffusion": true,
+    "average_normals": true,
+    "ignore_backface": true,
+    "relative_to_bbox": true,
+    "max_frontal": 0.04,
+    "max_rear": 0.04,
+    "disable_gpu": false,
+    "bake_types": {
+        "normal-from-mesh": true,
+        "ambient-occlusion-from-mesh": true,
+        "curvature-from-mesh": false,
+        "height-from-mesh": false,
+        "position-from-mesh": false,
+        "thickness-from-mesh": false,
+        "color-from-mesh": false,
+        "bent-normal-from-mesh": false
+    }
+}

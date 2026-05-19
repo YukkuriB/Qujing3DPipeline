@@ -1,0 +1,1278 @@
+[
+  {
+    "task_id": "fe40fb6f-c0b1-4bd7-bbf6-8386ace8ab27",
+    "timestamp": "2026-04-30T22:00:17.087127",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260430/fe40fb6f-c0b1-4bd7-bbf6-8386ace8ab27/tripo_convert_fe40fb6f-c0b1-4bd7-bbf6-8386ace8ab27.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MzAvZmU0MGZiNmYtYzBiMS00YmQ3LWJiZjYtODM4NmFjZThhYjI3L3RyaXBvX2NvbnZlcnRfZmU0MGZiNmYtYzBiMS00YmQ3LWJiZjYtODM4NmFjZThhYjI3LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NzU5MzYwMH19fV19&Signature=b-XDaVJdQXMCiOiyx65Z2FPZi2l9B34HxtBDLn2AHKO3hU1ptShqH6hUYo7a2LBuBbNkWY7v8fEpRxLZFUXLJpNyxbYsMnOVXJ0In-jgcP8ZzaMlCR2-BVaqs5k6vPU4MwYD64SmnYvwdgoH0ZTLHLeTzTiHpF8Vj2-Orzb22L22b43J3UPno7BPPErIHHMYbpgjVLRtc6gwcmvKP05cvAiZARs35brGd9amhECeRPmZU1KjeJldBcDzKFgM8Ux43dq5QXMCSZKQshRMBKs~ppQZb6zi2QGYQi3JDW7Vt9tCQRsSLJ2jaamG7~KWYzsruD3FUE2vEjjyXia3fDLWwA__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "TestHat",
+    "converted_format": "GLTF"
+  },
+  {
+    "task_id": "bd50f727-70dc-4f49-b432-fb52496f70a5",
+    "timestamp": "2026-04-30T21:54:12.697469",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260430/bd50f727-70dc-4f49-b432-fb52496f70a5/tripo_poly_bd50f727-70dc-4f49-b432-fb52496f70a5.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MzAvYmQ1MGY3MjctNzBkYy00ZjQ5LWI0MzItZmI1MjQ5NmY3MGE1L3RyaXBvX3BvbHlfYmQ1MGY3MjctNzBkYy00ZjQ5LWI0MzItZmI1MjQ5NmY3MGE1LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NzU5MzYwMH19fV19&Signature=VW4KI4s~dgUeegW~x77GtG2O2iDVTmcK9YTiJQ6XKnP7UxOh-93MrJ~vzQBycs85WDsEejWgjfG0B6VPXlVI2DWD7D3Di3HV9XQQXmM8hTvGT1VfkW8BWo0wSxFkWH43RpdMhgbrB2zPjfNMjwl7UOxXxosDQbp2K64hZZOm6SQlGmvRFmqvzm55q9OAI3onOVlhTI-9y6wCVAbKcfdDBysz5hzGTMCFQGzSsgLCc7psgwg5U~-ZOIo4XzabajodUpgYEk5fRF~GLUy1Q-ztwK5doUKpMkK6q84xBpizlD5C8SRgXymfPYARCkU7RLoqsYi8xLiFyLUZJ6xW~4quWg__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260430/bd50f727-70dc-4f49-b432-fb52496f70a5/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MzAvYmQ1MGY3MjctNzBkYy00ZjQ5LWI0MzItZmI1MjQ5NmY3MGE1L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3Nzc1OTM2MDB9fX1dfQ__&Signature=OFJpfh7Z4rKswey-3bsMvirx5AElryvPq5gMbK-BNzUQ9AxqFLV-SGCd5njrJaL2Xf4sZ7sD1fSoQMyRC82vwbuc1g6q1qTxJsV0lSzUvTqPj8MeDHo37-X~PRGEX-TSlaXszSf0QWTZhZsvK~8kTuOMoV2TWkaV91iW68xtX9pNiY8KGOcnxKEJYOzAfnSK6mNh2ToL69tBNO9BDR1LJK1mkVLW~ucaif3E8agkauYLsJZRWwstLJfz2E05bzbRqTocqZvzpLya7Vbc0IrVrbxMXu~QtlTUu6rx7HmZyy0kq8dADbSuywZcPoTztVpMcIMkLEDuAWY2X9Bi2ro0Pg__"
+    },
+    "type": "highpoly_to_lowpoly",
+    "mode": "lowpoly",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "TestHat"
+  },
+  {
+    "task_id": "17dcf22a-ec1c-4422-bd3d-d906d49e5f27",
+    "timestamp": "2026-04-30T21:48:20.319058",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260430/17dcf22a-ec1c-4422-bd3d-d906d49e5f27/tripo_base_model_17dcf22a-ec1c-4422-bd3d-d906d49e5f27.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MzAvMTdkY2YyMmEtZWMxYy00NDIyLWJkM2QtZDkwNmQ0OWU1ZjI3L3RyaXBvX2Jhc2VfbW9kZWxfMTdkY2YyMmEtZWMxYy00NDIyLWJkM2QtZDkwNmQ0OWU1ZjI3LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NzU5MzYwMH19fV19&Signature=cTy6FeW82h3s0ZU9k8KHe1nRzzi1eDdUWRxdFJrGfmrejkvV3a0iu27XCfySsDDSA53qpxw4HPJXcNN7HPAc-cZgqUnE2De-4OWRpVOkMMe-XdxN0zgMWfsF4lmEe2GeUPjzPgrd8qY59xEA2O8~Hd4fKnJ~uX4jzPOMP0hJ4S0TAzr1C0q79eUUwih0nXbmRSe1mUilxjMgdOGsiDsOY-ynSlkD1h-BIiQxewsMbiYVBE07HDOmNcAWNkq2H8Cj2ofz-2gRfvw5N8t84bMWhdX0n0yWhFNV6SIDvfdUVf267DqLI47wUihnKllJ63dOK6oLiWrI5cDiU932TIIO5A__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260430/17dcf22a-ec1c-4422-bd3d-d906d49e5f27/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MzAvMTdkY2YyMmEtZWMxYy00NDIyLWJkM2QtZDkwNmQ0OWU1ZjI3L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3Nzc1OTM2MDB9fX1dfQ__&Signature=ITuLQBLbwHRMwRUnpC2IBrS~cG6j5qVrK7klNQbO8r4c8IbUUOJ93UUn0G6qZVUO4hha9OZguF6Foq2FM3gpexCyUY143rM4ngbUZk7YTcCZinB5J4ugajs74fryAWwZattBAQDZ28j5NzhX9wezHEFTC9iThDHpJWZOTgNJMash51oQb-WChlMtOWUhvLtJaRzXHMA8hSAlqJnGU~3fEn5CH6GLrQmIT2HN312eeFWENOwJaOSGv~F0o5TGz43~7jAFKc~7TDzDvJdUiMdVY5FaVryR5ypV5pR5eqZemfWvNSDMcU3nI0hikuPpvQA5asW1EF4w~XABtpQAWaTjmg__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.1-20260211",
+    "project_name": "TestHat"
+  },
+  {
+    "task_id": "f5206979-26dd-46be-b2a7-6704c0a2b8de",
+    "timestamp": "2026-04-17T19:43:25.571495",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260417/f5206979-26dd-46be-b2a7-6704c0a2b8de/tripo_poly_f5206979-26dd-46be-b2a7-6704c0a2b8de.fbx?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTcvZjUyMDY5NzktMjZkZC00NmJlLWIyYTctNjcwNGMwYTJiOGRlL3RyaXBvX3BvbHlfZjUyMDY5NzktMjZkZC00NmJlLWIyYTctNjcwNGMwYTJiOGRlLmZieCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjQ3MDQwMH19fV19&Signature=KA24Qk5xEcP0RJ2DlPieXsFhs7~pPW6xHhH~o8z8SAHa918aIKozTtcodKlfTrdsvem2vCw-ooi4fMQ0u3ZsVeoW2pqutkY-h40KN4FbmMwsM92-t8To~DP5Et6xWfyBo53GC2wblAKVqtUJZX46Umb80Mgh8HzBh1oyJoTjjwVoGKYB6VCf-KUccumCXhpOfBu0TV0V67qJb~mX7NDY8yRmiSWK6PqJXvgxWV42EGy1bz8BMF3sk20uEjs~zKIYffRFJ3l79CzIu5YovxdXTOuB5Gyk4WRMl2Nlei2g84RBDXpCFAVAhfN3VtRk-wlEbtAVWVmwX1zfBk4ZHNCUhg__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260417/f5206979-26dd-46be-b2a7-6704c0a2b8de/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTcvZjUyMDY5NzktMjZkZC00NmJlLWIyYTctNjcwNGMwYTJiOGRlL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzY0NzA0MDB9fX1dfQ__&Signature=Oof58JxxDxQ76oFM3bGXuhppEqyc~5aGNyg9HYqYRtpAcno0DBPWPtoReQ6ko~FG5k6ckYXWLx4ILGMMgvzyy4OD47tUxaTrTRiMme4UKKCNJDvNJ7sA-9N79OHQY4BuihZNvlTzicLfy9NT~6GFU-4N9io2psRNsq~z~cSN18RbD7tuSh~k8bBzt-db9zrxgWTadqo--AMUebcTn90rGGuK~ox-oDKmGck8P51RmoliBfieJT-GSE6-xz-cJ5qIf3AbWaWTn96s0OZKo4nOM~BivhKX-urdwKFcO5ujvGmRTifni7F3Drig~RFb23wuH5ctZL4uBxrR8ztWjpjlgw__"
+    },
+    "type": "highpoly_to_lowpoly",
+    "mode": "lowpoly",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "ArchitecturalElements"
+  },
+  {
+    "task_id": "f204a027-4cce-40c4-9071-b5d73b2467b5",
+    "timestamp": "2026-04-17T19:35:06.292540",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260417/f204a027-4cce-40c4-9071-b5d73b2467b5/tripo_poly_f204a027-4cce-40c4-9071-b5d73b2467b5.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTcvZjIwNGEwMjctNGNjZS00MGM0LTkwNzEtYjVkNzNiMjQ2N2I1L3RyaXBvX3BvbHlfZjIwNGEwMjctNGNjZS00MGM0LTkwNzEtYjVkNzNiMjQ2N2I1LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjQ3MDQwMH19fV19&Signature=J6v9NPrp2Kqo3YnSHACdC1ace3xdabpSektHvuKm9CUhtx7cjzoT-H6N~~MUlpZLSSmbPJnTvYtLL4QAj-uuvDn5hepxcxhL4ByTjPhjZzmYXWLsNy3F7z8B7~yH56eJrAHvGDdMPgj7k-AGN2e30auuESvr4w9lTwqznnzIOEAaCDkXY~fTh9R2N0KitDgUMK7ZCHzDEGLxdTGtUod4~CX9PEjMu5mx9nqEKbqM4~ZOwwX5XxW~GTWCu7pd2QQ8QQgmGaoijco-B0EHeB~sHyPNXLL-JZAEmZkuOxNgGYCrdgDBmYX0bPLRY14TtjA2O3pCSdxI~s3KTLT18KDrYg__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260417/f204a027-4cce-40c4-9071-b5d73b2467b5/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTcvZjIwNGEwMjctNGNjZS00MGM0LTkwNzEtYjVkNzNiMjQ2N2I1L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzY0NzA0MDB9fX1dfQ__&Signature=ntGiSgM0xjsYillseO7G2LmGUUYeBPovqY0vn~OuALsgDjw~srmChi-aoJ4VgAlAAgito0PMJdel-xSA5ZwdSCqBpQvHdaJlr-zVuCY5jsuXfntPiGCUpblwCfIgcBsmX5vJsnrv~XdkiaqvqEGdjKD2NVOu7e7UQllEOjGtgoOfOj-5xqLuaDVAm0-aVqt7gt2ApxEoMoR3QThXMKrfLKn-fsFPlWrkvnsYT4Os6upNOiPY16iBtPap6vyRn4oMRPxx3BvHQzWex~WLBIGs1aRWwGynK7fX~JjqJH46YnGd3OqK1OyRKuqW3Ri7mj84-BL9Nny3Q8yTb75znumOvQ__"
+    },
+    "type": "highpoly_to_lowpoly",
+    "mode": "lowpoly",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "ArchitecturalElements"
+  },
+  {
+    "task_id": "89760c14-68cf-47c2-960e-f5d96445d176",
+    "timestamp": "2026-04-17T19:21:59.101551",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260417/89760c14-68cf-47c2-960e-f5d96445d176/tripo_poly_89760c14-68cf-47c2-960e-f5d96445d176.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTcvODk3NjBjMTQtNjhjZi00N2MyLTk2MGUtZjVkOTY0NDVkMTc2L3RyaXBvX3BvbHlfODk3NjBjMTQtNjhjZi00N2MyLTk2MGUtZjVkOTY0NDVkMTc2LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjQ3MDQwMH19fV19&Signature=c17LxCK~ou1Prbg1nh~ZQpWasOXr47u23bqlSOXJFtebWxkBPXfsSsSs2RHflxjfP1Iu64BErs9jV3ax3v7ItdA4AFzwsA~cPvobj8ieOAUBgyIf8fBScJIbNZw54rGwqO2ksySeZjRJjn6gK~k3FGqFHSC0xHg1hB0MXNNL7cFXpRz3PhJq~QmjqVSiGHeJbGfUSlSgPSx0upGcTq8ixib811gQ-Et2WzbVaJPNmFS7f11pXiFZo0dko0ZPqSf8ylGMAQh1ikxlTNu32XF1uXd0GvcHpORMpOHCA3zp1XrAtVT7IIFqNFYAlvhC~5FABgbwvOxgnsXwXohjLj0YMw__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260417/89760c14-68cf-47c2-960e-f5d96445d176/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTcvODk3NjBjMTQtNjhjZi00N2MyLTk2MGUtZjVkOTY0NDVkMTc2L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzY0NzA0MDB9fX1dfQ__&Signature=pU6RayIP4~PRVQ3UAOYFN1BDNfBEt0C~5k4EqiOh4Sodm~wtBbLJ9TchSoTqukzD7SPEoMoo0RuO1mXZBoviE9jSkXpdydX2wRUaz-ptTvB8u2LMCnbI94oJFOxrjYlPkDMTigple1c0yWxA7gbQ5YIizlFyTB14x8mkJn7TRVgKCNdLbBByd6gLfHL2RRmF4GCw5jF6CBG5RbvszgmytDXGESLU4jllNmAvt-oq30l5YiL~eKX-Xjomqn9-w73Dv-R1mDO0TSDADUirkqjR-oEtKL6kb~R1Bst0FphNYNItTVem16tegJ5JJrLe5Kjeq3BPsakUlX-GC7u43-sBUw__"
+    },
+    "type": "highpoly_to_lowpoly",
+    "mode": "lowpoly",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "ArchitecturalElements"
+  },
+  {
+    "task_id": "12f545fc-a5ba-4cb7-9624-c91767c69685",
+    "timestamp": "2026-04-17T19:16:35.394159",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260417/12f545fc-a5ba-4cb7-9624-c91767c69685/tripo_poly_12f545fc-a5ba-4cb7-9624-c91767c69685.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTcvMTJmNTQ1ZmMtYTViYS00Y2I3LTk2MjQtYzkxNzY3YzY5Njg1L3RyaXBvX3BvbHlfMTJmNTQ1ZmMtYTViYS00Y2I3LTk2MjQtYzkxNzY3YzY5Njg1LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjQ3MDQwMH19fV19&Signature=tWxhd1iFNTaVnFmkygQfWcfiaQn8lfTBM6cT69uGnYuduWdJHDuLxAcV6Ibdo~IayDpWoacZqlrrPIEHiYRxNFEr8Y0muVPgyZWBshDjm7YEU3PrXCY-WdbLAZMmlweaf2yDgkPdLVrgtKQmc-6eWj5ZUMUu6HXh0GGMleMw34EDjW3fKw4e9S8sQFeWoKkk6hiZ38mus2xn5O0O1lyfnFjcLkgGHCUv2xYoEtQLlciYoXXilBkbhoB-TKS2WYFIYaTXu39kg9e69N25wR1g60p7GXe6z9lcZDCQYN8gfj02g7k9X6rcUt581Oofnq0zSyQmRWwn-JevUp7Q3og5Pg__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260417/12f545fc-a5ba-4cb7-9624-c91767c69685/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTcvMTJmNTQ1ZmMtYTViYS00Y2I3LTk2MjQtYzkxNzY3YzY5Njg1L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzY0NzA0MDB9fX1dfQ__&Signature=rBOqT8rRw0PxVl9qvn1PtlZm45MJP3YS3-Mr3G-x2GWm5GDj-Ar47N8lv8jwIwm59ZPpJmD73eu38z-c45tB8VLsbLzN8bS6HfT5w9Bln0JNlZ6C8ow85dZWPfyA04Qu0jL14KzAOKKWc712EDrO~MWlLesPWLmwQ-3ydHfQmqL-QkzJ4p8rwhMyqnYnMh9gzvYDD9YJMU43EFLRiqb6f9QSp9FyuPR4zHjqsgEwUg26o5EGnZXxl5y53AvL4TCtGoNGm2J6hq1-~h520Jq-sGQhbf6cPlnQD3wvCGJxG21-KnFahmB5fpZxMqfwQVwZkAiaB2em1Cy6GKIEJoR0Pw__"
+    },
+    "type": "highpoly_to_lowpoly",
+    "mode": "lowpoly",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "ArchitecturalElements"
+  },
+  {
+    "task_id": "97de5166-81f8-4285-a7e8-cfc61a630c53",
+    "timestamp": "2026-04-17T19:11:26.179052",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260417/97de5166-81f8-4285-a7e8-cfc61a630c53/tripo_convert_97de5166-81f8-4285-a7e8-cfc61a630c53.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTcvOTdkZTUxNjYtODFmOC00Mjg1LWE3ZTgtY2ZjNjFhNjMwYzUzL3RyaXBvX2NvbnZlcnRfOTdkZTUxNjYtODFmOC00Mjg1LWE3ZTgtY2ZjNjFhNjMwYzUzLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjQ3MDQwMH19fV19&Signature=S1ywj97nz2BZl2VE0n7E3iucA2UyhWlErlwL1ubATPpRLclboxr9M6iqEwAKaVufSkRvwEd3QkyFIQb1O9lZxF4sD9oDWXhmR2XSK8-GyBFIHoGlV9W1P03Vjepk5ahY~~KIqvfOFNewI2m-PeCKJWUrqqnYitOt5gJWnJRFt7l1XbS76-pIyRHttrU0UM2APTxSHw8g2VJ1cYiy8VZEMm5tEgLPo1F-sai37kFOBZOhGB~L5lIt9kGs8ngb-4679ZNFfoC~kXResNzd6wXt3WzVBVmk25sJ5hCbGgFivhwk-bt4xW~XN5jYvalayYw4~M8oX1nMZARH92luMLS8PQ__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "ArchitecturalElements",
+    "converted_format": "GLTF"
+  },
+  {
+    "task_id": "d1572e3e-bcaa-4492-869e-b06e28c3a78e",
+    "timestamp": "2026-04-17T19:09:06.845526",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260417/d1572e3e-bcaa-4492-869e-b06e28c3a78e/tripo_base_model_d1572e3e-bcaa-4492-869e-b06e28c3a78e.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTcvZDE1NzJlM2UtYmNhYS00NDkyLTg2OWUtYjA2ZTI4YzNhNzhlL3RyaXBvX2Jhc2VfbW9kZWxfZDE1NzJlM2UtYmNhYS00NDkyLTg2OWUtYjA2ZTI4YzNhNzhlLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjQ3MDQwMH19fV19&Signature=WkjuHo3ZmqzwAkcKxG-WCyPMr80dpy1bjOigg0TT~D0QxuNA8hpbpCxgnkKtZnXRs9Vg7RHmqwwJyhmvl01Awqvj0TBhrGK7JRf7qJ1sgQkcKY2DkNSINOCy1JMHJveqfr8jKyyu-CGhVUMQxy~yDsl693SYaSu8ck~34gxtngeP5Bxu6Xqdjap8aiNBJxNQgS7BrabYKn6aYhheNXJkQbi3vlszkhKl7R2m1K2IplIqVNnN14Jp7sLGSs~ebTsDsexYxBbtU1O3ifMwR3ZUWcIz2xAlyxmhJSd6LLSc18VWOYDRoaDEkq5a7PqQEsjA57MVHJX6gHm8zeFl0zHNJQ__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260417/d1572e3e-bcaa-4492-869e-b06e28c3a78e/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTcvZDE1NzJlM2UtYmNhYS00NDkyLTg2OWUtYjA2ZTI4YzNhNzhlL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzY0NzA0MDB9fX1dfQ__&Signature=PAdQqcgPkyVoyITVS3cPnsDdpZcuz1cSaLFeCiXKDFHUeeob6rxfG~kDF5pAO4Y4RKnW8-bi5pAS9bAUWUW7sBbDRyRSuriHIjlQw26Fujgpf2eUlL5w2yDsEzvEyiWTPbgUhq-f9YtV3KB6uTOcjIB7zcgtdcRap9am37MtuKoenLgfkSTit8pInt3G729VcLPFw1KbaaOKTDdEzf6a9GMnSnp1I9CDJOGyFB8trNzLVUtFIx45cIV3fNVJidIltKuuw~njgJczIUwBv6UYvjjJ6z-a666qKxzXQcSLIjHUwHxa4KhNo09lYOscKWUNEikAlpHTE~n9lU35jWVeMQ__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.1-20260211",
+    "project_name": "ArchitecturalElements"
+  },
+  {
+    "task_id": "8a9a108d-48e7-4af8-9dce-522df8445e39",
+    "timestamp": "2026-04-16T17:19:31.229322",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260416/8a9a108d-48e7-4af8-9dce-522df8445e39/tripo_convert_8a9a108d-48e7-4af8-9dce-522df8445e39.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTYvOGE5YTEwOGQtNDhlNy00YWY4LTlkY2UtNTIyZGY4NDQ1ZTM5L3RyaXBvX2NvbnZlcnRfOGE5YTEwOGQtNDhlNy00YWY4LTlkY2UtNTIyZGY4NDQ1ZTM5LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjM4NDAwMH19fV19&Signature=VwysAl1jLbEyOYZ62~VG8S2Pw7d8lO3Vn29ee25MqG6ug05kvKTJTd~NmgPFnHceY9nk62prXQsNBcZgAW2RNbsu21I7bCwHlKYd-0P4CdrNIdPQYPHI2TPpJr1-6tLF6jyC7zr9Gu3nkVDGOf2FVodoQGWW9ZxXZ2JVRj9TgaB2F4qmvaL~d-iijlvedHyBgZlu2vkbh1p1LlAbUHlxsIzhlEXt0UshBDm-MbW0bAJHl5uVxOfnmHV3l8JGhAOFBPBEk3i5Rhwr39RI1caUdIX0LV1B8oQ~BffBipfqGNOm-2nCJrEJjUkRdIdQiU25SU82xFK7j5fiWqL8ln9w6g__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "ChineseDesserts",
+    "converted_format": "GLTF"
+  },
+  {
+    "task_id": "b1913d8a-547e-4bf0-a68a-91c84309dad4",
+    "timestamp": "2026-04-16T17:13:30.880396",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260416/b1913d8a-547e-4bf0-a68a-91c84309dad4/tripo_base_model_b1913d8a-547e-4bf0-a68a-91c84309dad4.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTYvYjE5MTNkOGEtNTQ3ZS00YmYwLWE2OGEtOTFjODQzMDlkYWQ0L3RyaXBvX2Jhc2VfbW9kZWxfYjE5MTNkOGEtNTQ3ZS00YmYwLWE2OGEtOTFjODQzMDlkYWQ0LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjM4NDAwMH19fV19&Signature=F1aziyx6n7l0P3~IPEsxlwb0qXsFcHTwboVgfWldmMCG3iHV1YmThXWRPhp1h6F1lVkhXPVEZSD35ula5ahXiDO0cQ~w6JI6pkwMB98GyC4d36Rx7~YUcLDR1pTWrmfL1WCdSpqC1jwOcRg0cLRJheRUb3XFnVgCpERvJqM~uHqcTfvikkMZ44Idw0pZ83H3VgWnUYx~1RODMI6UlNeeCTf4viD6PiVGq0g79F-uaHZ8XHbBJx836kbYONRgO0h09ZgB6oKvbNcsVdXofjAOd97hdDQBRcA5ASojjw3LMTLH7auaRm~j1HE3AkifutqsGPZnZum4yuTwBDlkqj6j8w__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260416/b1913d8a-547e-4bf0-a68a-91c84309dad4/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTYvYjE5MTNkOGEtNTQ3ZS00YmYwLWE2OGEtOTFjODQzMDlkYWQ0L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzYzODQwMDB9fX1dfQ__&Signature=SvagKUbCJ1XOj~nGwF0~-LmEXeqWSITZbXeBgLnodnn0eMF2s4eiv0u2P~pHRo1mKCzN3UrsKVKfAn-cJw3GDtHK-ZK4qIrWrRi32Gne27ZqDa55sNEmpVHhjNQL6Sz55LV7oiBLQKivaVfE6YhXBiBFvsxMJ~4VAzbQS7DkYl31hloM3FrK~6Wlw7yy~sHrIw2O~Ijm7jAj3Z3vDgwA2nWSQzoWRB0osVmnPtgCqFRt~2z6cZeVxV1CKupAU14MugXgfIK2c3saIe2cXZesUk4oQ1SDc7HlLA1VZXxBvUw4XwX8HCDSsRo6-wzu1aS3NOhokAq6DKtdLvXTv-Pg1Q__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.1-20260211",
+    "project_name": "ChineseDesserts"
+  },
+  {
+    "task_id": "6a377de7-7204-43d9-879b-b54993e68cfc",
+    "timestamp": "2026-04-16T12:50:34.724261",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260416/6a377de7-7204-43d9-879b-b54993e68cfc/tripo_convert_6a377de7-7204-43d9-879b-b54993e68cfc.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTYvNmEzNzdkZTctNzIwNC00M2Q5LTg3OWItYjU0OTkzZTY4Y2ZjL3RyaXBvX2NvbnZlcnRfNmEzNzdkZTctNzIwNC00M2Q5LTg3OWItYjU0OTkzZTY4Y2ZjLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjM4NDAwMH19fV19&Signature=hShIEa5-tj8atky2v482k8rdX5vBlAZPqUC5D8MWM6VWejuZNNXbAcjkPQ65LaOQ8ncxqf5vj-v6HqLcOA4igt0~37JbtJmLPWD214I2PBsBYL7YpjyW8405iyWkkFqU7ODP6xJI7IYFAlIFzDA~m3sLqI5-8sT3RTzcjEY7X4cupx2UDg9DP6uebT9LLpjbMiBGwdh7msr2f9WrEWiEHVJi3Ol6g0tyPqhWNGdjDEYgJEEA-hunEuchw~L0w1pp7lkHeVF0IBnDwCT2x3j7cBtCKHDxhFR1cmhcZTx59Ru82MfMpx6s2dYcL7qEUOmp0gk5zqIw54P~n~r3-FyhUw__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "SeabedPlants",
+    "converted_format": "GLTF"
+  },
+  {
+    "task_id": "fbac74f8-0b91-4541-aac7-3a4870b52c81",
+    "timestamp": "2026-04-16T12:49:03.241156",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260416/fbac74f8-0b91-4541-aac7-3a4870b52c81/tripo_convert_fbac74f8-0b91-4541-aac7-3a4870b52c81.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTYvZmJhYzc0ZjgtMGI5MS00NTQxLWFhYzctM2E0ODcwYjUyYzgxL3RyaXBvX2NvbnZlcnRfZmJhYzc0ZjgtMGI5MS00NTQxLWFhYzctM2E0ODcwYjUyYzgxLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjM4NDAwMH19fV19&Signature=hzxN1bS0~B4PoKf6xSgTT2kjeXwe0n~eInWdhorhxIJpcbdJsvu4KXwFN8vHU8xs8~S~2xpc6F5NG7YcvSCNDVH1OY7dv1YLlT49FvQ70DNaCX6NcKai6W-bCSHydxLSuIz818fzvxEFeo-lE14uDvbVDc1AkWfLAyUQi7Z8ecNp7K3eP6Cwh-NS-xfZGYhN6YiJ9T95xagmgafyY0nV-G~g6PPCdGFvs7xZbc6BBKL-sFpc2y2LhSeSBz5KLMNJYCHZSX6rDytO0jB3aYQWPvDzUgBNigxK0YgiVJyczL01YUn9ZR6YdfZ8bhduMNGip6AR5OX3MReXudhxyYQe9g__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "SeabedPlants",
+    "converted_format": "GLTF"
+  },
+  {
+    "task_id": "f77c852b-a89e-4d28-b617-991ed614fd1f",
+    "timestamp": "2026-04-16T12:45:33.035082",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260416/f77c852b-a89e-4d28-b617-991ed614fd1f/tripo_base_model_f77c852b-a89e-4d28-b617-991ed614fd1f.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTYvZjc3Yzg1MmItYTg5ZS00ZDI4LWI2MTctOTkxZWQ2MTRmZDFmL3RyaXBvX2Jhc2VfbW9kZWxfZjc3Yzg1MmItYTg5ZS00ZDI4LWI2MTctOTkxZWQ2MTRmZDFmLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjM4NDAwMH19fV19&Signature=R4t~N7FhJtTfKMeGRK~WvIdL7EDDnahjEkps3csKbpZBf0x5ERBF~ziVprbtrVOSUwfXsOhK9G1hhDkj~bT9GK2~e3rfN1QJx3BNwic4C1aqKBs9TVZpH3wchegW2E5EtomHoT8FShHMPhrpvrNYJgIVWnif2u-4UcLLHYsukjo7mTtOJDR97Rm-7OpVKAiE4SUMgMP2sPdc7AxO1Jeq-U-K7vTkEYC66-e6vj-GzR844uL6HbO3ofP5xbGr17hYFFMVs~K4exQwLv9DpVgTy3imO4K0ZBbL3UDfj1QL97ts13W2PDgEh6zzkAXPj07WRd-JnNWMn8jtsv7iH6Y-xQ__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260416/f77c852b-a89e-4d28-b617-991ed614fd1f/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTYvZjc3Yzg1MmItYTg5ZS00ZDI4LWI2MTctOTkxZWQ2MTRmZDFmL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzYzODQwMDB9fX1dfQ__&Signature=j-CpCtsbpPE7yMTpORV1JsNKnIpJAcO8bU6A~a4GKftLqzBnX1CmyZ~OnbHView8-7W1KQGSObe~AJuF7TQcvEWv0fBL7pDLpjB-f50ye1F16WFIdGjkvXN9GjH1BiQ8Iw-qpVrcqIqSjFHdUDxuOZcqdfLaSPKYnoCfTb108NTfQUJMiUrbjg8WTFy4atsQuqkgdZ2iDUeuSGeR7vxQuYe~XMctXMm3UiXeB121Zv906b8SXk3zRqn0DJRlZF-68K6kSdbMdxbi285L~JLeFcY3YCoGiEsc8-oFjcG60E0LLCSV3TfbHK6g6ORF8Lp2K2fCEDM~dq4tncHoajQkvg__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.1-20260211",
+    "project_name": "ChineseDesserts"
+  },
+  {
+    "task_id": "ea8ef69a-a550-43ae-82a0-0f74f9fa7784",
+    "timestamp": "2026-04-15T17:33:49.841632",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260415/ea8ef69a-a550-43ae-82a0-0f74f9fa7784/tripo_convert_ea8ef69a-a550-43ae-82a0-0f74f9fa7784.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTUvZWE4ZWY2OWEtYTU1MC00M2FlLTgyYTAtMGY3NGY5ZmE3Nzg0L3RyaXBvX2NvbnZlcnRfZWE4ZWY2OWEtYTU1MC00M2FlLTgyYTAtMGY3NGY5ZmE3Nzg0LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjI5NzYwMH19fV19&Signature=iy6ekJtI7w1q2WjukMY2IO7T2H8qJvwEwR8~DNAiX6imYXMtkYh6TiNpfm76H5FHoFeyK9gnPPmynGRblQZaNb2eyHyHVW5Ckn0T4BRVwChi4K44M7ubgy3~9k5Q3foaJDA8UJR8q~1xAoifWjOZiXTbLeUU51lLymaMvgtc~V3OHhnqHhAa6DbjIdqfNujJuYxSAPvOGtqVSckzY-UcWarrn1jvjWNQzdc2VG9AvUuUJJRHKX6C2RfZEBACT6Z4KBzOucuF6jy9krLGa9sKnAQ6DnzrsVuPuTkA1XFRkXa1zOTLpAnWdm8lqUvBJF70YQuKlAAppQjr-HBPktHu-Q__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "Platform",
+    "converted_format": "GLTF"
+  },
+  {
+    "task_id": "9cd4f368-cf50-46ae-a3f4-5cd841f4a3ab",
+    "timestamp": "2026-04-15T17:26:20.383484",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260415/9cd4f368-cf50-46ae-a3f4-5cd841f4a3ab/tripo_base_model_9cd4f368-cf50-46ae-a3f4-5cd841f4a3ab.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTUvOWNkNGYzNjgtY2Y1MC00NmFlLWEzZjQtNWNkODQxZjRhM2FiL3RyaXBvX2Jhc2VfbW9kZWxfOWNkNGYzNjgtY2Y1MC00NmFlLWEzZjQtNWNkODQxZjRhM2FiLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjI5NzYwMH19fV19&Signature=tsCY5oEzI7nPrXQpOq0uQISBQxdwxhzf2nu~5P5FtkW5wQut0ldUwxI9D0O4YCXckpIboqV2bsb2aVhJFC6dkBuADELXH9HoSxoHTYUOGSrNxnhD0AoCf4NsRcBVKdeQr1RfZtmWAxVR7O6~-ef4rPLnYi4gkkiUcJYx1X6AGEvrp1spqoi3ppKf3hkmV4SEilonlS9fnmEGji-mp1VKDnqCuhrg7S3dIu28vzVAkNHC~zFHFkSdv-LsvFgRmH0EvLUrMmMOtyb3RjpdFwVIozv-pved84vsh2p2arG3fXdDpEHQWl0cvbBNFtv6v7-fgBMGV56tTZJ1HZpOW60GhA__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260415/9cd4f368-cf50-46ae-a3f4-5cd841f4a3ab/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTUvOWNkNGYzNjgtY2Y1MC00NmFlLWEzZjQtNWNkODQxZjRhM2FiL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzYyOTc2MDB9fX1dfQ__&Signature=ruZRBTRrqkxd1G3ERM7l0VG0bHxZDEOe9IDymr8F1ihII3P7Pao9bBNb74mw7bvXdUOGkTspwtfCV6qzZHCLA4gTPoLj4hDO6bYjligfyybuARO~nahHuBd-J3vMeoHv6dfNMUuwVa1dc0a9F0HPq1Ek~URukAy1gLrhhoXPrN996fImTLbzMOS~keUKLGfhDEI9LfAPbH3LuWGgq-ZsQ1FcGvVn~ZYSjfJh9V9gAjVPvIcNuVsuzOazLyE7qXfBegyzYH~XaHo-jXEWXUgp0p~GUY80s-yVu9RE7eED2mBbKPjGfoSgWsZm64X98tWM~zZSKn8TpBes~rURd7OkSA__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.1-20260211",
+    "project_name": "Platform"
+  },
+  {
+    "task_id": "5d15f785-9c1c-4814-8645-a8a06b01b5fe",
+    "timestamp": "2026-04-15T17:20:39.951500",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260415/5d15f785-9c1c-4814-8645-a8a06b01b5fe/tripo_base_model_5d15f785-9c1c-4814-8645-a8a06b01b5fe.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTUvNWQxNWY3ODUtOWMxYy00ODE0LTg2NDUtYThhMDZiMDFiNWZlL3RyaXBvX2Jhc2VfbW9kZWxfNWQxNWY3ODUtOWMxYy00ODE0LTg2NDUtYThhMDZiMDFiNWZlLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NjI5NzYwMH19fV19&Signature=HCbxmpiLzuy1U41L7xknRErERffjwHEdkNa4IqsuM0IJYGGPKBUa9NgNmUlbZPjzyA8uNiFVKiBdYsjdIHoN5Ex8inVnwr95OgBbSpdJuw8NbQSpBlvX6Ue4dio-LsFiOy8rgHmLf6z7Wo5HK7iYTJNWoLF4OWkW0hqIEZPZ94QDxeqjZER75By0eqaCtvCi02u58QjqgUMBpqD48QUhT4-MK00EHrO05rEowSCEtFuWjtAGZeeXVpv1vo8T0IX5zznUjy4pt-mOLM89pXVvXht2hZXWsF1gwtedQtv-bkN5zRoCs6Tc5X7vCnWPtPmxMwMTppDFGyOP7sB7lKmQVQ__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260415/5d15f785-9c1c-4814-8645-a8a06b01b5fe/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjA0MTUvNWQxNWY3ODUtOWMxYy00ODE0LTg2NDUtYThhMDZiMDFiNWZlL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzYyOTc2MDB9fX1dfQ__&Signature=vAsQ8QCQiVGUQqMNZ9bf6V5MnhZIV~g5qbWyYK1oPGF2TsMhnues4QUUihMZtCeZedkSvjhV42IuxHdA~6V7qjcZQe1ZHC3VgsPX9wce8m9LHE4AtQxja20QIfBFLBKe7Ng00Wn4ze5nqTzpxkmE~nUE-rNLJUBU2mtVOzdruQPbOsyHdcELBKG9whqELUCQhmP2wxqGc4Vsa-igT0eiDOfv3ZuBLB8KOl~4TJ~JMLiRKmFYq6Duo3eN1~0uwnu0Jrq5VNkVJ5NSpYSXnqAhQTbP6Hx4zN5zQtQGE2YQ9SBTd0HPqNo~DZZDHmbdkbhmHQ20Pj73nS~QdK2-7KHO8A__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v2.5-20250123",
+    "project_name": "Platform"
+  },
+  {
+    "task_id": "5822194d-5741-48cd-840f-77cb999210d3",
+    "timestamp": "2026-03-31T20:14:28.318782",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/5822194d-5741-48cd-840f-77cb999210d3/tripo_convert_5822194d-5741-48cd-840f-77cb999210d3.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvNTgyMjE5NGQtNTc0MS00OGNkLTg0MGYtNzdjYjk5OTIxMGQzL3RyaXBvX2NvbnZlcnRfNTgyMjE5NGQtNTc0MS00OGNkLTg0MGYtNzdjYjk5OTIxMGQzLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=c-0qLuiJlza63E-vlkAkGE0gHSSJDmggy2dkxvTR3JZGyno9fpwwk3btgDOSMn5Wu1NNx3lo1gX049WIT4QpxR8qajRdUf7Ot7RA1wrXG6CoUYw2mcROX9eS1wIEivxFGYT-ph1SR1--~lEbvUXe0uT-sYcVUH5jbj2lVjv7NXg0Fka~QTP2~3bmls36RCdTmxvkr5hW7T-6t0iEUXTuM9AJLs61ucMYdRGhTxoEp4IJfpLnGPigvO1~70KCU6q1i4FL9hNIMtOnh0wiFpV~pZubER6gjmJhMStvy0ZFdtF6hIRnhi8ojMm7Ye2rrTdbl39RT05L1AZ5~8geObwYxQ__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "TestDragonStatue",
+    "converted_format": "GLTF"
+  },
+  {
+    "task_id": "e446ef50-b639-40a1-8bd9-669a5cafc03c",
+    "timestamp": "2026-03-31T20:13:29.858777",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/e446ef50-b639-40a1-8bd9-669a5cafc03c/tripo_base_model_e446ef50-b639-40a1-8bd9-669a5cafc03c.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvZTQ0NmVmNTAtYjYzOS00MGExLThiZDktNjY5YTVjYWZjMDNjL3RyaXBvX2Jhc2VfbW9kZWxfZTQ0NmVmNTAtYjYzOS00MGExLThiZDktNjY5YTVjYWZjMDNjLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=qxv1F6rAiBzJn-xAoGh131mxLj59oRqyoKoSEagErk37bHU~MUJjHaDyGnJO0A1dsoTpQdDersoLb1A69g3ikjdReC~AdNRPISLravoVoJnMHPqxFyt9OuXrzvL~MZu0b26VKrPjjPT6Wy52E0~pzoBtbmsBK6vGyJd4oRydtYjubEpkS9u8eJaSFzeYfspTV4VviKe4h3ln1ff1VKOdLZmUxI2TJzEmqte4vtnKEf5XhTdHl~n~trnT9Wo-HCcxwMxt2sc4YiJjBy-Oil5TAqMoBxVw7Xhg86g8KSgMQVjK~ExHTxeqWnzu-ZuQi4bjlptDsWlaxD8zm0UEBpzFCg__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/e446ef50-b639-40a1-8bd9-669a5cafc03c/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvZTQ0NmVmNTAtYjYzOS00MGExLThiZDktNjY5YTVjYWZjMDNjL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzUwMDE2MDB9fX1dfQ__&Signature=deTuAZ28FwjJA6oEsso84DEIcf-rXWurjQCWsdqDxcbAZDwNTcJKsH12fOoih4nZGJouP5HTdD5sv0kMRaseAUDC-t8jzQXBNvT5KoeViiMhCLAPBNommHlabEyI2BMK~8VQbop2SxuqNLMU~EtJy8~ODsIKf5~QWKx7q78WPS4qMQV6z21c5mwW-HVYZ-l99E-GP-vj7Zdu7oFl0J~e2ShhY8vP80JxnVugvPmWtzKX~uub5o5nMu5LHaFRDX9bgLu2m5mhdlL-~5zSf2t1SlWYszzr3LE1b5DY9JQwHhJyH4I1IbDMYZVJGI4zaP9KvxdfRIAXoFzT~2fgGE3lew__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "TestDragonStatue"
+  },
+  {
+    "task_id": "230ce715-5f13-4439-b277-e3f02299ebda",
+    "timestamp": "2026-03-31T20:08:51.396635",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/230ce715-5f13-4439-b277-e3f02299ebda/tripo_convert_230ce715-5f13-4439-b277-e3f02299ebda.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvMjMwY2U3MTUtNWYxMy00NDM5LWIyNzctZTNmMDIyOTllYmRhL3RyaXBvX2NvbnZlcnRfMjMwY2U3MTUtNWYxMy00NDM5LWIyNzctZTNmMDIyOTllYmRhLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=C6QVHgJxY2Nrm9KzfmjBHNoS9vpUdH7pAt-kwDH42WDVa7ONj~P6udl-7hovJstr4L3UMNzxMuS~QlIeyPzpvSKnD4DLEWD~XCsZnDGHcKUfP90Q3-ul6ElEBu9vHLp7H89JvBsxrUIKKMPw~BVVa5PHNs2AS6zbb4b~ACqykMbmoz3LmpmYaidZvJvOUCyuBAOizG0GCeAmPdfw9TLwpE8fWaI14wM1s15V9xC6xsPbniQYAhw75Qcbt2j9ZjJLP2zM4fFNFtkS66UpASk3u2QOH473KWfUKea78hRaB~3300OS4nB0Gcjx5zl0j6k8BUv~TAwxLO0HTyS0trZfqg__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "TestDragonStatue",
+    "converted_format": "GLTF"
+  },
+  {
+    "task_id": "5db368fe-80a8-4b92-be96-05308ac47265",
+    "timestamp": "2026-03-31T20:07:49.428660",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/5db368fe-80a8-4b92-be96-05308ac47265/tripo_base_model_5db368fe-80a8-4b92-be96-05308ac47265.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvNWRiMzY4ZmUtODBhOC00YjkyLWJlOTYtMDUzMDhhYzQ3MjY1L3RyaXBvX2Jhc2VfbW9kZWxfNWRiMzY4ZmUtODBhOC00YjkyLWJlOTYtMDUzMDhhYzQ3MjY1LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=kvcIYJahD6vXGVpEqjsH19JinRhcfiBXU2YCdubmIuuZbAeu9g9IDkNYISOhL-rztESRyjwPdN2SS-RuyFISQblILAHYx1nZ5qyAXDY0NN5BOheSwHsXlvUNjDowlB7ELou6FLhgo9O1rCtzQrtzBN0N6QmivmrprEz3jkFVt8oIMs4NYyemWFh1M5nQAXQQ1w8~D8TG3NZSA0S4GG-FtqafeKc00YIr~HVGhNQISSFpGbdWC5mpQoXa9TZ1Pk5Otug5HmNDKvHsVdMVXuB5xERgJPtopeknEkNhQ7~WkArvcBmotxpUj290~FvvExlX~WFs-eSWRt6WESayy4iEsQ__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/5db368fe-80a8-4b92-be96-05308ac47265/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvNWRiMzY4ZmUtODBhOC00YjkyLWJlOTYtMDUzMDhhYzQ3MjY1L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzUwMDE2MDB9fX1dfQ__&Signature=n8K~ME1RGpLhoCx1stZb6sRG-6PBTl49IMmirX2zMVvwvxW7EoPA8TYMRz0~aCZoy4~jBBFHdkk3XyZQc2e3l26jfsexkxEIWyNj5TqLP-g3HMfz6EF37bDjsPskobkJFIb7rd9Eyy4o1JrYs-HQ12P~dWuqfe3mGW5mPjR1I68NbKSHPHbt1oLj8w8MwtZ2sYNjnXxl2b6ufkvZK2nOuPDVZ7x2QVE5Gj5PrC2BK8msuxBU19VwANiC0-TFBYNHvI3K5~1GggkZl645D5QjiYSP9020VVtOWhDIq9RcX~OJeUrGZZ6~lt6mH30NjYE7l1PSrp~eHBHuYfCpt~QE1A__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "TestDragonStatue"
+  },
+  {
+    "task_id": "4d2fe273-4303-49f0-9fdb-986165e7761f",
+    "timestamp": "2026-03-31T18:43:15.776816",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/4d2fe273-4303-49f0-9fdb-986165e7761f/tripo_convert_4d2fe273-4303-49f0-9fdb-986165e7761f.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvNGQyZmUyNzMtNDMwMy00OWYwLTlmZGItOTg2MTY1ZTc3NjFmL3RyaXBvX2NvbnZlcnRfNGQyZmUyNzMtNDMwMy00OWYwLTlmZGItOTg2MTY1ZTc3NjFmLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=OpHTPYxQrRpRgx-Yf12~hh~-yzoQNtuO-8EJwFSq8qcWUj78clI4J8xQUXruG9Rg4lTFlTcN0u~vIaqY0Gh961eHX9UOHeoMIZpL-RmpUCef2ykdAgEQ~uwpFRtoVjHA8IotnlmhrmBKIXsEswomNwbeOZ-pTpT7k4UChxVZNX215agWJILUXnkJhCD1yvpVDbN2M--70S-BE4X4P0AlXbTljOk0KpsEP9Hbcd70NftCnyyKISwthAfYPFHkA1m1TvfBRuheXl~Xm3OTy6rRgm362ZpjR8XrpNmfS6AMUM8pLWMr~mlWVTQCXZ1N16cGoAHXPh18Wx1JaUIh9saMJg__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "TestWood",
+    "converted_format": "GLTF"
+  },
+  {
+    "task_id": "9c9aab00-dd86-41d3-953a-ac95a1bacb5a",
+    "timestamp": "2026-03-31T18:42:45.333849",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/9c9aab00-dd86-41d3-953a-ac95a1bacb5a/tripo_base_model_9c9aab00-dd86-41d3-953a-ac95a1bacb5a.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvOWM5YWFiMDAtZGQ4Ni00MWQzLTk1M2EtYWM5NWExYmFjYjVhL3RyaXBvX2Jhc2VfbW9kZWxfOWM5YWFiMDAtZGQ4Ni00MWQzLTk1M2EtYWM5NWExYmFjYjVhLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=crDWg2fyMYMiLpt8nvMP7iKm7M0q36igIobGyqh-FKOBE9SXenHVQyTwfC7A7bEavRFzohh7uN3OKeQrDLliHEf9a7prBmaj5XCOo45o58SfTQoUTLP1KtB15nPmj0WWIdGrFmBoaWoiriVeR5EXKFPjnxQWXXuE3C4b1cRhJmtrCfFq~yu3XxxgD0qu0HC9tL5WqzzxKS5X6HkjMo9dcAgRN62pD5JO76aoL8Vj4fsGE9fik3ghBrmgortUn~PRq-H4plf6kwayCtJzlTQ3gES9KcH~tuFlLFa-rEOkXrgqscNdJMBL58hG~f1kpQcp7lBYy1dSTTmxWauOiiqiiw__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/9c9aab00-dd86-41d3-953a-ac95a1bacb5a/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvOWM5YWFiMDAtZGQ4Ni00MWQzLTk1M2EtYWM5NWExYmFjYjVhL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzUwMDE2MDB9fX1dfQ__&Signature=o4fI-T4eSzagIL8VzoetmF1DKGYe-APor6s0UkowsKwiobBw5yNroXQNCXLmx0FYmDVtKibv6RO4419-4K7QIQo4U2aDdGkL6bYF~kZQOn3ltXRSCdXlrvXx8tnSrqcp~Nvg5QJAl8Q2E4aO-IHljd-IZV5znAldtLOM1UvsSzABZP8~gDgg0ekFO39tbn8Q-nvFsppwqkThvKJKOxAnKCnZF7eZnzEB254iPJrry0-G5H84tbFe-Hp3VWuDY4PQPLwu0nSgi3XVWF6pcuJnQj9-2Ghz0xKjAxwoWFBPGR4250MBMCmcrZOCClKPQjHycPkH5prsdWpSWQ3ktF6CSQ__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "TestWood"
+  },
+  {
+    "task_id": "e4de7829-ee1e-4e8f-9784-1a7663fd7b5d",
+    "timestamp": "2026-03-31T18:14:02.755733",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/e4de7829-ee1e-4e8f-9784-1a7663fd7b5d/tripo_convert_e4de7829-ee1e-4e8f-9784-1a7663fd7b5d.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvZTRkZTc4MjktZWUxZS00ZThmLTk3ODQtMWE3NjYzZmQ3YjVkL3RyaXBvX2NvbnZlcnRfZTRkZTc4MjktZWUxZS00ZThmLTk3ODQtMWE3NjYzZmQ3YjVkLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=OjRkv-Bnjd3HCTWoGxCRP0Sdwxu-A8hqbSk30o9sWzN1-V8JvZh3xIs2tuOtES1E-BCn3oCdeKl8soUshuz0E5~5O3-Z6kNGZthdboM7hOZeXwJjULyA3uN21d5IirgKgrYmJ67TWvAajz6Uw~SOPewXLnsiSaGG9NLfcMUWJ2UL~AZE5OEr40rwsWDXHO-omiHGVX4f3ItihLGOylkfCodK9B1LN~VMEBbqw2xvwXe56I1XTuyQs1mWhxNccdOuu0ItbBvQTAQBi08u8h6NYC5rCD4R16JI5XPRi9MtEYhiRQ7nUC7Xnhc4X5rWVun9631maFWX~oEJ2Jp6ncGBtA__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "TestWood",
+    "converted_format": "GLTF"
+  },
+  {
+    "task_id": "df9513e9-4f7c-4d41-87bb-a1dbd5e22a20",
+    "timestamp": "2026-03-31T18:13:29.801127",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/df9513e9-4f7c-4d41-87bb-a1dbd5e22a20/tripo_base_model_df9513e9-4f7c-4d41-87bb-a1dbd5e22a20.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvZGY5NTEzZTktNGY3Yy00ZDQxLTg3YmItYTFkYmQ1ZTIyYTIwL3RyaXBvX2Jhc2VfbW9kZWxfZGY5NTEzZTktNGY3Yy00ZDQxLTg3YmItYTFkYmQ1ZTIyYTIwLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=Ea9xUYjz92PmkX5KDmzWpVXlUC2u5Bm0AS7u8-aN9TRZYkGOsJMxm1W7tmKLUBlou00sL1W-bblE4GjwnoYkCBjkcSK8sbhK6FdToY4nsivBDxB467k8gbhLXqHfF-nIN~cnSMb-8H9a6SnCv1TESIFYoj6rsV~v6TDGmEASkn-EWzmayUi~NahMEdEDLNYrBdPe8h7MaSD73hE1cUfrv1hb6VR4q6YZJCoUdALDAU1R6WuMx0t6gn0RQEFw49R6GWavXnFKMrOz2gt3p1JGLnLXEKZcHviBmGisNgALFdn9q--EvU-Ixj-c31u2ADaK-tKJvZO-aZCp8tdoGh9oIg__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/df9513e9-4f7c-4d41-87bb-a1dbd5e22a20/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvZGY5NTEzZTktNGY3Yy00ZDQxLTg3YmItYTFkYmQ1ZTIyYTIwL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzUwMDE2MDB9fX1dfQ__&Signature=Z9cVx~PrY6yNFp4DCTdetH92pD-dXfw12ANh7JyHVSCRHgeMXlV2dIpknUfxytixTSZKMaobz~obBrU-J1upEzyXkxPBByjU46ba1K59O6Uj3aaiHyT~QH-3P0rqQsG3GVuk816mT3OMBWeZmMgheb6wNhGnQFjos~ZmF~QP7ilJA7Xly4PxmUTLUtOQY0pnyuLF5mHUal5wAPoqr-MtgMHzBz41HRXBMGYlpGCC5BUyHMhf~miFnMkfFRPL0QTzDdCuucxDHegZnwFQq5dAKHDvo8nlpZhExOfZLLjdcZ6jyAWgIruwwKtUYeLCMSGAXTc1KOvVwIMaWDHcsK569A__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "TestWood"
+  },
+  {
+    "task_id": "9b20236e-beb8-4f6f-8035-2d9ec269093b",
+    "timestamp": "2026-03-31T17:38:39.034270",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/9b20236e-beb8-4f6f-8035-2d9ec269093b/tripo_convert_9b20236e-beb8-4f6f-8035-2d9ec269093b.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvOWIyMDIzNmUtYmViOC00ZjZmLTgwMzUtMmQ5ZWMyNjkwOTNiL3RyaXBvX2NvbnZlcnRfOWIyMDIzNmUtYmViOC00ZjZmLTgwMzUtMmQ5ZWMyNjkwOTNiLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=E~8aLREPAphMXN2QlYo3djJwsm2Il40qVfgoa6klzGakoeVbjU8Fr7d20F49Ug2KsmdkyXEEZIYTmSkGtUxxs7sspDxEsK83483kxbE4UBAP8HOgLKqKT1WsghmmTnzQcanxiVDnL0DpLilIyGBT-GHnwqTvESxlPO62LHM~iei-VFz4EyBVi7ZvdNbhdrv1-74~GQN8TLccG493X~u7K5wWYHp~3EqtKQMdw3JEyQy4AOtQO1zPhu3Fts025I6n5YTFRHyDAFp2yNYT6Iu0YD189vcfcwbMxZ6QNj06UeJtDK2w6ffHn6vaCQgKnBNJUjA7hdHAWO0LWBdf~GqsWQ__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "TestDragonStatue",
+    "converted_format": "GLTF"
+  },
+  {
+    "task_id": "2d609799-e5e7-4ab2-9220-d9b921494848",
+    "timestamp": "2026-03-31T17:37:35.684238",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/2d609799-e5e7-4ab2-9220-d9b921494848/tripo_base_model_2d609799-e5e7-4ab2-9220-d9b921494848.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvMmQ2MDk3OTktZTVlNy00YWIyLTkyMjAtZDliOTIxNDk0ODQ4L3RyaXBvX2Jhc2VfbW9kZWxfMmQ2MDk3OTktZTVlNy00YWIyLTkyMjAtZDliOTIxNDk0ODQ4LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=CPqxybc78LrZNxHuA7LXp8EELnXCw5TosMkOww9yvNiecsStXOsaC6J0IPYD90rfXgns8lbUgL-5Cykb-1CukwsRzXd95tVxlwXuYDKoWmpZI4tASYLE5L3ygE~xex6HKc5V7eaHhb-JvwnGfv~GFjG62IOK18U-6JlfiW1vTkBdGkKfup0WRlJQsj3h4R8AlV-NdS6jk4s6OzxoDdcg0z4jkydLR7ZoHlQelut1qGdxXliWXLBgGXWLIcalgMNXFPqe0NdPBelu88Vqjg37mKxRitGLM86p7AOoWtHQeXIXjn55ubT-4n1AyTeOcvOM9WLOmsNjWyaFX5B~IRFUvQ__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/2d609799-e5e7-4ab2-9220-d9b921494848/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvMmQ2MDk3OTktZTVlNy00YWIyLTkyMjAtZDliOTIxNDk0ODQ4L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzUwMDE2MDB9fX1dfQ__&Signature=B~VUwyVOugtbr~82d1lTGOt1eypuLxooUB-HLdhhIrcapaJDOkRjDieca27qjcAZAsJxKsa5JTgBbhYnU4oCvJyh4huKXQCvYgLexxgJ3XLtSDNp5895FzikP9H-YQxGciYBpBV9LKZCMYgp4ClW9kXXage04iSr59f~zh1reqQeBkmD31FQn7SHs~kU7M9vdyIl~Q3bCmvmKN~97fWZCOZ3GCqyeJ90o8Vqz3ADRgvTaVgpvpgwgfCxEMjdmbIiPOfqou5E8-aVfMl-IfAC6JDIISbJzrNaVUR3aZrzDE44aT0d67BJk1ui5Hlpx2TbNE~pekYO3q3iHXU96-GXuw__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "TestDragonStatue"
+  },
+  {
+    "task_id": "40de7ff1-41c5-403b-86ca-ef7570fc1273",
+    "timestamp": "2026-03-31T16:50:21.991280",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/40de7ff1-41c5-403b-86ca-ef7570fc1273/tripo_convert_40de7ff1-41c5-403b-86ca-ef7570fc1273.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvNDBkZTdmZjEtNDFjNS00MDNiLTg2Y2EtZWY3NTcwZmMxMjczL3RyaXBvX2NvbnZlcnRfNDBkZTdmZjEtNDFjNS00MDNiLTg2Y2EtZWY3NTcwZmMxMjczLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=I~G1cPw0Oh9sOpFwG7Q~pOMQishDZFDaHyrDjmnCCUGYUB3uonHaEcZEyID7CnloJpi-CNlf8WJdNBV9DLilvEZnbuc-EIZrnBWJnaFZDIK~6PHiCcfd6kMav0r0GJGltCehXrTeJeOn0w5PKKDumvT7VPe3dqwTsUJHN6RF6fHpRQO6eKIVF0yGLnmkm4k0oyF65VMm45bvVUN~GTEOyOvcesYcC96MBUGOkRMdtE6NnAfrY6sguhdsCm-GJsfqcc-~K8AIsBCltuTBQmlMO2tt-vVdRiJdmFt5ZXyHRpopYF9UaIEUxpsR0nphkLKItiErlRzA3IO-euXC68KE4Q__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "TestCannon",
+    "converted_format": "GLTF"
+  },
+  {
+    "task_id": "f4f312a5-1b7c-4496-9a47-6df82e34d127",
+    "timestamp": "2026-03-31T16:49:36.199506",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/f4f312a5-1b7c-4496-9a47-6df82e34d127/tripo_base_model_f4f312a5-1b7c-4496-9a47-6df82e34d127.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvZjRmMzEyYTUtMWI3Yy00NDk2LTlhNDctNmRmODJlMzRkMTI3L3RyaXBvX2Jhc2VfbW9kZWxfZjRmMzEyYTUtMWI3Yy00NDk2LTlhNDctNmRmODJlMzRkMTI3LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=cuqC1iRdatob7ShTR8Z378oMj9Ayt-b8nrmtEDR-BNpYoQ0Q5LzBOV2yOHO3LxceBFSRogOqRzkCPvRTkVQ6jUCJMPEOveG~3o2AGZMgFQTlAfgTbdUqPuU6dpDJE-AQxUBEGYhbTQo0xtD3Z4CZ2CM4uQcW2tfxlgd2y7-fuw64-EdKnKzO~XCnCem2cSyUcngMazHiZryVWEhelXxP~klsjav7xtNjoi8eGSDUik2ffEwRNAxnwlAioE8Jsi36FJvyDyEm4IcD-HnpbOvbNKaYoB5GCz8zCvZlJW9yWWzztnEeJDba0a-GJ3GocnyDL836Uz0981YClZoJyK-qxg__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/f4f312a5-1b7c-4496-9a47-6df82e34d127/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvZjRmMzEyYTUtMWI3Yy00NDk2LTlhNDctNmRmODJlMzRkMTI3L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzUwMDE2MDB9fX1dfQ__&Signature=erNeBENesYPmYPPjcvihI0j12880kL87c5neFbRgDqdPXjUlg25YHj16UkqWR1-okfSHaZfnxjbwIzrTfoK1AQiAlzI02fLANvAKkoVu7TBpiRTNacqfgr-iAnGn6XsO45PxVWlOsVjJirgJgI8dDrQ-h5OTU2XBR9B3RpOKZ0OVx6jct36PRWDPTaCcrur5CF5YOehU-BbFimcYhwuwfp3iBKzPfKTZ8VFiou0SdlApWbEedukF6HyfDV43~NT9u643GDAX88PGGG5iIElhsL58C5oygV-bfoXj3Is8zVbloszIDvYJHQKBMq9h95mzUiaRb7vmPu6esNHsj4H76g__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "TestCannon"
+  },
+  {
+    "task_id": "8e7f8677-5dd3-4cac-8eda-248043b65fa9",
+    "timestamp": "2026-03-31T15:48:30.116834",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/8e7f8677-5dd3-4cac-8eda-248043b65fa9/tripo_convert_8e7f8677-5dd3-4cac-8eda-248043b65fa9.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvOGU3Zjg2NzctNWRkMy00Y2FjLThlZGEtMjQ4MDQzYjY1ZmE5L3RyaXBvX2NvbnZlcnRfOGU3Zjg2NzctNWRkMy00Y2FjLThlZGEtMjQ4MDQzYjY1ZmE5LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=tFh6Up-qaa17TBP7H79uNyZxPk7AK-2WnE3ioaBKOQRUX43~FC6h17~eMUb4WUtu1fVCwaBM8mWiurmH8fO~Evd9G6wspfTweRkAS2~B832C0mEoRJ98xlhar~21grBmLrr4UunnFIOEsiXc-HZV2X9Rnaw8MxtqlxvKi8naqO6YmO3k~fFkJjKFi4fwBsUjbtWjFRUcFXrE1W6A2I66ogk450fWRqM7t1ETotwCei3F6LSOEqoPWUSc2kUYuCZYHcEFpfzUPN-qVn3xN5WvZYeoQMGUhxa~82VXw3q5bYCw0P8~U-BQBiwRoU2PG7x7IYl-12hoyZEY42wgW2cIYA__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "TestCannon",
+    "converted_format": "GLTF"
+  },
+  {
+    "task_id": "00beed40-d807-469d-92a1-683d4f450df6",
+    "timestamp": "2026-03-31T15:42:07.269384",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/00beed40-d807-469d-92a1-683d4f450df6/tripo_convert_00beed40-d807-469d-92a1-683d4f450df6.zip?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvMDBiZWVkNDAtZDgwNy00NjlkLTkyYTEtNjgzZDRmNDUwZGY2L3RyaXBvX2NvbnZlcnRfMDBiZWVkNDAtZDgwNy00NjlkLTkyYTEtNjgzZDRmNDUwZGY2LnppcCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=Zdjcp0ecrGnUiZaNA1o6ad3qW5IdP-fT8IKjUMYjKPimhRpyapl91iw05PnqUjzYlraOFxrBVQ70QODw3~wWBHei3o3gs6awuTivX-e4OHLfYykLUMEHt3cT2aI-nYuo6g-0AFsR5uAipwNWfefcvdVN8ONmhQMefZThEu-NPJmWu1XFksTe93-DsgzKDLacHd4rAXxa6ueRQych3KdkyM5VeNvnaRsZEpWXJHai7A3aRwzMW6SlY3U1VhKnJr7TNZXGazraJeqapPr3qWooT5MBjGwrrhTrcC5ATs6CMS-bO26jUVRXmSuLA3IN292uTGNLZgB50qYN5VXUPMKwWQ__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "TestCannon",
+    "converted_format": "OBJ"
+  },
+  {
+    "task_id": "ea722241-18fc-4a35-9514-8d6951d3ec84",
+    "timestamp": "2026-03-31T15:34:20.047391",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/ea722241-18fc-4a35-9514-8d6951d3ec84/tripo_convert_ea722241-18fc-4a35-9514-8d6951d3ec84.zip?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvZWE3MjIyNDEtMThmYy00YTM1LTk1MTQtOGQ2OTUxZDNlYzg0L3RyaXBvX2NvbnZlcnRfZWE3MjIyNDEtMThmYy00YTM1LTk1MTQtOGQ2OTUxZDNlYzg0LnppcCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=PraHkEdw6iBht7Ky2z2k3j91tv3rKELBEXwX1aW~oJvYmWngbBFPTZhxoAmmjgTJOgwr9yE0BYn1-lMzx~DJICUJDKpwA~yfv5t0cm82mjKEQshHo24SeHyx8KGMH8hR2f9jKuLwY4UNFl7P1I83pdXJBBSHqnsoB9EAtrySZwOR8BPoxz33vKfxckPQxOZW83T7i7Rn3aIwGqyZx~z17rS9iHfyg3sv~gULLqccEY8BycNovPDJ8T3f~s5~w5pd8fOcwCwQzvpHqYOpSK6PFvAuVfbNYjGfqQ0mALo2RT1AvVyRieOfG295mvRjxedyqnx2-gGkLkJm4Y37rJEZdw__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "未命名",
+    "converted_format": "OBJ"
+  },
+  {
+    "task_id": "64b08db8-c3bf-4f85-8921-edd98b0b2a5d",
+    "timestamp": "2026-03-31T15:08:33.267694",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/64b08db8-c3bf-4f85-8921-edd98b0b2a5d/tripo_convert_64b08db8-c3bf-4f85-8921-edd98b0b2a5d.fbx?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvNjRiMDhkYjgtYzNiZi00Zjg1LTg5MjEtZWRkOThiMGIyYTVkL3RyaXBvX2NvbnZlcnRfNjRiMDhkYjgtYzNiZi00Zjg1LTg5MjEtZWRkOThiMGIyYTVkLmZieCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=FHASPhNyqXRRv1uw98EoDhBp~u~2ekFx9xKlVSJwaxDHRwomAJXrG5qg85ufx1Eew~3ADzS1EtUhr46VM80x5s9uSHGQOxme~21rWY1IcoqQ85R5q6fQ0vU9rdXxIB5RNjx45GgpiuN4nGviyLiyzN6YKQ1Rs0M6FOboh3UF~AXkAFJE8hOeJB4cpE~7pisgu6HPNF-6DjvdyfQrsbM5~lOZfp2jns29k6DAsKaeBTYpZ1u1ixkAg-0p1RIvgMBQhvyHKo-chdocGhlJR863rvNmA6gfr5hRD5XGDsOm29I2n8RztYzBlhaarzdhSsl~kp3LPNiC~OsDrgqxug-cLQ__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "TestCannon",
+    "converted_format": "FBX"
+  },
+  {
+    "task_id": "f898b50d-5d73-41f5-a548-c125aa95b754",
+    "timestamp": "2026-03-31T15:07:34.934444",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/f898b50d-5d73-41f5-a548-c125aa95b754/tripo_convert_f898b50d-5d73-41f5-a548-c125aa95b754.fbx?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvZjg5OGI1MGQtNWQ3My00MWY1LWE1NDgtYzEyNWFhOTViNzU0L3RyaXBvX2NvbnZlcnRfZjg5OGI1MGQtNWQ3My00MWY1LWE1NDgtYzEyNWFhOTViNzU0LmZieCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=Qrd3FSLjufDNfkVV9i8zs101tx2sCydkgKweaoJQKgEZF3lzZttqadN4nI2pcHNnyNyR7RIJT2Y9k54nkGFmdhOjzZjASpG7PsNxg~WNOwFULCgcSgvl6N~Ls124SEPowJ4yg3hz~~JCcx7bD5PIZzdbMeagIaZtbDhY5x2KVdP1AYjgTYnXPbj0N53UZTDVPDAvZh54SdjhXFtFLz-0Vv7dLoL0~D9GX9u6vRgQeFBsFzhsoXNlfu3lapGft72bL0E-8hhFfGy1azEoBbzEihxQAyiEQNEUECv0NJNO9Xi6ft7Dlncg7rp5nWA3nANmNEF~3LwB0KAl2i4X-FRXjQ__"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "TestCannon",
+    "converted_format": "FBX"
+  },
+  {
+    "task_id": "39654792-7423-4c34-904a-afb8b8b6b273",
+    "timestamp": "2026-03-31T15:01:29.055174",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/39654792-7423-4c34-904a-afb8b8b6b273/tripo_base_model_39654792-7423-4c34-904a-afb8b8b6b273.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvMzk2NTQ3OTItNzQyMy00YzM0LTkwNGEtYWZiOGI4YjZiMjczL3RyaXBvX2Jhc2VfbW9kZWxfMzk2NTQ3OTItNzQyMy00YzM0LTkwNGEtYWZiOGI4YjZiMjczLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NTAwMTYwMH19fV19&Signature=EsNTFd2hzZAbPmrf7wsaUa0nJzqtLw80xdZuEpbbdirjmzLWPW4VNXbrg691YCz~bWVqD3~GoiVeklKdZFFtADEiKv2dESuW9WBsQKuMi6n5E4NKG14TUrAvrQEIHVIEiMgAQJ~mk6fK7LKykp0mroakAESMY3~CVzytX6oBLg7H2JLLVzKNsUwbWBr0D6gSNWxp-AKVl0XDcl~Y34GOGjTzseD3Kn0iKL1RNzZWsSon655G9UcrG8wYH3Vlegw2G-uOVnKC5KC0~arcz8nFc60U4rryYJPMx9yyfj~bxh34RqQ60t6yJFnegR~yMRDY-R0WSvo9A89nZIO4bfmXbA__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260331/39654792-7423-4c34-904a-afb8b8b6b273/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMzEvMzk2NTQ3OTItNzQyMy00YzM0LTkwNGEtYWZiOGI4YjZiMjczL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzUwMDE2MDB9fX1dfQ__&Signature=jGmF~-9gNdr9S8hFkDz9cQICk277g4nL2DxkariKRdkBUBpS2A6r0WOnNxVkf89ONyNiAzYctm~m7lZ5~XDLquaQZWAorjkSrfoirycPNooPwxJ~d-siD2Xx0VyMJtNSCz7sgXQ8NAKbhk-3LN336y1narQM1wJqBrYitp-XmyTQFNnkh453tZKxetAGhDpG8Z5dtoqksPnd4COqPeJrhQcdDT~sugLlacOAprOTPYlO3CgTuTwed0pStrKb82V-uOq6nR78NWp9rGVW~wRY5gBBdAn3WrOpRaKqVToF-tpS2lToNNEmY9jVWfjhMKxtMdT-bU0Vllnnch70sbrgUw__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "TestCannon"
+  },
+  {
+    "task_id": "04f1f37f-e4ad-4ec2-9d3e-efeb5a7eb5d6",
+    "timestamp": "2026-03-10T15:24:43.946309",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260310/04f1f37f-e4ad-4ec2-9d3e-efeb5a7eb5d6/tripo_base_model_04f1f37f-e4ad-4ec2-9d3e-efeb5a7eb5d6.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMTAvMDRmMWYzN2YtZTRhZC00ZWMyLTlkM2UtZWZlYjVhN2ViNWQ2L3RyaXBvX2Jhc2VfbW9kZWxfMDRmMWYzN2YtZTRhZC00ZWMyLTlkM2UtZWZlYjVhN2ViNWQ2LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3MzE4NzIwMH19fV19&Signature=utAOczJU74FsdnXmYBWkCd1S9f1j75LYwq3i6UAHJA03qlxHGXYWbL-hqjYPgGLMCVVzQ7gJIi8N~PwCBdwyeEwZNm3VJ1~gFk3TUpA9E5wOzOtYgtlp6h4p3nUWbWP8Pi4FeViskFxuhpM4y2VK-S~V3KJcLFr3jB4eou-aLQeiAJl~XEbeO-bO99CV5nvK8KoxErZbyRd-jtVFuwNrvrhr~gkTcB3y5ExY6-G-LZteg5RdzCV3ThhwNmHjqa9eABs~E-eM5-jg26AM4NajMnOhHfviyR9Eki2yDMDODIAL~24h7PIMITNaLOkraeXuI3H5waUdqVooWXTSeGcmdA__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260310/04f1f37f-e4ad-4ec2-9d3e-efeb5a7eb5d6/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMTAvMDRmMWYzN2YtZTRhZC00ZWMyLTlkM2UtZWZlYjVhN2ViNWQ2L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzMxODcyMDB9fX1dfQ__&Signature=HWzv-4-YWZk5xF4WriX8TvRNM2AUq23g52aOts4ouy5FeaAflh1q4oYO6R-TdNnhmEDVivgAk-09ztjTWOMl7tfKI4u5frT7GP6VWVgNAV2pa023KjLwRiAOltrcvMWMHmvP1jN7kuqlsMOUzC8SS3c9DTV-VYxysPxvFsxdpgsqLFdSKvU-0kl8gEkn38m7R4Znd-BhU37W7jUw3QAkAq5O6gnsa0LPnCzke-DvdfiXRMso4Hj1eNR-Qs~ygsJcBzka27uqBJ8aSD~VfI0yj2jrFOGDorNHg9QvULZGKMxlMsnZkuKNsNnyA5mDZBhLT6HRedIyyGeFn3UiDegI0A__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "NormalFish"
+  },
+  {
+    "task_id": "a9c65781-4d63-419f-9cfe-ce2b11add967",
+    "timestamp": "2026-03-10T14:18:07.193641",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260310/a9c65781-4d63-419f-9cfe-ce2b11add967/tripo_base_model_a9c65781-4d63-419f-9cfe-ce2b11add967.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMTAvYTljNjU3ODEtNGQ2My00MTlmLTljZmUtY2UyYjExYWRkOTY3L3RyaXBvX2Jhc2VfbW9kZWxfYTljNjU3ODEtNGQ2My00MTlmLTljZmUtY2UyYjExYWRkOTY3LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3MzE4NzIwMH19fV19&Signature=rc87b4xG2UAiZoFK6NOt4vKvBkiCHYhPE6NJk6akO9iu5JUSRQxVz~kQBHYECL91PHKNd9Gmjy2hQD~eT6Tai7KtoK7SMvP4W01wLSSLAldDSS-OiccusO2LjnvRskNVuq8XxAoUKxlfNLHOFG4xrQgsWGLc4y4hfTRWqfMgbL~kyglbFHmeinHr-PpdrZ-~bHoaoy2SZLgWRBusD4U5EHhzTYZQHRgvqrvt8j8Ahd1OTeTnczB-r1SJova0Foip~FtTE3buKtcKO1eLyHIE~r3XejwgdQOG--Xo4oFsuxipxQMRp3Ffv8i3DXe5PUUp6lwmh4w0zFSBuX3po2AEAQ__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260310/a9c65781-4d63-419f-9cfe-ce2b11add967/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMTAvYTljNjU3ODEtNGQ2My00MTlmLTljZmUtY2UyYjExYWRkOTY3L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzMxODcyMDB9fX1dfQ__&Signature=Qh2v3MvuMseUXxhGzbdnzhEhnbIxNhRoDHben4Y0V0mPdJO2kKNHYisNoxrB-nzyjiBxuH3Tn2ljfSMG3Xw93GWTCwhRpPbu-aEVwdJ37LPMgFIZizq4ZO8Z6voAr9Poe~p2EqKE7JoreHDufYuozMyjmq7JO68uFIkFRoj-oQJ-y-f-XODm~9dKoG5cKMSAeaSvPTe-wQsZ3ipFhLRhH40N4N69bEBb2PtbI9yOnolmPRmLlZ0j1lcUXJErRpFzuGLBOjROwDFCVyeVGwFYRvb7~9wp4htDfR0l0ny4qgv8YNlroIj~RvOtr9vuK8XzmrwMx5j4eR~7YZNNq2shMA__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Yaoyu"
+  },
+  {
+    "task_id": "485065dd-24ed-49d9-9090-efe0d1f81ae9",
+    "timestamp": "2026-03-10T13:50:47.794015",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260310/485065dd-24ed-49d9-9090-efe0d1f81ae9/tripo_base_model_485065dd-24ed-49d9-9090-efe0d1f81ae9.glb?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMTAvNDg1MDY1ZGQtMjRlZC00OWQ5LTkwOTAtZWZlMGQxZjgxYWU5L3RyaXBvX2Jhc2VfbW9kZWxfNDg1MDY1ZGQtMjRlZC00OWQ5LTkwOTAtZWZlMGQxZjgxYWU5LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3MzE4NzIwMH19fV19&Signature=ZYjaCxG-zMhZN8vvDLsVC9F3OBaOH57d0OIE3RCq-pDAGyAbuVZPt6RGxnap8mqkc3GRjIYPQ1gjcz9T2wgaXkpnruhgwPuRwrcYDBqw4-S~soiXsnAmu9XUOdqZWr0iNPZJU~Bk3o7gzLEpmbn3bg2TNPAnvHO17T4itUNYs3yHQmawf5D7X2Vlw-mCiZ806nv8HLiSJu-ZHi0nvMi7fqUmGvhNTul9w16gLzXGrDUbWb46Q0XQxb2ICsWG6pRgbUGSgRYyWAb0sUZ32IJuuGkx16aveAR7AN36VvCwSn9XUvptb7umUP5nnNvZmljOlFz771cLbEZL9DJTVM8WUA__",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260310/485065dd-24ed-49d9-9090-efe0d1f81ae9/legacy_mesh.webp?Key-Pair-Id=K1676C64NMVM2J&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAzMTAvNDg1MDY1ZGQtMjRlZC00OWQ5LTkwOTAtZWZlMGQxZjgxYWU5L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NzMxODcyMDB9fX1dfQ__&Signature=CRCj53f1qx7VzwfKbqMCY5aRczOhtv3bEBWIPP7X9h03fZCiwO46fIXnxxMtBmga8gE73FONF-PRP9ezNBc4A3ecatdY-mtj~cRndSKUM3akamFU5d0Hg~6FDphrQudXoes8VbZTyvzc6mzC45rJlOeIUOdsvxNKZAdv1zcFCO1pIB4cpt2NDpo6~O1vmoi5I9Pp6X6TvmvFi90P-6VoD~t-LS~lOuLBsCVPkcabBDTn~RhfUndRLLFLA6ixe8HrjXHBATPs640v2uzncT0b9fMAIrHvvZEi~HCrBU8qndtgFcXSHAcV3rGCRyj24DO8hpdKa4CtqaeZU~At3QkRWA__"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Yaoyu"
+  },
+  {
+    "task_id": "4d02e8df-762f-42c4-9f4e-95b4c8e966c0",
+    "timestamp": "2026-01-22T17:28:59.199003",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260122/4d02e8df-762f-42c4-9f4e-95b4c8e966c0/tripo_base_model_4d02e8df-762f-42c4-9f4e-95b4c8e966c0.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMjIvNGQwMmU4ZGYtNzYyZi00MmM0LTlmNGUtOTViNGM4ZTk2NmMwL3RyaXBvX2Jhc2VfbW9kZWxfNGQwMmU4ZGYtNzYyZi00MmM0LTlmNGUtOTViNGM4ZTk2NmMwLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2OTEyNjQwMH19fV19&Signature=km3EVnK-QEkMm75IZVcpvFZwOl3MCSWVqdWad3-d0xQLaWO-oNs7BvAezoiRk4ff2rML45OSLxIb31KrIRlUFPerV4M0u5dyoVqTpCN9uPhWkGUVry~Lx5HTUigXo2KFn417gS5bDi2VFUokSdcesSbL5pcRbxUnlO1BRcqIiCAd2Mox7eYWQd1xDSi4vcFq1nNZN14S5E9suEcVUxaR0X75rRaRqAcfdFjfQbNFEDbgd4SR3KJQ7x81km1jlxtqvH3TIEIISqcPDOevGhdkoc-eZ5OGyrfTn~ZKRQPItYqwOAPYtWkDn30XjLD8Op2eLMzQ6~e-59DebJyet00ROQ__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260122/4d02e8df-762f-42c4-9f4e-95b4c8e966c0/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMjIvNGQwMmU4ZGYtNzYyZi00MmM0LTlmNGUtOTViNGM4ZTk2NmMwL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjkxMjY0MDB9fX1dfQ__&Signature=oipnBggUafpzTP5JLUjN-eRnTagkDF7qwVmO9HhYAGEXhQE4SwO5PhGv-Yh~obD4EC-7cXy68f1bsZ664ZUf2PDuDqc68PWSvRLkmP2EDad0i9YM2Ya1fpScU8oQoxZG6GrcYjgm7~JhlmsGjk-YqWow350IHsxKheoezoxpuy0JIx51Bo2mkKnG-N3xBLEL6ObW6q-q4qnWh1UTa8qSKBO8A~Wl50OkKq1rNev5In6wHpzTjnr-FqE4t~jwBP6sSk5lmsx52pH8hLgCaFP6JNpMex~d3U3kWgHXa-mJW1kjU82mt91UL-qtVnoZvMywxIxnUAMlbypTV90QSVX-AA__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "StoneProps1"
+  },
+  {
+    "task_id": "859d7806-9d74-46cb-9fbc-75886b4d84e5",
+    "timestamp": "2026-01-22T17:22:11.006316",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260122/859d7806-9d74-46cb-9fbc-75886b4d84e5/tripo_base_model_859d7806-9d74-46cb-9fbc-75886b4d84e5.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMjIvODU5ZDc4MDYtOWQ3NC00NmNiLTlmYmMtNzU4ODZiNGQ4NGU1L3RyaXBvX2Jhc2VfbW9kZWxfODU5ZDc4MDYtOWQ3NC00NmNiLTlmYmMtNzU4ODZiNGQ4NGU1LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2OTEyNjQwMH19fV19&Signature=xlIxZSkXtB~xVONaJTsMnDq4Hj3FZMiF8R7m0iJmc~S~wjJReyVu3W-kouyhfozlOZmTa6BiipFJTHqUv-ZRYnLMOFMqZka6wRcGUT7kJ4V1V-EoAoyNOqbR9yvYgTPiVoY9f6qfcRTUtir733i-mMpwA29SmIlqAh8LNVJ-1NpbkspB7byp13tZUY1D38RNcfjAXx8zhXCNodmkToHRvq8TlLWnYTKYSWfNY1ADp0gfcaww-waYzaIPLv5exDkEy0u4nRiqZVrSDAdnyFJKi1HXef~pNQxnzNdhFwOJPmHnVXcaGCrQM7egvKwMdwgHfe~XQFqx8i~Mlj8PtgYEBQ__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260122/859d7806-9d74-46cb-9fbc-75886b4d84e5/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMjIvODU5ZDc4MDYtOWQ3NC00NmNiLTlmYmMtNzU4ODZiNGQ4NGU1L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjkxMjY0MDB9fX1dfQ__&Signature=HA3NY1xmeJGusxUTeqeGH~clfznxXLDJnnYPQ2Hf28K0le9m40GFRAVvEQkELSHasjyGBW5PjOfQ6dF7XbFMtITW6POsJsG~WgC5DbXsMPI1G5l5hfNlNBH~gOP6Rpo8tXa1lJGr4EHIlRDvau3hN4scsOClE-vcYjHC2u7cdtWr6M4WoXyZEGXFqIVN7RwYhLmf5xIcsCkH3YanKvt6OACu5Bls6a3kO0zIbuxddSrfezKwIgxFX6GtndWlS5FyZ2mgH12crZ6Pnu3wjlLYYO1e9DHkcQ446AqZzKu8S29zlRHDHi~FoMj-6iSJ7LDFVLRHejGKFFz2VDb4JnQZqA__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "StoneProps1"
+  },
+  {
+    "task_id": "18937e34-b31f-45d6-b350-157098f1a889",
+    "timestamp": "2026-01-22T17:17:56.973290",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260122/18937e34-b31f-45d6-b350-157098f1a889/tripo_base_model_18937e34-b31f-45d6-b350-157098f1a889.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMjIvMTg5MzdlMzQtYjMxZi00NWQ2LWIzNTAtMTU3MDk4ZjFhODg5L3RyaXBvX2Jhc2VfbW9kZWxfMTg5MzdlMzQtYjMxZi00NWQ2LWIzNTAtMTU3MDk4ZjFhODg5LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2OTEyNjQwMH19fV19&Signature=toh~7R2gru8mXicAbsPXwLX8ahkrsBZzSHlNKY~XsFbgJoVpZHsfIaR4rj1SFJf3n2wlUhAAaDKNfxOmiwt~ef9s~iS4aLnKm~IQ~0kWFHJI7oTQsCgyrzEV~nClyYN7eiznqdcsQyOYdtul5pWCL76dItgho73S4wa8~i2fp1HHZmA9Mmya346DZxGdeELopY4klLfufsfaTjAb3~vGusk-Zn48LCLeCFaQH6Zc6BsLUpHEUvj-iRAJtqziqOWWDFE4LOf8ZWYo4mMXIiuMSfv5laHW8fUaESot933UcCfba69Fl8hZtjxwzm9NNuyosEjLmPjSZNCxAjwQ8dQ2zw__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260122/18937e34-b31f-45d6-b350-157098f1a889/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMjIvMTg5MzdlMzQtYjMxZi00NWQ2LWIzNTAtMTU3MDk4ZjFhODg5L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjkxMjY0MDB9fX1dfQ__&Signature=j~kF0wObaZDSXavcKTwJIsIC13OediYPdYCDf5dxuOsRpUQd2K1~cXL4YMmGgyzNv-GzwW3FFB9elzWwZBsrk9F1wzumkhKTQasswbDhLVxorN0somJJDMgO-SVecOYRWXAj0XKp115nhg9uzZfTnqlX3QTwyOTpwGDgkI8TMWWP5c39QC2TePGqn3QrHgy5rkeUNddotLwqCNzE6bDK6g1upG7z~y0sRHfDntGbo5H4Y~etUW~I5a4fwbC7p-7x20KIpB~LFT3rGBNkFUcccrV1If5Oo766Y0zeiSQD7IohgPtSwKuUhHpRBPCAJ4-oQzJKIg58afASZNwfuTv2VQ__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "StoneProps1"
+  },
+  {
+    "task_id": "155cbf0e-4060-441e-a329-6a9022ab59e7",
+    "timestamp": "2026-01-15T21:42:38.833649",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260115/155cbf0e-4060-441e-a329-6a9022ab59e7/tripo_base_model_155cbf0e-4060-441e-a329-6a9022ab59e7.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTUvMTU1Y2JmMGUtNDA2MC00NDFlLWEzMjktNmE5MDIyYWI1OWU3L3RyaXBvX2Jhc2VfbW9kZWxfMTU1Y2JmMGUtNDA2MC00NDFlLWEzMjktNmE5MDIyYWI1OWU3LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2ODUyMTYwMH19fV19&Signature=KGlBWblYenbe97Sd85DNZYaamFqgJspehwW5xdQdM6L1-KH1POaW6AMfvb9QM7jxW1A2XmmFRNohjay7OdZBqjALRGNhEzt9odpOzgWxL0ejzyy9pdF50L4tfHcSkLHTfAjbfkGM1wrHB6ovoVkXLJ3vV0YMMt5kRXIW2LEypVq4YgcwwvQnyz3tOiSQDZ32Fiko80Qrm0b6~98hWk0bNdiLIyEdCUPdYfgf92VJUseQhmG0Kru6wO1hVPkv7JKNYFXCOdZasTeYgBTndjEx4y6Bbl5XITkp34lRRY0BLp2r2~Nn2vEu2iwYMxGCdhL7T9CHsZzIuMWEUfUQI1sG7g__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260115/155cbf0e-4060-441e-a329-6a9022ab59e7/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTUvMTU1Y2JmMGUtNDA2MC00NDFlLWEzMjktNmE5MDIyYWI1OWU3L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3Njg1MjE2MDB9fX1dfQ__&Signature=pf~ynDFtLSKtJDWPgD~D7FE69JYbM1RZOtd-lCmuXdyat9aXphDRzr0lOx9r3QG5UAHcS8~m9uwmMGbsVaBqasWlB9CHYZpqBAoRZPzwMbPwoLThnO-OJFItxvz6EnN-LJdkgykOoOGd~xam8mBVWVka--sjwJEF0cthU8ornDkVGGb8F02rksxgYQtrk~S3fcaAsDr3QLWs94QKVmlZAxfbtEE0YAe-~m7timgkZkOADCkHLu2MbncWe9RMIK1CXhLfEV1J6AWUjYIfRagt6wHoeJIW~0iqFWo4PeaR~FZjkOqpCNI2GuqgnDVhnCcMYhIBvAkB4xRcQD~GMA4Afw__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Wood_Structure"
+  },
+  {
+    "task_id": "56f33da7-1fa2-452e-9190-05fe3fe3cbcd",
+    "timestamp": "2026-01-14T21:31:36.290570",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260114/56f33da7-1fa2-452e-9190-05fe3fe3cbcd/tripo_base_model_56f33da7-1fa2-452e-9190-05fe3fe3cbcd.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTQvNTZmMzNkYTctMWZhMi00NTJlLTkxOTAtMDVmZTNmZTNjYmNkL3RyaXBvX2Jhc2VfbW9kZWxfNTZmMzNkYTctMWZhMi00NTJlLTkxOTAtMDVmZTNmZTNjYmNkLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2ODQzNTIwMH19fV19&Signature=OCue2bBQdvqlMafwWUxv3F3OoLNxm~VnTNfW1udO5Z8O11QSm4gAiYChyMfGRsQnd9rBRFSLgBmgNGx~gbb~eaxNG8SpKpIIbkAB59NFpKqlc~Q5fdlURBaaKouMXUFGXyQH4Fs5Gm7Y2Cxoc4~q9nZXUb4xI95zCx3oU6SvWiuF1JVjkKPFCUDhqDfXnrD3GoWVP80Yfkj4rLOQnEcgnh-7Kfy~uNQf~7gZwQldSTE6JNBQSWrWIXeJaPeEzIYTiN2v6cGICnNKUItP0Xx73n6Ntv4DNs2bZ2X2leUtwskaG4Q35CC78nmYH21y3xS1MD7~~LRZTD2aWks6PY7EBQ__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260114/56f33da7-1fa2-452e-9190-05fe3fe3cbcd/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTQvNTZmMzNkYTctMWZhMi00NTJlLTkxOTAtMDVmZTNmZTNjYmNkL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3Njg0MzUyMDB9fX1dfQ__&Signature=GFvTqyFiqImdl0LrNTl22V9M2FZ85kbvBI~FKkaUU2DtGOfVvvMWljHySGN5MUfzofJZwtgy1V~CHnX2ICTHKtOlcpt-ZJZ~sVQq4uHUw8z6mhvX3dZgQLyxuqrOfFuGMr7AhbG0cJ18FZGI-wYksLSTcH~J4r1Mw5OPnI6dxHtAg05-injZCSfYO~6yT9XZrSOhlJIEVncebP~0HyBixCDHHrJVqnYmwFUW~L9Q6KjjVgeL6qeK4hMg1Dt8SXUZiaNB13jVGGd4EeTegsJKLGqXOtD65VUiV83R5kvqShc4ecG20Y6ntN6jYCK-GNDuYmttWMoX18tsuOnvTOFJ1Q__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Drone_Delivery_Locker"
+  },
+  {
+    "task_id": "6d2649e1-07ea-4b9d-9144-7403f2baf29b",
+    "timestamp": "2026-01-14T18:19:00.080798",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260114/6d2649e1-07ea-4b9d-9144-7403f2baf29b/tripo_base_model_6d2649e1-07ea-4b9d-9144-7403f2baf29b.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTQvNmQyNjQ5ZTEtMDdlYS00YjlkLTkxNDQtNzQwM2YyYmFmMjliL3RyaXBvX2Jhc2VfbW9kZWxfNmQyNjQ5ZTEtMDdlYS00YjlkLTkxNDQtNzQwM2YyYmFmMjliLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2ODQzNTIwMH19fV19&Signature=BPj-r6V8YvlmB1c7-aDZo~ThPnGFEOGlq~ThJX5hbzyYdraiiT67aWTidW84YZs6YTREGLvNCHCdW1pH21s3qqzSX6GbdqDCP9IdG6Qd6ZqyFFb6dsnJCvryrWO69b7CtpBOh~xPcUlyrd8v-e1oviVACjLOTrpB3T5R2Sgtd4rP3Q3YqS4GSHGBy3gNOlm0GMI0S-qq7XQdMiY2W0ts7l-mOPEx21ZXnvoeWl2jLoWiOXTArwrz2lBt6T~8TkyiEJGYUFirmWsZ1Q6uMR2WF~a9K4gvrA8sH-n2xZeKHuq~27xwBW7pHFhjTWEfYxnQsgpRi8OWl~sNN~d5-dpxzw__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260114/6d2649e1-07ea-4b9d-9144-7403f2baf29b/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTQvNmQyNjQ5ZTEtMDdlYS00YjlkLTkxNDQtNzQwM2YyYmFmMjliL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3Njg0MzUyMDB9fX1dfQ__&Signature=dYYN6R-5IbmmD9QDt~zSOXL0QWnBH0bwjH5xx~vl~RCWr71aXB8dzQ3OBOCXPk0M6ulFsINyEPXLkbpWDaetcldb4Dw8JBOV~wKHnEp~tezT-8bX3ftzvbvRKKs4H~xs1KuSGvZw8KTCIDIjaruN-OScBpN3NBjrEQEC0Q4BKQMPiBNrGcnxF68I534R3Gm02Fyqzx52zLGaZ399AZhpSJ2yCne9WxV1eGbu~6u~WwHUTdEJN7rk6TGV2wTWXjyi9xNphuBVe5le7I6h~6UN0nBHaztZbDHKgSeue9gHncLGH4-srb-mRc0ChrzA5jRzTJTian3aUDDei4zZ-9OSRQ__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Taotie"
+  },
+  {
+    "task_id": "3f2d9178-7a7a-43de-82bc-0ecc1da8e257",
+    "timestamp": "2026-01-14T17:58:05.458762",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260114/3f2d9178-7a7a-43de-82bc-0ecc1da8e257/tripo_base_model_3f2d9178-7a7a-43de-82bc-0ecc1da8e257.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTQvM2YyZDkxNzgtN2E3YS00M2RlLTgyYmMtMGVjYzFkYThlMjU3L3RyaXBvX2Jhc2VfbW9kZWxfM2YyZDkxNzgtN2E3YS00M2RlLTgyYmMtMGVjYzFkYThlMjU3LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2ODQzNTIwMH19fV19&Signature=dc5beun9DePZ8W4HDekee6fDGRITdUY8BytAbFaoSYG9gvI9MW9zxBvbK3J8EalvbB6sTkX-Z6ru3icIAn3DdHDsCtqWHzB1Ctp20-utCU-juYJZ6OrfFCaH0UeQz-2aheqZ2grMDLTLLtd-Omd9SkMJNhV5SqXhy4Lq3ai66OfI8xhIQHTrHl95STSkdmj2Wy~wYXcH4vwi8LnYzyMkgy~EHT9v3Fc5baKw3iRJZgn78ryoJsLKdGW3pNokGNdZxz9j71kT~j-Tz7Jl4Or0vP4Wvd1LpoiblYMPQxGwKbHCxcg9OVcyl5M6KF7RyzVwD7jw3PlxS55cYiF81yS2lQ__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260114/3f2d9178-7a7a-43de-82bc-0ecc1da8e257/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTQvM2YyZDkxNzgtN2E3YS00M2RlLTgyYmMtMGVjYzFkYThlMjU3L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3Njg0MzUyMDB9fX1dfQ__&Signature=sJQANPkOFN7HyowflxXelNUFFXK8mN0m2oj46cqsebCo3Q0RqpxsJRqiBzPSNrVQo6Ligjt5H28~Dph0lmnCjdwd7hxUn8OZDTHHgR9jeaHPU9xKPbNgM6CMCRx8~o2736v2K8t1GDsTF5j~VOHBEM72TSzOmUXD1HIzd7hZ~BFS-n4ozZTbfrsP1Ztc9MsajXeEgA4FS7e9wwgpDeBTmfr9f96v-U-AcLkqPGnHJ8RtjUdRdrxzHBNuQ4fKwDUJ4Ob9Yh8g6eRvYHDExW8DvHS8UhbSebmzzS~x~1jHbSMiTQTXHQwHb7Osq3z1YqmtUGiwu78BRYwAhXeyz4QxVQ__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Taotie"
+  },
+  {
+    "task_id": "0592b31d-0806-41e3-9fca-6b96772eabff",
+    "timestamp": "2026-01-14T15:04:15.218081",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260114/0592b31d-0806-41e3-9fca-6b96772eabff/tripo_base_model_0592b31d-0806-41e3-9fca-6b96772eabff.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTQvMDU5MmIzMWQtMDgwNi00MWUzLTlmY2EtNmI5Njc3MmVhYmZmL3RyaXBvX2Jhc2VfbW9kZWxfMDU5MmIzMWQtMDgwNi00MWUzLTlmY2EtNmI5Njc3MmVhYmZmLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2ODQzNTIwMH19fV19&Signature=OJQrxWv4AOerwDcl4q7j7VL62qC~ZzSscqFQ5POUkPbPqO0JznstJtY4EvqAF0rdUe6Kjr8woiduDjTutN0HDV2UYW3oGU3puX~1FiX8x8lLMTT~74-9-xsnxFAS5lPNz-UIqaZPBa8zhlYV9YFZ0gRAE-b96VLGEiNYe9IupgxyNATeP6QN6MhxyJh5vnSjdLDSHC7RqDuZa56nGytv7UF0m9WGJ3sM8LcThSB~abf7a8NSRw6kAL2eeZXfLbZqkLXUu7JZwQhrRbstwut2yWIdStoHbypd1qzq2Y78gGmdIF4Nxi4GFr5HEig33rdMgoVqrv4cG82DH~WUYd7lYg__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260114/0592b31d-0806-41e3-9fca-6b96772eabff/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTQvMDU5MmIzMWQtMDgwNi00MWUzLTlmY2EtNmI5Njc3MmVhYmZmL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3Njg0MzUyMDB9fX1dfQ__&Signature=PwDbqmLmrhpsyW0nSAyxSFJvwjb~1sb4F8LLmRXKdyQ~g7GVkVAV6gSSqpLWwlH-BuW0BZVkAfK4vOConWukh9Q4KPjT3v7UArho6SF0uFl2aUDMi2cBtajYNioG9MAMJd4CHnimikum0psC8Y~zw6ubS5~m2HJcRPq-a~Z9-gOUs0jowZPrx2jXBK5xX~rbkRCN1CjUJXYzvJUAw3LVqvNuziDuaD9S3llyVkCeGxqzlpLcu6O8JslgenwZbdvaux~Lgj6HRIHtJPBbnRSLAxsRH3syStsSugAYgGkPaHxW9cjgHQ28bCdb3PlUMSDbd1SrGEjxsmGP4yt4YIcu9g__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Electrical_Appliances_Miscellaneous"
+  },
+  {
+    "task_id": "a28cd48a-3234-4b53-b881-856e38e9ed10",
+    "timestamp": "2026-01-14T15:02:26.148760",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260114/a28cd48a-3234-4b53-b881-856e38e9ed10/tripo_base_model_a28cd48a-3234-4b53-b881-856e38e9ed10.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTQvYTI4Y2Q0OGEtMzIzNC00YjUzLWI4ODEtODU2ZTM4ZTllZDEwL3RyaXBvX2Jhc2VfbW9kZWxfYTI4Y2Q0OGEtMzIzNC00YjUzLWI4ODEtODU2ZTM4ZTllZDEwLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2ODQzNTIwMH19fV19&Signature=wu47gJWU86RhKUpqqpVLZCuE9V5thGJHIs1L02P7GOhHmI-nx8-OEA6mc24fAsH8tYjX9XFYyPa6L39OwgLKueu935qvEDGlr6Lr9yRh2lj8bHLyQknRbz8~qmNf9fObqO-nSpmYs6iTJB2B2Gm29H8n1LUfWUHyYkdafXS-SASwu1kTKKktjWUYBd6Vzk86XQvSgSpnzI6yXJDDFRs-nqDhQUaWqOdhKirEXKoFUpTwdke7JEYKAySt-OC96Vw5lE6nytKTV4xtS~bVJ5h00jdBteCJ9ndacUPozW38rFGbPQ-Wf7kX591M0zwA53R6zTTl71SsgWNM0BJ7bqBx9Q__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260114/a28cd48a-3234-4b53-b881-856e38e9ed10/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTQvYTI4Y2Q0OGEtMzIzNC00YjUzLWI4ODEtODU2ZTM4ZTllZDEwL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3Njg0MzUyMDB9fX1dfQ__&Signature=ivNzoyLBEvudrH9DhHh-gSwH4wGBqmC5sR5V9RKPw5D2pP7onfCIAwofsL8v7HLPY4qxMNT57l3He7tNCfO2Qmh~HpSY9iOsPwvrOkP6HPuxowbL1FzkgK3d3I1OjTyFGG0KjNcj5GmS3i-1tMEwH4GxZf9Rp4It3f-2NiDbqFeO2AKAVpYYDDV~fb7tNKKtWIbULtaIFeZ7NAKJm~k0wD4jMOuhTev0DZtH4sGdnk77r3X4EPBboHzi2DSxtU3pnXSavgVTlEnkqMR5Hh82Qbi2rVxz6q5GR1VzsIdpbi9usax~Owm7PlXm55EnVOlr-w4dEAtoYgRCDoQdOTVlNQ__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Electrical_Appliances_Miscellaneous"
+  },
+  {
+    "task_id": "d2545db4-2d60-4008-af7c-355e00740d21",
+    "timestamp": "2026-01-13T22:24:35.424670",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260113/d2545db4-2d60-4008-af7c-355e00740d21/tripo_base_model_d2545db4-2d60-4008-af7c-355e00740d21.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTMvZDI1NDVkYjQtMmQ2MC00MDA4LWFmN2MtMzU1ZTAwNzQwZDIxL3RyaXBvX2Jhc2VfbW9kZWxfZDI1NDVkYjQtMmQ2MC00MDA4LWFmN2MtMzU1ZTAwNzQwZDIxLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2ODM0ODgwMH19fV19&Signature=XuK-tnZcijEuAaCIvCwsNLkOamnotwsYsm76XrhvaE51ZgHCkbWuWV4JHMNm1gJe0CdfF6NaLLN51XAIoDr1k22ZEXs4lm-EUIuEfi3LZ24q-7FuN3JVgiXVl4LR2BzxAdd2RAft-R9zZkABHW80CxWI03wqHKvXWIah1e-DXQ5lL1obPUV0S1Y9ReKZnLX7f7F7UmrHxagM693JqMj2mjB~Afh7gzP0O8cZSsIdyvjmabHLiahBIaxQdlQxrskzDyCFsP6qoMd51eJJLtyhLVF~0ifFS1udIg8eCSwtsZlYEm-t6knuzEl5nJIv59UXUhQSwnzvo5rmif~CZZRDHw__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260113/d2545db4-2d60-4008-af7c-355e00740d21/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTMvZDI1NDVkYjQtMmQ2MC00MDA4LWFmN2MtMzU1ZTAwNzQwZDIxL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjgzNDg4MDB9fX1dfQ__&Signature=P6HyG8Uk7Zh~ntKlgHsqsRKD9aMvNwo9M7xL9do5bq9Nlidea8dDamJrhDy06v9W4MKkTpouRCi0KdF93PXRI4X5eNEUzwAHUEwGlDENyeI~vQOzIr-bcMsryV6hZiW2JdCNODfHwvLx7LlxhkRF15~MSfrEtoR2lK2ufLv8brNGWDV5oMv3tgsQNBS~h8tJd64pr7pWdT~A2UK0uoHHXynircVPh4V9j8OhYlfTsVqt9NlMjQlyEPjtUlcd18NQhURNYxJm80x~PMWuJLNZWglXmSquCLUABJ01Df-5il5derwc~FzTbaE94vR7x~yIhqSUkAUEJKMU7gi4W3SnJA__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Computer"
+  },
+  {
+    "task_id": "d45248b8-9262-42ff-9301-38bca02110f2",
+    "timestamp": "2026-01-13T21:04:24.208075",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260113/d45248b8-9262-42ff-9301-38bca02110f2/tripo_base_model_d45248b8-9262-42ff-9301-38bca02110f2.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTMvZDQ1MjQ4YjgtOTI2Mi00MmZmLTkzMDEtMzhiY2EwMjExMGYyL3RyaXBvX2Jhc2VfbW9kZWxfZDQ1MjQ4YjgtOTI2Mi00MmZmLTkzMDEtMzhiY2EwMjExMGYyLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2ODM0ODgwMH19fV19&Signature=HQDpOWmShPer8eWBF1RLUfgWm1nkMOWnhWB9K6lwWMgLilz1AgoukrfBTsFcWgMb7dD5ZPgBirdCaTcbKJ~nBLfu2Z2vsoeNRVHlKBiMUGxc3OM9JJdjclpjkGnWCmFQAvfhRsgT82AcE8NvkIWYiCuimBlzhTVL3gd51rtXSbpyMXDRXWDgAh9sZ~jfZdS-H39EoYZUS9cNJ3Ct0gjUS~~FW-QPwiw2Y~0zTI2IY55W1ei8t8xekeRGxiaujy53W~K-NtL2ErCj8t~xlM-vKN0Egae~TE6ntVHA5vD1Qg~WNoJeAVe4YysR9Y-vwYZLwVkli432SdxaI2suA~LNsQ__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260113/d45248b8-9262-42ff-9301-38bca02110f2/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTMvZDQ1MjQ4YjgtOTI2Mi00MmZmLTkzMDEtMzhiY2EwMjExMGYyL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjgzNDg4MDB9fX1dfQ__&Signature=jEkg34vHvhlr6BWB~xN5hG5HJL8F~STo5oOOnPcmSQnYKyTHg1Iym07KJgVltZITDZ-4G2d3lVvirtLc4fy~rnj-BWrMQV0awC4aym264dk2e35oIejikqOmTgyxW3jfpIgQHX7cewvWTsdc7bM2RMgaiNzqtMazlWH68rorh8XnxyVw7coe42sX91zKeercsHOBtnTBqiFx4qVncHJkSRB-aJLaSNPMM68ilQ7jXy1Yy~HOK6NCp4gAw~~O0U-ZPHV2eE8kXGM11lbvEGreBd-Yp8gI1niXHT4zOWaWOT3DEBUhW3EtorMo979XGREZIKIDwOY-MWixipKzjaDbSw__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Common_Cargo"
+  },
+  {
+    "task_id": "80bbde4a-543a-483d-9bf2-e781467a4769",
+    "timestamp": "2026-01-13T18:20:42.263500",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260113/80bbde4a-543a-483d-9bf2-e781467a4769/tripo_base_model_80bbde4a-543a-483d-9bf2-e781467a4769.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTMvODBiYmRlNGEtNTQzYS00ODNkLTliZjItZTc4MTQ2N2E0NzY5L3RyaXBvX2Jhc2VfbW9kZWxfODBiYmRlNGEtNTQzYS00ODNkLTliZjItZTc4MTQ2N2E0NzY5LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2ODM0ODgwMH19fV19&Signature=pRO0sWKAsyhM6Y~vH29znUdjZrHGTsRnDY25QX-gIlZ81XaZcc3eg2MSKK7pZrDJPYeiU-DguDlb3BO78IT5YALLnXAViBINeYaYznrhVQBMJB6NSFPyTT~OndLY~63pCC1vib~m-Pg-EJyNr4Fo86PFOFdfel3T4BYajI~hI6Qbn9WXBlPVBHuYZVtyOXuelz8JwNgptozg2-DGAZ~0vKXAx9nG8pMM~HJ57MDI6f2BzCG2707xwUHRPTTboGZcqryIcb7cgxU9h8yA7tP4H5LhxLAkz0OEP-j10O80sp0lqlgxkKbFeg0izayHnBXFEvjSBdisrLePYBqVNbMIDA__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20260113/80bbde4a-543a-483d-9bf2-e781467a4769/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNjAxMTMvODBiYmRlNGEtNTQzYS00ODNkLTliZjItZTc4MTQ2N2E0NzY5L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjgzNDg4MDB9fX1dfQ__&Signature=l5UUFf-2YJsokBluZ5toobr2HIh1JNkXcp3pAy7P8huAIWcZSxDCRKiViR5TmRVpRvHex4hTaGd97-PM4EAZjLeCN1iJ~vC6hd8bOEZSII8FLhA-b~fE3aDxAZCzzFJXajVV4Z0LhF3JmLn76dT4EGdiAp28XBsztJjSCxmr-5Mj~Vk97TA-Nz7~JDYJplceYg7s5GCbgB6NAlEj~7muLsV3img8Wk4OmB5DU5SltXbywTYI7rDn2uuCTIvCmouXJocIfYRLqw-TUc1dkIj0DvV3F5XricF4hZU748hPkln0AXWVwyU8QJ4iwTXDUaXP~gmhLwnqY5w8IJcWcyw3tA__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Delivery_Tricycle"
+  },
+  {
+    "task_id": "9251ccf3-cac3-476a-9955-c06595b3b072",
+    "timestamp": "2025-12-12T14:56:35.283193",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251212/9251ccf3-cac3-476a-9955-c06595b3b072/tripo_base_model_9251ccf3-cac3-476a-9955-c06595b3b072.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEyMTIvOTI1MWNjZjMtY2FjMy00NzZhLTk5NTUtYzA2NTk1YjNiMDcyL3RyaXBvX2Jhc2VfbW9kZWxfOTI1MWNjZjMtY2FjMy00NzZhLTk5NTUtYzA2NTk1YjNiMDcyLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2NTU4NDAwMH19fV19&Signature=i7CggIl1YaqVkTu~eVRaL1RD~yPN5p-CUJvWuVY5bMCJLHEpCkMSBT-ROPfh69oFS1yrt-HnIFMq3SB~wVE0nkFV~kXfrFL0GMg40l1UrY0f0GwFrUVLQWsg0YzqbIC9bZJcsEUFvA9G2Y2rkMFo5exN~ZaTKo~eaxRUY5HsvUp4bjUQLerRkBtVEN9N6Q1~Em6X-nkQ9tmnC5beX15wKSXZUu8XOzrCGaIjJMTBusKgR-J-qP0k~MgcOFy17oEsh-EWg08HogB9AVs4vl2Grc7fB1~wu9Rd6Wo3VIBC5j6slSFvkg5MPF~SPmqmDrCSKoWWwwDZJ4QrFw6EwlJFmQ__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251212/9251ccf3-cac3-476a-9955-c06595b3b072/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEyMTIvOTI1MWNjZjMtY2FjMy00NzZhLTk5NTUtYzA2NTk1YjNiMDcyL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjU1ODQwMDB9fX1dfQ__&Signature=IsrhbFuUMyteSiF2NBvPX7OafxyGVZhbzMNVSy7LMC4bkFI5yuuyjTy4zHQ3yIuE~7QS18LYmJUUTf3ixqidX01lc4MtJpLnrmU61rfpw2LQ1XQZC1eBjv6n8vyCkKSFoHd2j~bpeaLpmeVXjUtZBd6JTCtc2KH~S2ZctsjSYWa-x5~qjFUFUvvV-91RfMnkTC5oeQFlKNSOCAPDcZYWcE91JdGSSOUz8-0SuTpbjPcOFBggCWxxtWZLzRWI8fvVz9F5lmHFwAZn8Fpx8mp7BtRx4hBuGoecMSxoW7srxA8wAh7kENRh2Y~4p~lmElcoit7MVJ1xP4S5yvyJHNAfeA__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Feilian"
+  },
+  {
+    "task_id": "16ba9edf-0d67-44b0-9a54-32ab189eecfe",
+    "timestamp": "2025-12-12T14:54:35.358881",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251212/16ba9edf-0d67-44b0-9a54-32ab189eecfe/tripo_base_model_16ba9edf-0d67-44b0-9a54-32ab189eecfe.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEyMTIvMTZiYTllZGYtMGQ2Ny00NGIwLTlhNTQtMzJhYjE4OWVlY2ZlL3RyaXBvX2Jhc2VfbW9kZWxfMTZiYTllZGYtMGQ2Ny00NGIwLTlhNTQtMzJhYjE4OWVlY2ZlLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2NTU4NDAwMH19fV19&Signature=LeNFqJYQbgXiLs1h1cxdT2srs94GOUx3OjIIONzFQ2nOpQyqQyVs50DNIEmSLtUZchWt6MpV6oSnu92kE6eApQnT9-u-~OoKyDef-UuXRDmCCrnFE5kY9iidNJBY-ERfmirVfSB4ezTGk7SB~gOskoHx5svKwkhDtcbPBPbEPc7Sh6I0bjWPqs8MwUwhgFLBn1YkSeYCgSX0i78JPMGfaDgX0~5R3AuHTmKeB9FZJELAkV9lZbw3hT~bQ6NnbuKyFagfDdHy-g4G-rFz4FGK9ITsjUjTHH5TCUQ3ga6Fzb5k4L4HRV9-MoEOJBXzx1ihlIEUkDogRl3ovBjTAgjkpA__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251212/16ba9edf-0d67-44b0-9a54-32ab189eecfe/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEyMTIvMTZiYTllZGYtMGQ2Ny00NGIwLTlhNTQtMzJhYjE4OWVlY2ZlL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjU1ODQwMDB9fX1dfQ__&Signature=G8ERyi1j7A9-DgP52~CQqns6UtRRQ0ADMCzTYofG4ovKvWbFB6Dan1-S9kT9~IsBel~W-RPCaWUireFsqeETpVE3dHjKemDhdCOju8WBJw4pt6VM6yNxisW1RBAgE6eQrNjiww~bJJyYaMkBgWY2XvjK~P302zuiZP1bY3m9EcGBqMqWsP-3CSp6GNd973reShHIKB8nkvf0oN7DZaNJQO2tCgc9k2SOtqbQOjZEktt~ii5cX5R50DE-zg-lVj3hYiYx0GFjdLVbfSQ4h6ml0iiosqnm1WfwAEh08DKRS6GN0QIiY5kQwcMyulPoXYmi3usXGEB2kDfjIVA9gHO2tg__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Feilian"
+  },
+  {
+    "task_id": "967908e2-aad5-459f-98dc-c08d26c0315d",
+    "timestamp": "2025-12-10T14:26:36.537489",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251210/967908e2-aad5-459f-98dc-c08d26c0315d/tripo_base_model_967908e2-aad5-459f-98dc-c08d26c0315d.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEyMTAvOTY3OTA4ZTItYWFkNS00NTlmLTk4ZGMtYzA4ZDI2YzAzMTVkL3RyaXBvX2Jhc2VfbW9kZWxfOTY3OTA4ZTItYWFkNS00NTlmLTk4ZGMtYzA4ZDI2YzAzMTVkLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2NTQxMTIwMH19fV19&Signature=fQTPQaFab7xGDzBfRXJskz9QToJYmKgXlyAT1pTPZRn975wlH8wsXQXFLMXvNy6gucY-9ef4udHhEJucixbylyhWWzX4l9JxABI2qzSXCZl2A-qjJvVmEr06dBIgmLX~Al7hw~ooIIruA4AEkqlHRRxdAGQNrZu37uuPEhulN-9N67Lm9aYsSbdHfgu13wlKnEqctb8LvJFwpt98Mun~peGxyu2tYeA5xNt-ZYP3mY6720Zf3EJKxdX0pHeIRvlw~xrP80mmKdJn9ZjXnNjxpmXQo2QTy~CLvErpWMMwnY3piVqxZLGPosayXFWmqYj~nredXNVNYK9dtuU2x6LV1w__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251210/967908e2-aad5-459f-98dc-c08d26c0315d/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEyMTAvOTY3OTA4ZTItYWFkNS00NTlmLTk4ZGMtYzA4ZDI2YzAzMTVkL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjU0MTEyMDB9fX1dfQ__&Signature=PL6qbKCuPN-99qAgezOrIp6UqVxTQKLOEhd9XVdeBfdttnf3YnBpnmkXTQ9ZUqzQkENHmSUE60J0iSzDQpzBJhyMa29QUMbCDXVF3J-yzU~-1Lzdh5aaJDfkHO9Nppgk2S-d4MiWnmZ3PAAbNmYIl58jGpEAAO~GZQh9NvMt1OGtrAanAvdEZCyfRwLaFjMe5Z7SHjtvDYoNIM6NHJxPlvaGk6tyA4L6a3gBNreWB8lJaipD3RpYQVEiZAZfeQwyvsrGfVA1L~zxWDzavXEPwzF8jvYl1tobd5oE5r-0qBTP4uoHz6UEAUYsZaII5Wd59Rx53iySy-oQG4Fv8KgEIg__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Zhurong"
+  },
+  {
+    "task_id": "530a06ef-fdf9-4485-825a-b4b0686fd609",
+    "timestamp": "2025-11-28T20:42:16.162279",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251128/530a06ef-fdf9-4485-825a-b4b0686fd609/tripo_base_model_530a06ef-fdf9-4485-825a-b4b0686fd609.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTExMjgvNTMwYTA2ZWYtZmRmOS00NDg1LTgyNWEtYjRiMDY4NmZkNjA5L3RyaXBvX2Jhc2VfbW9kZWxfNTMwYTA2ZWYtZmRmOS00NDg1LTgyNWEtYjRiMDY4NmZkNjA5LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2NDM3NDQwMH19fV19&Signature=Z3yfpGA7iZgwKyDobFyHam5jlIJqiBoUYoFVoxQDSJG2y0UGnDnJdS5RV1z8sQhwsslmFGX3tPQ-4GBCIPdsud1h5sL20GfwxRuQ77xpyLynzmN5RKeX~IPKST7sCKv2xlTkor1Ce2EvxADVHWfrL4lKtTOPpZsJ0YlRtonpbfWWVrPgR1dk76eQs56GXsfLSYQtAxq1bQflohXjdnhZqZTDHbrC~xYNKHERCT482SU82HZVkh-EGryt32bMQ0wP-vVpZa-MlGe2MvpGPo82bWvvNpR30HKDk2P~5~Q73zQQ4qX~Wfsf9nnmeYqtki8yWPXuC-XNoy0gc3n0AZSu-A__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251128/530a06ef-fdf9-4485-825a-b4b0686fd609/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTExMjgvNTMwYTA2ZWYtZmRmOS00NDg1LTgyNWEtYjRiMDY4NmZkNjA5L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjQzNzQ0MDB9fX1dfQ__&Signature=sWCgkWDx406wQrkKyfJy1gdlyskFPn3lLX8z1u33WCALwuG1FrKn5A-MRih~sl4cZss0wEGzn2mRalvGTXZnJjpvYYKVhGac8TsF5HbYWFSVGki0-VVelmB69k57t1RnPXnkCj8WfJez5V0FjlyXSHKGnfaNintp6ti-WmaQwP-92XQaJ9PZQKK6ioJBPP4Ql-crY9SdMcnxWAhZdSkW7k67SOdz~833mXqhbUHjjzToii0C9ZGAYT8AqWDsJ1peQskOxjLxBT4fOw~lhyIcRrO7ATxzEhBaaI18DqM-ozu56czI1264QsD9P1FoqQYAziWXdx2Ru4TIBDvd6Drpgg__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "GoldenForg"
+  },
+  {
+    "task_id": "b81cf454-6b52-412b-990a-4dc654e3e79e",
+    "timestamp": "2025-11-19T17:02:06.094803",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251119/b81cf454-6b52-412b-990a-4dc654e3e79e/tripo_base_model_b81cf454-6b52-412b-990a-4dc654e3e79e.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTExMTkvYjgxY2Y0NTQtNmI1Mi00MTJiLTk5MGEtNGRjNjU0ZTNlNzllL3RyaXBvX2Jhc2VfbW9kZWxfYjgxY2Y0NTQtNmI1Mi00MTJiLTk5MGEtNGRjNjU0ZTNlNzllLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MzU5NjgwMH19fV19&Signature=es6JZ5w4MumxXhfuYCMs~u1A-ITNhq92GsvigQgR58ZpBKND4kwxbne21hiMHeejnQpqTyQWUWHPgqPbZuZVGevTdN5QLkXrTjBTkqjcZBPENe4IuqZfUdFyONMzmSfWXc-w07mSzWbjGSdcfyXWdl3MtR7JO0xMGryN9L018eynAEfmx-7SA5E4pM4D8P5biXglW8D4aZz3b00S7mkHo6UILC2JdpVFpXdlR~qixdgS4FJTirVbtt6jMfj-owiBH2bpULgB5AAdzN-mmZ5aL7SvknL8EKDpZt81yNaXwg~gYNzlb-5doqiLpn5hrJ3~0H4A9yt1Ogjf14IiW4ISXA__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251119/b81cf454-6b52-412b-990a-4dc654e3e79e/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTExMTkvYjgxY2Y0NTQtNmI1Mi00MTJiLTk5MGEtNGRjNjU0ZTNlNzllL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjM1OTY4MDB9fX1dfQ__&Signature=YitgxgXa5XEqiO77oz9aIU9XDWfKMS2ali85wvja7q7h5X4SHkTdMKIHWct1YhcjFZifLgepSYQ7IKhDmPNsoEhPASdklC-nIsxmFr1y-PHFWx1iB3~b63EBlLwO0QfUT~o~mMa~Ttc-ywlkDNLrSJKUrIOLlQBMxF3njeP~YrTQo0hgNdseAHFtogLVxVGfvQ~8iLyiX1bIPhoiAIKyrvLCu05j3UsMqt5-T3fSCW4x3cme8zJYedqTAUp-quPEhN~IakYWbT-8PGIoJWL2sKe1Hehb8Lge3cxL1hrrSacjV1DDVJtwdDXp0ZhNZNsDiGzU9QMQLiQIdDgI4g6Q8g__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "DaliCola"
+  },
+  {
+    "task_id": "2633afff-6b1b-42a2-8c9d-075993e8cf2b",
+    "timestamp": "2025-11-19T15:46:20.081755",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251119/2633afff-6b1b-42a2-8c9d-075993e8cf2b/tripo_base_model_2633afff-6b1b-42a2-8c9d-075993e8cf2b.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTExMTkvMjYzM2FmZmYtNmIxYi00MmEyLThjOWQtMDc1OTkzZThjZjJiL3RyaXBvX2Jhc2VfbW9kZWxfMjYzM2FmZmYtNmIxYi00MmEyLThjOWQtMDc1OTkzZThjZjJiLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MzU5NjgwMH19fV19&Signature=W1jkqO3HgPFbgL8lBrea-sWG6wh7O8wsU~8d2RX1QCj7BzF-A3BeMV15y9MTw9hluezVHrWvejNUlGGD8r9QEHwldl2Ss0wagfiHSOgZqvAue3k1YeKbbgcLvREpNdM2NZPmrcsFGEGRhUm8K~-2tC4R352zB6iQrpNCYNg~gS32x-oWEjyPXrdX0gIuSHF9wenkRyokndrpYiTAGYl6gVa9thZuD4gSPDfxyniCnIWsN7nXtxoI4ew-9zTl3aAIuIsxox3ev87MinlBoGh8oEalkF0HYsP8uUjrNvjPpyLUq9sbykjBk4d4eMNp0d8cbT8Fvmn4oSmFIil5PEQ8OA__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251119/2633afff-6b1b-42a2-8c9d-075993e8cf2b/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTExMTkvMjYzM2FmZmYtNmIxYi00MmEyLThjOWQtMDc1OTkzZThjZjJiL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjM1OTY4MDB9fX1dfQ__&Signature=RTKftZNp9AeOVBTc58sk~cTk2hVprTDgy3fgehnBztnctwXwhpSS13yClGjjuRoKlcJaYBNova~6Gcrfkyi8QQAUEHjkwwIm0jXMqEbXQXy3eRYJVcho8097-Qq5G5X24RnIzieC~VRwMoGVBt8qMGpGgpT~NaAV62jtPoTvnQT147lZ6VFuBo6wFG5Dc0fbzNeDv9DU-t8krZ1UI~nccsT8DAGejYu-X0Hd6B74GmmgbsJzpPnan7BjaV8MTo5XIHsZAfF3feVg6KSJCKlwNRDPsiqypo144M9bQ1R6X8E2l4P0rKurCgyl5w3YQyn0gXXXH7e8uEgkGRAG7phpLQ__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "DaliHat"
+  },
+  {
+    "task_id": "5aed304e-a887-4b80-a90a-7f6988c8aece",
+    "timestamp": "2025-11-19T15:11:05.896705",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251119/5aed304e-a887-4b80-a90a-7f6988c8aece/tripo_base_model_5aed304e-a887-4b80-a90a-7f6988c8aece.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTExMTkvNWFlZDMwNGUtYTg4Ny00YjgwLWE5MGEtN2Y2OTg4YzhhZWNlL3RyaXBvX2Jhc2VfbW9kZWxfNWFlZDMwNGUtYTg4Ny00YjgwLWE5MGEtN2Y2OTg4YzhhZWNlLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MzU5NjgwMH19fV19&Signature=XyldhtKjblZzoJOB3Fl0uNd~3oC4biNNXbDWpxSjaqDyThexVPJDQykc814rejXYIPj~QoHwQYvzaz7gMPVCQzjsrmxqkN8n0MkL7aKkhAaYctyOzpKXJmZT-cOKAeA68ZEIUF3FBS2QvwbdivXkAFkejXT86d6V0SCpKqINg2EFboM~leVgvHoocLMPtUOnpTrnUB1kWyEUDld6i2ubRkdbbRVIR~RTt4q2plEqg3m5NpaoJ75cEyWwAwmzdxEK4ddD2~qLg5WOOH-XQPismqnAY3u0We0-VXhxKjm0dnvNQ5I5~6H7eOHYOEJFnRwndDkZgRPWFq6KlFJ2lPL0DA__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251119/5aed304e-a887-4b80-a90a-7f6988c8aece/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTExMTkvNWFlZDMwNGUtYTg4Ny00YjgwLWE5MGEtN2Y2OTg4YzhhZWNlL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjM1OTY4MDB9fX1dfQ__&Signature=KNmy~ViWmfADicncM9kgURptrr8~uBBqT0IDuHzkkIQJ1zxFufUmNpHZxkQLWpuPUMSVGkJyET9CRc25Qc3o5yH6O6p8rC---cme2lApccn-Ot3tG6aiw1pTgqNaFMVddypL0Fo4yF8TeETnpcmTyDPx8DN~iv95XA-BD2RqTNXYDz6yU2NnHSiErc~KkN0OyKS9r8tshy4F7Xp5MHhUOt8tuplm8NyGUDf9yGa5m6Rp9A6P~Q72iQE4~glRTaVMwqsruJHJ-z1hdZ17Vk97jkHcjzclVCVefiECB2cdXEaAtY0j2D9oYRLpsiVzplaCa8YnXqYQzveGOQZOWACqHg__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "TVMicrophone"
+  },
+  {
+    "task_id": "afa05308-6632-4701-a1bc-fb8f696bf98a",
+    "timestamp": "2025-11-19T14:54:05.888317",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251119/afa05308-6632-4701-a1bc-fb8f696bf98a/tripo_base_model_afa05308-6632-4701-a1bc-fb8f696bf98a.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTExMTkvYWZhMDUzMDgtNjYzMi00NzAxLWExYmMtZmI4ZjY5NmJmOThhL3RyaXBvX2Jhc2VfbW9kZWxfYWZhMDUzMDgtNjYzMi00NzAxLWExYmMtZmI4ZjY5NmJmOThhLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MzU5NjgwMH19fV19&Signature=QXnIdQGrr4dm-FffMGV2iEuGFbTyHyRWx8Wq4ZDoXnhbdz27V15PusJL1zYY9fowuy15ODcdeS~C1Rx6o8Y9reGVfPs3SxaLYaXtvnm3LxUQfbltbSwWIfmutFX9Tmhq2EoVqFVklXPPPnllEwvSB6AAKXShm1y6FiyjcGtc7ZM-3XZCdtW7h2zJG49XWhxRTmHSvArKJFiQeYYqXaiJfV~ZxJsPNDb67hHWoOdeQ1R5Iw1JwjTEoTA1RcEMmyYxKeDfdr2pJ3HBh9MQoXnypF6lPVe~pb5pNpshbEBvtCRPynM3YGiD5TmKf73UVQ1~q6avvqPptfl3EV4ADWWWAA__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251119/afa05308-6632-4701-a1bc-fb8f696bf98a/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTExMTkvYWZhMDUzMDgtNjYzMi00NzAxLWExYmMtZmI4ZjY5NmJmOThhL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjM1OTY4MDB9fX1dfQ__&Signature=pl0tOwR1xRZ0NN6iCtvFkGHNVGcGXUxoGUaj5ArzZ1gOLZkenmVHRIozh7k5aSbLp2z9thMVNzrI1gVhav1tAYffn1otaT~dcsg3mRxE9WFRR9mwihCStdS~X6GcoLk-2A83Oeq5KVKyeAI-PsgQY~kgupXZ2lFd4r7HjMWSB6qA1AcEjXm4Qeu2IGT89zE-yO2kewEFELNe7IUQkK9tm78YdGtYkShrEy9u036a-rGugOGOaJQL-sN0U~1SemSSS2wAcwDftueeUW~5JwIDH1qCiTUpQAvM90RXUSliKdHrs~GF~xMLtCxeZVfIIhko8sMcv8Mbp4uXKR5kez-omQ__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "DaliNeckTie"
+  },
+  {
+    "task_id": "318467d8-809f-4494-8b38-57c539f375f8",
+    "timestamp": "2025-11-19T14:08:53.497668",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251119/318467d8-809f-4494-8b38-57c539f375f8/tripo_base_model_318467d8-809f-4494-8b38-57c539f375f8.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTExMTkvMzE4NDY3ZDgtODA5Zi00NDk0LThiMzgtNTdjNTM5ZjM3NWY4L3RyaXBvX2Jhc2VfbW9kZWxfMzE4NDY3ZDgtODA5Zi00NDk0LThiMzgtNTdjNTM5ZjM3NWY4LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MzU5NjgwMH19fV19&Signature=kuaVnFxcV2~PtlBLGoncuVUdb2oUq0JZ7X3876Ach9iTMKZmUX88ZmTNYScvxim6o~nF-dT6x0DgyaOMxBBbPRkrmwPuwae7w6gv3zWs4YBeprjx5EBbqScsv89Dr1NUH8AHzEoVVajg43IEseK6Qj2iuudaa505IjFR6qgDBcXenv~Bl2x5PExa8RCapWfms0Mq128p7zj3Kdk-5Djcg-VFCfIdz8bytVTo34nvB0HWFklKPVjEuCvCSBNHRFdQGgXlciSTAR68JwU-NunasSSLY4emiIo4u9u2FJcBhVyVXL1WaCwl0qSIUogzAzytx~SKFT1KmlkEVQHe2oYqjw__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251119/318467d8-809f-4494-8b38-57c539f375f8/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTExMTkvMzE4NDY3ZDgtODA5Zi00NDk0LThiMzgtNTdjNTM5ZjM3NWY4L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjM1OTY4MDB9fX1dfQ__&Signature=sF5NEmFN1h6QFObAyTs~GuB-1PWdzQNgavoX8y7WBzgUtrkTmBhi20LQ0UxK4~1ThSG6zHtZUkKyisHa4kePqXq0SI0ilUxbiSBZ7HRl9JhLCMiS2FMyel00Qq6fqMEJSfWzf5c7nbiGy6JJWrBWJJz4Ka3ROB1-bp4u4YqVdx3dYVq0gD8cgJARS31TjW-6pib4G3SBl4UO0MDcvyENQKKBhHuZKgB3n4WdCOEKDHvv0bCD63UheA1fjyOLaLdjE4NibnUIuollz3F8GEsf2W3ychwGTOfZTFk4mofk0pfNu~GiY3iAdE6Da7oydtx0K1guBYAxM3u-HQB-y1NvWg__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "TVChair"
+  },
+  {
+    "task_id": "737e2bad-079f-4b0e-a800-0c1a38b1efb8",
+    "timestamp": "2025-10-30T14:57:30.334993",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251030/737e2bad-079f-4b0e-a800-0c1a38b1efb8/tripo_base_model_737e2bad-079f-4b0e-a800-0c1a38b1efb8.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMzAvNzM3ZTJiYWQtMDc5Zi00YjBlLWE4MDAtMGMxYTM4YjFlZmI4L3RyaXBvX2Jhc2VfbW9kZWxfNzM3ZTJiYWQtMDc5Zi00YjBlLWE4MDAtMGMxYTM4YjFlZmI4LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MTg2ODgwMH19fV19&Signature=X2Cat~iwifFgzjK8gLC5LIwLVStjxBEudH0PxgwLVihkYESD~~XBH6JPfWdTeDPRf2ScOc7Y-t8XP2RH~eAq9sf3DipLXlTtNxtLVtQhZOrZVNfligsk69UsRWXMl9u4EbNBvJceyo43RrYGjj9mOK6o4N1c3REf9Sbk2sGh5NbbDLounWiFOkYEIrOY8uvpkEjQzlzqoLG3uFl3NKyBPbRwAYkuoTsxKxWnEa9uiLtF1vobP~zyiAXiosofSwLQwDUzmTL4pMADCmf9YEu3gBI3~jmqyZ9R8iuLk-GpCNqoYo9oJquvaEh7VHMkEOku7i5RrfDq8O8pAqgncGrqSw__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251030/737e2bad-079f-4b0e-a800-0c1a38b1efb8/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMzAvNzM3ZTJiYWQtMDc5Zi00YjBlLWE4MDAtMGMxYTM4YjFlZmI4L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjE4Njg4MDB9fX1dfQ__&Signature=Gc-KLpG2bLHjdd8g1A3LS~uFykaN0KvuTRNaM6RUWG9Kyo3MCu5yBLLpyN6Ur8zl7xzVp~fSAGU0WAVIfi0tu1MKaBZvYQGIcp2Ntqo374NRbM~sFgV4EptTgEcJ9fvxqlWrlTyPnyZuiYC0iKihrFmV5rUiP-54fHVVd5hab-gMpH9aSaGRF9uB4Xt~YL3yj2UMnOGIIjePaY8648ht8y0azwvCFf5qvJGEeKRV68BovC7DIMi-8sPn6ev0B3gQxkLyunbQCdNYb-zVxs2RfkE2sKksL8zPLYmBdN4BiS1Toprbsw4jN-ptOSUdfmN~4xgnMAZiFJv0ha2lUF0Ipg__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "BurnedBamboo"
+  },
+  {
+    "task_id": "1ebd8d37-1398-4bb3-a744-db719e099cc2",
+    "timestamp": "2025-10-24T21:25:59.083739",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251024/1ebd8d37-1398-4bb3-a744-db719e099cc2/tripo_base_model_1ebd8d37-1398-4bb3-a744-db719e099cc2.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjQvMWViZDhkMzctMTM5OC00YmIzLWE3NDQtZGI3MTllMDk5Y2MyL3RyaXBvX2Jhc2VfbW9kZWxfMWViZDhkMzctMTM5OC00YmIzLWE3NDQtZGI3MTllMDk5Y2MyLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MTM1MDQwMH19fV19&Signature=Mfk6-6CR3WxEf9ZuucekjmJGvw-ejmIW1iwBf58HxAJlo5Gz~HGWCLw2zF5cV2Gs3a0eIvzfpqNRHmqLbXbMfEB6i4TLA9qRDcAtYupeDEyGq-HW3WhHZdJcuUbO9fLW7QCnwx4WH3fxN1Wx5WA5KRVhoFXEJncUyCmvj2HFwoP7~7UMfwFHJs8uhZG0pnfMtlQjbmO0cUxww1zaZda9IVrlsf2H6ZGXRjtzTg2wQX8Gp3tHEOywFdl3Iqag11YnFU30Crlx9mZ6qsyKeNxzQCGqdtDbX3qvNDQ9nAQbgnaE-yXP94i~hwftnTT5AA5tn1k8cdgxx7GPhFSuNa~CvQ__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251024/1ebd8d37-1398-4bb3-a744-db719e099cc2/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjQvMWViZDhkMzctMTM5OC00YmIzLWE3NDQtZGI3MTllMDk5Y2MyL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjEzNTA0MDB9fX1dfQ__&Signature=Aw3-UkTBaNmgXUaJiREekDDFtXJukeE4e3nR3~1E6AF5FT8iidOrwmukWMkhCJSVM0RolZhDTWv9CNrhObJWzOcUoOPvYA1eQWOuc0I2m4T~2Fu0SwzWINJuqENbd1M3C87RyZW1eetd569IBfe5y2HSkx~HoZi3mBa60uYQifbUsAZ9LXEzUyZbt2hQ7Myd6fByQW7bal4BA2rn3upM1ShG37kY2OSpIIRNIdzZPDJ4sZifCTuMufSJQL5MSnGNOdzfFxHfQpqfFBTkLGuHa5Q9gle-4cAWFmYqgrEP8JzEcnOLc5FvLGXByBtMJk5N5JG~aU5oMWkrBlabzPdQ0w__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "WoodDragonRobot"
+  },
+  {
+    "task_id": "fb66deda-8b23-423b-ae4e-629cc8d9831c",
+    "timestamp": "2025-10-24T19:06:26.088642",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251024/fb66deda-8b23-423b-ae4e-629cc8d9831c/tripo_base_model_fb66deda-8b23-423b-ae4e-629cc8d9831c.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjQvZmI2NmRlZGEtOGIyMy00MjNiLWFlNGUtNjI5Y2M4ZDk4MzFjL3RyaXBvX2Jhc2VfbW9kZWxfZmI2NmRlZGEtOGIyMy00MjNiLWFlNGUtNjI5Y2M4ZDk4MzFjLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MTM1MDQwMH19fV19&Signature=E3clVia74-imGkMxq6F-gEU39tJMQ88Krry0ZHKvrKmd5OgMDUVGTwjrAjTPA~fJta-SBj7PJP~Y5QG~~y~lo2uNcCnFtFiYYFwJDQg6RupkhbJn-~umrmkNZ4ndqTo6FAmhH5nUZ0-PaPvxC94539d9nZWSSC4wWDPu1z-W5TmYKMGbP3d9N~FuB2meYy5nmebqrHlUIZpENFNvpalvHTmndhse9nydIWiEdblnz5bHSMhvy3LC1abqvyFEBJMhLRl~EZaX4b6T04lVG0UtA1w2ew-YHB78QMwqv5Pc0CTKS0cJtDpUXp1fs3Geg0iaz8LzovcSm~euKQWWt~OqeQ__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251024/fb66deda-8b23-423b-ae4e-629cc8d9831c/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjQvZmI2NmRlZGEtOGIyMy00MjNiLWFlNGUtNjI5Y2M4ZDk4MzFjL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjEzNTA0MDB9fX1dfQ__&Signature=jUzZiAKB5KwZOcsnb6ffI1CqpVRQYcubwfhHRNdYJR4WWPkSq5GY7CNQRm7msnozBv2l2fE5cFX2V49C-Y4nT3uDQpJzUqSCeqd9BLurmcmH4vFOoeisYH8i9w~3pnnsYxNA~u55VJWwXd9wdj~LorxfvYJgbvUEnDpvXB4y0xkK4AKSu05bOjIFOB58dnzuKFMmBGxg2WXHBb20o6eKl-YUM4WqdHHbA945GLjvfFsqn3JpotJvDLDNoyBX~rkYsTOYfbFTR5mNDRimJMyC9Ek3K-QAK2hOMPkpquu9WGZzN8rpfV8MvA0itNcczeMiL~oPwRCV7LWFHTMrbcgjpg__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "BurnedBamboo"
+  },
+  {
+    "task_id": "64a0a1c5-1363-4de4-95a5-0416e8898430",
+    "timestamp": "2025-10-23T20:13:05.130490",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251023/64a0a1c5-1363-4de4-95a5-0416e8898430/tripo_base_model_64a0a1c5-1363-4de4-95a5-0416e8898430.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjMvNjRhMGExYzUtMTM2My00ZGU0LTk1YTUtMDQxNmU4ODk4NDMwL3RyaXBvX2Jhc2VfbW9kZWxfNjRhMGExYzUtMTM2My00ZGU0LTk1YTUtMDQxNmU4ODk4NDMwLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MTI2NDAwMH19fV19&Signature=LaTw~3LALXJfTYQIYl3Mci-7eoONZ1S9V3wugcQRmmz5MNFRGGo386ptHEOVR5yBOIN2KB1t1H6KTYJDLh9CZUCCKDLp4YYb8Lpjvt8qHvkzer9Tn-j04dbZZXe-XiiVv5T5USU2VYowgPro5gv5aJNz0IlcFGCyeDMhrTASFjdcFLbrIChRWRR-s911aSgGJK0X7s9VIsNH5qp3mcAa3ec904axg59o8UTUjwXtguI4ftKQos24~lxirXDAEfEyCv6e8w3homt5vdSV6Uhu~9ICWIjFjkjGwkv0AlFNDUcmpyqGgrvVUICIWnBTf1wWT2pELxcX4rjWxztsK8Kacg__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251023/64a0a1c5-1363-4de4-95a5-0416e8898430/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjMvNjRhMGExYzUtMTM2My00ZGU0LTk1YTUtMDQxNmU4ODk4NDMwL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjEyNjQwMDB9fX1dfQ__&Signature=ffPAqYanna1s-PSgV2tRe8vTDAAjzOc6yQGhE~6E9cBjSNLXz0lzdjptPjrC0r2Hh--KnjgoLs0JrLHfELhOina2TrYjkY5z~pye5G8iggFGR~QbRa3U4JgWMKJ720v8S3lagp5cgqlJ-~fmwAgBXqNccLr~LuXf7vTQxfFu0jfIbTMbxoBMHf~MO2Q~ClHo6jKm4KUe6TfjLBz~x13YMTQziTQuTVVVuuPpmZVzTjGT3o2n3poCPpjupsJqqV-rb1LJTX1xmq82P9Trp~vitkUMpla4yk8CtsAunniYN3QdTwPxAF~BAkuyVacG3CRumY9XOV1jk8ZxZOZmP3shZg__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Lingzhi"
+  },
+  {
+    "task_id": "11576866-3460-4f31-93c9-67da75751c3f",
+    "timestamp": "2025-10-23T16:30:16.151743",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251023/11576866-3460-4f31-93c9-67da75751c3f/tripo_base_model_11576866-3460-4f31-93c9-67da75751c3f.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjMvMTE1NzY4NjYtMzQ2MC00ZjMxLTkzYzktNjdkYTc1NzUxYzNmL3RyaXBvX2Jhc2VfbW9kZWxfMTE1NzY4NjYtMzQ2MC00ZjMxLTkzYzktNjdkYTc1NzUxYzNmLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MTI2NDAwMH19fV19&Signature=UskuQXJZhVA7bN~c-kKPcCr1tgw7v9YQlPuibXgPY2CA-jxtfcrxyhwWAplaZvzaM30XUsE~chRs4Zh-7W8b0Ql16NZkjJKql4zCh4NB51vmVUW~Gp4YGUpzby2JYCCwbUq6bJDQVrxTn6TjriMjSqLjnmxSfAYlE7xFT97owLPHUgDieOnVwyGw5XGWyUQY0LM~V6~-KKzEKHHBFNXB42uWDOoAr2nKoUibnKFM1~qSnuzcZREFiZHZOBkjaVePVud5iEgrP3eUpY06ICPWNVk4-KiPTMBtj2B7bcDIA5SY~47FeOJ3P6BCBN8Hj-Gb8TsxxgiLEeN0ip75VFFw3w__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251023/11576866-3460-4f31-93c9-67da75751c3f/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjMvMTE1NzY4NjYtMzQ2MC00ZjMxLTkzYzktNjdkYTc1NzUxYzNmL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjEyNjQwMDB9fX1dfQ__&Signature=IZ64JYjIOoosKAqkijmOgI1zGRE2gBae27OzRGQ263SVemLnDTaeIEPDk9o-iBz771ugq8Vr9cmDm~hrj6NRIJyl8Nv56TUXec2HLiHPfP-IfdgcQQYFtZxpLNBDLZQdzNdLlT0SICxfoK57M08KMDTLMVRXRBsTyI1WDTtjBF6bbnWpawX2ATcTuAvS~X-7EQfLY8uYjkrbIUZzGY~OUTAd44Tr5H-w9i9ykxCtb9HuVV~sPm-Ia0-zvKJF5iShCYx1LNVwKBKOk4-i-jbpvW-IXW7el~wxzNrQcFYJr2qpVkiIL9opO5R3Z3RVrweCWTDBJMO66qCszMCdBsuCFA__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Mushroom"
+  },
+  {
+    "task_id": "7eb95f9e-107f-4a55-bfd1-1928f2ec715e",
+    "timestamp": "2025-10-23T14:16:28.961946",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251023/7eb95f9e-107f-4a55-bfd1-1928f2ec715e/tripo_base_model_7eb95f9e-107f-4a55-bfd1-1928f2ec715e.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjMvN2ViOTVmOWUtMTA3Zi00YTU1LWJmZDEtMTkyOGYyZWM3MTVlL3RyaXBvX2Jhc2VfbW9kZWxfN2ViOTVmOWUtMTA3Zi00YTU1LWJmZDEtMTkyOGYyZWM3MTVlLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MTI2NDAwMH19fV19&Signature=NmNNVlXIfDpm1svmdk5kGcfJZ~ZD1Slz3LJlbD8pPyDQkIqMvWQiYz7ho8rmUUevjQC3sNqoHHWvRfKVuPKW4Mp~RWXNTewa0tj5cc2SpMTFe9aaL3U6R936aran2EwdXqCrrSbQFGuQkuQdLmHVGWsmQ-0Iiq-tLAb6HlcGxruJv4Jm08lzimzqgJkujPCVplwivpUi17QV~K2ARyEO2IQUGnE1PgQsP3ThJEqGYnLOk5gGE-FtK4pxBmk9PFjWcausBwNK-oqZ-aKJ5aIqUtEKghkatWnGEkP85xAiFKgEpiIni2QC-tTY1i4ZXiRCT2m-uBbnIaFS0Uf918Htow__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251023/7eb95f9e-107f-4a55-bfd1-1928f2ec715e/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjMvN2ViOTVmOWUtMTA3Zi00YTU1LWJmZDEtMTkyOGYyZWM3MTVlL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjEyNjQwMDB9fX1dfQ__&Signature=cM7Qw4sc4tcylFXi1urSO0nqbsInYo9ux0pRaBxTasg6KrVvqnd37xZ8xUmcjOoMsaQ2Jxt3SCTjpa753-vrHLsUrySZ9TO7R0Y1YCyq2TFXiP8B2q1amF334dhrbM1kPOOx7kU8zCnQG3MiByMPNwkwYH~KA1r2gk4~yL2wV0PgdXJ45rZzQhwPC16qIhW91L5DJmTukP4p-VwafAeCa7W6~2zZdFpmsYSAeZmjHNllVqfpKS98o8XkqZLzW-z0kK8~c~EwyfBGwYCeUsA~4uHoB0GptmP4PG9uyIVrQN7Xvr62y0~ixrqiDAFeY5azkYJ4gYf1k~vyVgn4EM-MhA__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "TaihuStone"
+  },
+  {
+    "task_id": "66cf0832-f7e0-474d-9a9b-4564283e5224",
+    "timestamp": "2025-10-22T21:03:46.835551",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251022/66cf0832-f7e0-474d-9a9b-4564283e5224/tripo_base_model_66cf0832-f7e0-474d-9a9b-4564283e5224.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjIvNjZjZjA4MzItZjdlMC00NzRkLTlhOWItNDU2NDI4M2U1MjI0L3RyaXBvX2Jhc2VfbW9kZWxfNjZjZjA4MzItZjdlMC00NzRkLTlhOWItNDU2NDI4M2U1MjI0LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MTE3NzYwMH19fV19&Signature=EHw9~hszoEewmwLh-rXLwmNMn62rC4kSwXSRVHX31LKvu1GcgaTgOy8P5dIHpv08~NRrfPGwEXDBERmErEU8j69KkpvdgAYu0Am9Xj54b~VT1ZgVREyhtvwvkXB--5~qH7mWVkxEtFjtNO972ZHCqxf8VEjgofsRyGo9pecm-neb2bHrv2NJpqFaNlL86i8hgoWwGlduYYgW4VRlMljC-qclZnofzs24lwgCrI7MRUrNQcK4vStRrjxize93RvfgE-ZQhsrP~008TG4VXArYeXl7JW2aWuLDog2zKKIa9khWSPGxzb1picYbFbia2skYLQ6X0vGVzZRqG2PtaQ80BA__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251022/66cf0832-f7e0-474d-9a9b-4564283e5224/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjIvNjZjZjA4MzItZjdlMC00NzRkLTlhOWItNDU2NDI4M2U1MjI0L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjExNzc2MDB9fX1dfQ__&Signature=pfA0uW~sVdu5HffEpfoqDuMvQaxIi1M4YbnIAyxZUj6Q~6gEJD3VxLj0wESOgyj2oZZzU7tQ1nYXYeY8eD37ZCojyTXcWHGAUeSRg2bMA2IiM4wMb2U4d~BG6g-DgRcJydiwt7Rcy6c7FAs5m4CTHeZQL-WfgH0rtKxVBAgVtbY92fMqUOKVMnmz7S5Zx3eEY4zeYq9yTJ~iUEFVN5xuKLXsALven9LZvqkSjCA1mlk~Tgd4HeEc2uiubdlGPTTl~uCr0h4nfRvsesL-AMUmWIdArRfb-ncnoM2znRCOe~nVcVQ~cEB7Tv2jG6FjlafhjWwB9b869TjyRuM24Ae8MQ__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "StreamlineStone"
+  },
+  {
+    "task_id": "8deeb523-4427-4313-8f21-80425de77ace",
+    "timestamp": "2025-10-22T20:41:28.183698",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251022/8deeb523-4427-4313-8f21-80425de77ace/tripo_base_model_8deeb523-4427-4313-8f21-80425de77ace.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjIvOGRlZWI1MjMtNDQyNy00MzEzLThmMjEtODA0MjVkZTc3YWNlL3RyaXBvX2Jhc2VfbW9kZWxfOGRlZWI1MjMtNDQyNy00MzEzLThmMjEtODA0MjVkZTc3YWNlLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MTE3NzYwMH19fV19&Signature=kTgtOluzH3yqGcGVhALKPtvZFY1LBh2ov9dJ7AtbaWfW9WReKKCwvVFDMt5qTSKarZYq5WWNtJLtacOLi4G3CvfEqBPxkn99ajDhQVeuAOEspTAldBlChxJ-XOg7jDqVQgbpagPkC6a5f~uaJbnz-R3r59bod8viFSaWzp3~xSfwOg6F5nSNnp7Z-hf5yJG6ZcMT6DiaPIbjAztahSUcwcV2ar~iD3~J0YeyeUQmgbKilteq8rGD7qIhCSkchWe3jfQJVE~e1Jr00yMlAGGR0upYvYQGGYFXA1PtnKPp~B6OrkStcniYQD-U2xDqDwkFN0CrjPqKzRBp-Q7siJz5GA__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251022/8deeb523-4427-4313-8f21-80425de77ace/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjIvOGRlZWI1MjMtNDQyNy00MzEzLThmMjEtODA0MjVkZTc3YWNlL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjExNzc2MDB9fX1dfQ__&Signature=pb3QkYac-CB1OADfR1o2q9DDCWN9z5F5uDn0-2xagT-kO2QnRtJVSNKzknvMhtuxpOmE55HtGl5YRwy5p~YO7OD3t2QMDFSYVFhhZAghcSeY9Y4j7Ql5gC1tmaTWpycqyMM3gPE8l09~8DB8-2BJCWnMyH8t8HJFqkohMp6DihflQLzheAxsduiTMlJKo0zcR6CGbeCgU4JiVZzTHm-ij-sSDGfswmKZCMqyk4h6RsbWlw8Ic0EnvtK8QMe5EJpABnOPZuNlnKirD43g4ILlh3XAWeGm6GH9MsSNjIrq0HmTdz9inUBh949t0hZ1wkoUTB2DLRAjvfsUcU8DUAbOsw__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "SquareStone"
+  },
+  {
+    "task_id": "70153e89-698d-4dc5-83f8-e2ea8c54e438",
+    "timestamp": "2025-10-22T17:18:30.049013",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251022/70153e89-698d-4dc5-83f8-e2ea8c54e438/tripo_base_model_70153e89-698d-4dc5-83f8-e2ea8c54e438.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjIvNzAxNTNlODktNjk4ZC00ZGM1LTgzZjgtZTJlYThjNTRlNDM4L3RyaXBvX2Jhc2VfbW9kZWxfNzAxNTNlODktNjk4ZC00ZGM1LTgzZjgtZTJlYThjNTRlNDM4LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MTE3NzYwMH19fV19&Signature=i7jCS6xiNVOHK~Gd-BzIWaAWsnjVDgH4gLH0rspZF5m9nqRkYlR~6MSH3vpeF2zV8dchAkLLdhzawM4HtgtH3ZxmpiUPRHuvgjB90lCDpeawcG28b9IShxktwXTbs04wH-MgC7~3uXANSDJI7Wd7~5r4hUPbjr3BYRvhWBRLh~ahhkLQKQ~CqTw54IGxSmZ1e6i-LY~367iuMVBn7uk04VuHbG4dqYGZyYS9qE4yCP3ftSj3kRINPd7tGAUGLXbdCWfiFO5elLQLxrMxM2ZzfKCfxgdI7hhiDS~vB58ZzTl~LOOuQt9~OshKaGm0Iw79MCe8NQ4UmNCeWVXlksxK7w__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251022/70153e89-698d-4dc5-83f8-e2ea8c54e438/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjIvNzAxNTNlODktNjk4ZC00ZGM1LTgzZjgtZTJlYThjNTRlNDM4L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjExNzc2MDB9fX1dfQ__&Signature=NzUke6luD0hGfI0UETIc0WAcn4~X-Fx5mq9ySbDGpdwcKX-bAzSVkai93YavtloHC57Ceh9yuIhzmKkKHXW6iMPhTY5g~0JrvIqp51jdsv-Uij41MjVhmr0thq0qpbTtG9ofpCiBAU1r9I612yxFSmxnzpvMDjXO8P0gWW~kuUrr9a0VozXCjwkc1QZPZ5shWYypcE5~ZWjcCXwGR80mDvZ5Lqit0zdcxcqw39bVu0hyuuPM1B-g-pey0-s2wOiuKdeHLtJhZ8~IjHtKDmKUdnAara3ganDNsAqla6eSbTSyCDxgAF~yEb1kiHA1JJte8JzW4QeidwBCE7aX3ZOXkg__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "PlatformStone"
+  },
+  {
+    "task_id": "c9eb41ef-02f9-4ecb-b3d1-7adf1a04d814",
+    "timestamp": "2025-10-21T17:23:19.182330",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251021/c9eb41ef-02f9-4ecb-b3d1-7adf1a04d814/tripo_base_model_c9eb41ef-02f9-4ecb-b3d1-7adf1a04d814.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjEvYzllYjQxZWYtMDJmOS00ZWNiLWIzZDEtN2FkZjFhMDRkODE0L3RyaXBvX2Jhc2VfbW9kZWxfYzllYjQxZWYtMDJmOS00ZWNiLWIzZDEtN2FkZjFhMDRkODE0LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MTA5MTIwMH19fV19&Signature=Qyig~b8bCMLlni7cAuked2ejw3nF77aofHlGelvaFKFKaeIynmTpdYEkzEkhtZp0pEiXhvhBN5mgXCf6u-CqdYzcXBW1psB6iJsXyq01hc6hZQVXGJs~TcihCe69MALih0~XvFd-C0uWgLmh-J-yI1zgHiyfO~rzYcDh~pTgtEWJK56aJfqNMwiEeyr-senrjIIqg5zBvasp3yZ6dgVuh4qg6SD38fcELLmNsTiOKB2Bx8UvUMZNFAtO6KdrpqZww9VfGTIYKmigf67qR-BPUb~9zxEg8GOh0qZGS3OPV0062dioBeA6-nSRL4IcXCOHajnC434~GoroyEqRnAbjxg__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251021/c9eb41ef-02f9-4ecb-b3d1-7adf1a04d814/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjEvYzllYjQxZWYtMDJmOS00ZWNiLWIzZDEtN2FkZjFhMDRkODE0L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjEwOTEyMDB9fX1dfQ__&Signature=fBnZMW1085GWCOL76g67p32M0fyZAeHXnDZ5gFRQavURhLY7g0VXpVAmaoBEYzQwfg8JTQ7AEYJwAJoW-PBakh-h9dTAj~GOccOtHHBZ4pdWTCctLaulZDokeylaNsNIorWy5r6LHJiFE-y0BvVj~AJOSE~lg9V4KXQyO0LcUF-0Y4AGudIBjlZvW4rYsVvO6Hhq7cws50ohkGNDco-AIRA67rxl9iSjBGU7D76ZoS-FGOFt~qSwrzBCZI7DMlTvnDOPB9IBeGdsijakcOIWbrAROafODalZRkMfPRlEPXkFMbKNpUE95NApxA3qjSzgncLkXNAtVxBNWwPLASTAKQ__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "RoundStone"
+  },
+  {
+    "task_id": "09c199a7-dd3a-4881-8bbb-ab004b097d0d",
+    "timestamp": "2025-10-21T17:04:24.689535",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251021/09c199a7-dd3a-4881-8bbb-ab004b097d0d/tripo_base_model_09c199a7-dd3a-4881-8bbb-ab004b097d0d.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjEvMDljMTk5YTctZGQzYS00ODgxLThiYmItYWIwMDRiMDk3ZDBkL3RyaXBvX2Jhc2VfbW9kZWxfMDljMTk5YTctZGQzYS00ODgxLThiYmItYWIwMDRiMDk3ZDBkLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MTA5MTIwMH19fV19&Signature=WuJgLDI6j6NsPFuFLvC2cOIXTyhKwhJrj~lHXZUp5ldaMPtAby1MZVhXutycyDqWnvoqaSl8VQH~-jMn53v7PlsfuFTnkzdnYgHkg-fLxPVWizjVyqPnsZh~-YegZ4AUYqpi-UpmxpEzsLZXWshgJWCqGFTuzAIWgy91yiLn7GoWIdyEflEoMrFf5e2K5IVZfrvze6BXpx~OiHhC~P2vaIe9-CzW1DMYE9E9mC5HpBjaDxTF1Ncp~fJ9Lk7hXehpfPVrqV0jVLdK61Ax-suJknfen1pCxasc97IhOXcVPGVHyp0jhNUJpIf0otgzK9ZF-5PVa2mVJU1d8pvLqFHsDw__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251021/09c199a7-dd3a-4881-8bbb-ab004b097d0d/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMjEvMDljMTk5YTctZGQzYS00ODgxLThiYmItYWIwMDRiMDk3ZDBkL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjEwOTEyMDB9fX1dfQ__&Signature=qEtBjtIwEbeU1mj~vKptKPmwAeEuaZx~4dVLTCYXwORbST5R6Z3wWpB6h2-mIyHr5utEVcz7Tp4bSrTOWheWVdJ3ZQjJW9c3~UNIWaHkToM-6Q8VwHRiQqSrWDsEReSSs5CpSX-Mn-34Jv4Ku95Ec9WM9CrCf9x3SEg~cUU3r6Fywmn7dxn8KBZSzT~A~cldv3oxD6EQXXHfFESQ13UsT7JCmwdDYwJcpcCjKTovxG5vTGOG-6UN4nAtUAnWPQeIUQQZgvP~NNY-f9HUGwKogBvoMWX9iHdeI79IaAUEvFotGZT1RCGm9aO2dGg4NxjO-90m5K~S5KbwF1ZjF8p3Zg__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "RoundStone"
+  },
+  {
+    "task_id": "1df15da9-d1b6-4173-b760-2418c4969f73",
+    "timestamp": "2025-10-18T16:05:57.868392",
+    "status": "success",
+    "output": {
+      "pbr_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251018/1df15da9-d1b6-4173-b760-2418c4969f73/tripo_pbr_model_1df15da9-d1b6-4173-b760-2418c4969f73.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTgvMWRmMTVkYTktZDFiNi00MTczLWI3NjAtMjQxOGM0OTY5ZjczL3RyaXBvX3Bicl9tb2RlbF8xZGYxNWRhOS1kMWI2LTQxNzMtYjc2MC0yNDE4YzQ5NjlmNzMuZ2xiIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzYwODMyMDAwfX19XX0_&Signature=QOF5D6VXyboe-mjhJaE6hpEpNyw8Ul2Mzzru-MjU80BhnUyxH4GwxOjaUK36YaBUI2Hv-DSRxmNM31BqCWu2l9hzBGq1BMs5VmnKYvCJji1ATMDmuqWgQ15QmwaZyHeCTIIdQDmbosVVybByopCdh4Hf-qEsk8ReVZXJzpMIOHQ0XJQVpIIIjMgdpP9oNhr23Zb1A~-M3el~mpq2O-pBqhjpPgEWnilypgUlv~EPulwN1AiNNHHMkM98h6npAf88GWxa6Asz0eDd5-7dQaVjrV4OfOShIU8-YwRjKBiswF7LtpqoQat7Nryq~Nu2QiwE8IHKfQlAkyemsVL7r91Rrg__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251018/1df15da9-d1b6-4173-b760-2418c4969f73/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTgvMWRmMTVkYTktZDFiNi00MTczLWI3NjAtMjQxOGM0OTY5ZjczL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjA4MzIwMDB9fX1dfQ__&Signature=YjujDm64im2IwadZKqlH6YDSsK0V60JQpWjf5XmWLu41o1Co7bhSU8Tap1f-hPl-x19T4Cwjr017kQ3IFgj8aK2FovuIn2MYtukHaUYYCjn9YZn0QnhbKy660VwQdFnBZWRAGC~EIhGTUuYJ~EocQI2xqzn2Y~mpqSZSr-hQKonvXYOqYh2AkSSMbLySh2a0cYd1-3RbtnMYyDKqTSzIdeblEGqzaPmgjopJyvwd9nqHLbCNdKzfrgp5ZRgu0a4N1EaNM1EDDb1zGPr244PuKHOgtYTmBjKwROLrCZ5OPKwn8OwUImq4b975jvOQUl7MX~VOg7BWZD9GfH4Ognovzw__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "pbr",
+    "model_version": "v3.0-20250812",
+    "project_name": "SquareStone"
+  },
+  {
+    "task_id": "4816ec3f-eeca-47e3-a2db-f95c2ef186ef",
+    "timestamp": "2025-10-18T16:01:21.857472",
+    "status": "success",
+    "output": {
+      "pbr_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251018/4816ec3f-eeca-47e3-a2db-f95c2ef186ef/tripo_pbr_model_4816ec3f-eeca-47e3-a2db-f95c2ef186ef.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTgvNDgxNmVjM2YtZWVjYS00N2UzLWEyZGItZjk1YzJlZjE4NmVmL3RyaXBvX3Bicl9tb2RlbF80ODE2ZWMzZi1lZWNhLTQ3ZTMtYTJkYi1mOTVjMmVmMTg2ZWYuZ2xiIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzYwODMyMDAwfX19XX0_&Signature=dgujNdOQtin-0ZzKRG4OiYplu0Ea651ZGVEIDn5yrSY9k~sXunsOFMsAZ4Y2ZYHzSj-Eq8HTj30dsSLBAhOCvPguh2MvnvIrnAbPjVaosxFESrixG-jS6z2QJnyF~dAFuVW8-lTv7CU1zvUba9GzX1MwqsM0Ca~AyOZXAvKf8mrcVns7mlekxR-5oDr6hj-zsQAFlvtsVL75cZapBbVyynFf9gewZyTbMZP9q1zVGiq2BNBx38tQDPoN2aajKhCpJJKMBCc4aScIHpHbQoZUp8fIvN5zB-sXEOfbg7oxa7Pvf4rHB3r3mpqvRkhNWYrGjXWS4yQeLnloqfqle0sPDg__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251018/4816ec3f-eeca-47e3-a2db-f95c2ef186ef/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTgvNDgxNmVjM2YtZWVjYS00N2UzLWEyZGItZjk1YzJlZjE4NmVmL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjA4MzIwMDB9fX1dfQ__&Signature=Aj78usTpwnfJlpWIztCQrEwXsI6ThG4d2usI6xvdTNxvKrBr3~XRDrQ11FamGmCl~0T1bgIG-GI~dmpyF94HHbG-IbL81hSlF6BGXzRRT4NBkLmQYRx7x-6mJEVdtgwAqvrtXU93RFvXl6VaLnZlp7FSOvI0-h645LDhvkd3KMsKKWY2uA~PPHWz143OOndYFFwKnc0ttB6kd4VMI6dR1dLLdxLAjqmxIaOKyd6rnW3zWLpvQeSvF2EdqThhVcaG7TJMm1DM5chcJ115JPwhV2kNjYcpHMMEIQC6VbOvR-zchYbkx-zjj3ZTRwSkuuEI7d5PMfm6PjAD0zfwrPTyLA__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "pbr",
+    "model_version": "v3.0-20250812",
+    "project_name": "SquareStone"
+  },
+  {
+    "task_id": "c7a47759-3f1f-4b81-90ae-54f19ca2c969",
+    "timestamp": "2025-10-18T15:36:49.767016",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251018/c7a47759-3f1f-4b81-90ae-54f19ca2c969/tripo_poly_c7a47759-3f1f-4b81-90ae-54f19ca2c969.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTgvYzdhNDc3NTktM2YxZi00YjgxLTkwYWUtNTRmMTljYTJjOTY5L3RyaXBvX3BvbHlfYzdhNDc3NTktM2YxZi00YjgxLTkwYWUtNTRmMTljYTJjOTY5LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MDgzMjAwMH19fV19&Signature=oATzZi3gvDql7uj6gj-x5~6HLnG0FzA5t4Nn5l53b4HbQK0idyEnv6huh9u7Ffza3n1hRDtVnoMoJHH4ROLCYfrN2ycBgGDvQrEJEfawSHaCnX9n3KtPc9EBUi0lM9zmqIEYE-jAmsjmYAr2v~~MfruRCwMi0rWLob7yUkoz6X20m-Rz2ykXJjNmAzLyzcmRs20EcxZVK46gtwnMXcn31F2NPrMdC0jo7hihdL1-lpMmNVM4748aqb9Hsc-bUbqVP-x~g6PET9Xu6Kk5afutS4Mx8KU844dSFNL0kre8pAwobKfy8hJMhz5KyDN3n-amVP1bX7QEcDuXcfn3E6v2hA__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251018/c7a47759-3f1f-4b81-90ae-54f19ca2c969/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTgvYzdhNDc3NTktM2YxZi00YjgxLTkwYWUtNTRmMTljYTJjOTY5L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjA4MzIwMDB9fX1dfQ__&Signature=Ft7DF0hGzqzICsENikmmkx7nxQUm~HM7L-rrko6MN6pyQk-~ggJY25HIjxNqEVpqcXI0CD4IlDTsMijLnWoFxc8BghI4yCvTWpAk5EH9V1vttdWhcX3pvHiCvgfwlY9oUTh1YFoFEIRdbcNQcN1gnolx4pOEBa9lDDXFlygri5WKOvTwAjQFoQq4kQL4taFYKcvufL4LwucIh8jsrl5e~j5WYztVGtMLE5BLWepa1jy0V-Fxh1E0nDFRNssuj~9S7VlyZTSyAQUx5u5NXydNOqiiJ2~HtOISO5FjHR6Z1ycOF3sDPbBrr0jTrjYHXpzZoTdpJ~~R858MQrB7QOGzxA__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "highpoly_to_lowpoly",
+    "mode": "lowpoly",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "SquareStone"
+  },
+  {
+    "task_id": "5ff0022d-3af5-4381-abee-a1398cd09520",
+    "timestamp": "2025-10-18T15:28:31.938129",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251018/5ff0022d-3af5-4381-abee-a1398cd09520/tripo_base_model_5ff0022d-3af5-4381-abee-a1398cd09520.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTgvNWZmMDAyMmQtM2FmNS00MzgxLWFiZWUtYTEzOThjZDA5NTIwL3RyaXBvX2Jhc2VfbW9kZWxfNWZmMDAyMmQtM2FmNS00MzgxLWFiZWUtYTEzOThjZDA5NTIwLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MDgzMjAwMH19fV19&Signature=duU5laskeMEoGKpGGn3itTNNtEu5512ohI1ZfirqcvFWm9rEAdsNLzzhoJoECWZEtZ6X0CDye4QwMw~z~kHm8FQ0fQocQNSzmLAG3f61Q1sy2wQaFFIkmf8aDbg~l2DitorWmnhNuXCVL9xsDct7NFCk1FqGiRvtZ5WcgtYKUWay3q5ZcLBShNooQ-kMYyBiGzVom9ek~yIUq2-4NFo5~1aeqdD4yfiZiWmEKUku-YbkvC4IbK-h5~wx3Heq7mvkn-nDko9iUQ~vZV76fAiZAC5W3vW-0~LhCJbbM8Qlz15BTYYBMHk8EfWfGOmhir-QflfJgNWT7g3ulu5bjxKgMQ__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251018/5ff0022d-3af5-4381-abee-a1398cd09520/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTgvNWZmMDAyMmQtM2FmNS00MzgxLWFiZWUtYTEzOThjZDA5NTIwL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjA4MzIwMDB9fX1dfQ__&Signature=Vna7ARwcJs9r9aW5~LU1ycDjewBAN-skTOPYsJZbyoJK895~nQrH1FO7auP3W4XoqkSF57vkHMrgyLrTg9upy8YOqdQwjGHfVlRuSqUYwhpLH10YB~MjxbqMAE3LWYwVykIGsh3QKf2fMgdK6xtC0uaQZ8MQ0xerJYWNHD7v7I3MZCFi7aohmze5oG1x-CNkFJ-Ay5CPUI21dUaXC-0T9UDwqms5E1kuqly43OiIB-6hhQx3w1pqnKZYuOpuJ7LwCusQ3xVdM~xvoLVk43Yaj9Qz66zqH1WZ2ppdUR2duVQCiY7rwgFHxpbmiW7MHv6DQcln~6~FaTH4npxpU9EXbQ__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "SquareStone"
+  },
+  {
+    "task_id": "cc752a09-f73a-42a5-9048-bf7efa9c736a",
+    "timestamp": "2025-10-16T20:53:23.295748",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251016/cc752a09-f73a-42a5-9048-bf7efa9c736a/tripo_base_model_cc752a09-f73a-42a5-9048-bf7efa9c736a.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTYvY2M3NTJhMDktZjczYS00MmE1LTkwNDgtYmY3ZWZhOWM3MzZhL3RyaXBvX2Jhc2VfbW9kZWxfY2M3NTJhMDktZjczYS00MmE1LTkwNDgtYmY3ZWZhOWM3MzZhLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MDY1OTIwMH19fV19&Signature=HiYC~Yp8zepKn5WoizFU1eFAovcbKg1DPU80FF7k7CA-WA5GJcrX0Vy~rWM2gPmysH1Z8tV9W-Rkx2fXsHlYc02hqdl5AygTOMBcM3C4rK4zrSDV8nmu6wK6SSNMgk6zkdiU3J9tf0HeuHcwqoiLPchFQj20Qj2IukP6aRqLEsDuesW~tFA6JpHUzgr2Z3GKL2PPhprJWsyI6mJrNUwHH8xaTFyf77r8b87GEDPdH2LlkO0yZVd5vdQNEzh8SkTSOCPAx4WeruvEdkqE9wwFlHPF-Ur~129D8ui-5uQUU62U7ZOojkzhjrS52ZHD4WI2aUDMGrdHeFFPrvA1j0-VEA__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251016/cc752a09-f73a-42a5-9048-bf7efa9c736a/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTYvY2M3NTJhMDktZjczYS00MmE1LTkwNDgtYmY3ZWZhOWM3MzZhL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjA2NTkyMDB9fX1dfQ__&Signature=H8sJYZURsDsAS7EhP3lEfwe8iXIIkr8oWF9AwLt1n8IWwSPF5CVxL17qPFbMokz5-u4qlfeQmo-AZgQH0jXBC8PRn41C98Sl18Sa7Fyyp~932o~Sc4QP8~8Fsx-guTNKMwmHHC9IXg-T1Yi9QRy9DuXCoD5Wagb6GL~7AkdoJln0govIpdSxtkYO4735PD-DznwHP0f17S6e7~C-4vAndsIpOQ4VASzy2eJgVgyQoZ1zEZd56wcKrIqxTppepOjiFdpxMM6kArlcow8MD5xmaXDZEKMymbJRgpNPRd8O6W8dzBNG0mwf6xIubmnVxudTD9ZFjDDV8ampi3ti0gY0eg__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "project_name": "Yuanbao"
+  },
+  {
+    "task_id": "cb4f6b45-5718-4e11-941e-575fa9c50fbf",
+    "timestamp": "2025-10-16T19:07:57.359473",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251016/cb4f6b45-5718-4e11-941e-575fa9c50fbf/tripo_poly_cb4f6b45-5718-4e11-941e-575fa9c50fbf.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTYvY2I0ZjZiNDUtNTcxOC00ZTExLTk0MWUtNTc1ZmE5YzUwZmJmL3RyaXBvX3BvbHlfY2I0ZjZiNDUtNTcxOC00ZTExLTk0MWUtNTc1ZmE5YzUwZmJmLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MDY1OTIwMH19fV19&Signature=Rv5y0NSAdNb83WdoJHtcXeiujyy5XlFWo5n4ls~t83D00V1mXZKlQOgNaKcuH2AEF9uAE6m6ysnHYvPWkNVwUiddAd9S8S1k0ZEPIDctdUpxTnfE7xjaITivcLrAZcGsSMFr0GQIjs3msUP~s7Ksit1KM0HsWGIUigju-E~YA-qnCUwsL1MBSB907hd9A2rilbSYGrH58BnR4Byb15oU8M5ru7iGLQ5lGzP-4V7uz9pGBjflJ2Qjxtyo-5~iv1UxaMB3ulnmDoXpRt1Fr7Cc4hwBEZ2z7fVniEMeDZlT6JjlTl68B9X4YQ0xoFHD8nJyzGftmBqEr3TfwjdtvjW1wg__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251016/cb4f6b45-5718-4e11-941e-575fa9c50fbf/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTYvY2I0ZjZiNDUtNTcxOC00ZTExLTk0MWUtNTc1ZmE5YzUwZmJmL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjA2NTkyMDB9fX1dfQ__&Signature=npu6gcSm~5ptI0qlUlEzpTQqEVup27jzLePitr-n9SXmnytFnp8z6aNeHByuWPnd9DnhZEPyjvzTGSgf~rRjJTG7EZYsEiAULfQ9xZw92bs0HShuLenrq9RnaSuKss6Su73EMkuG1PWtpr120JSybOSe4Na-sg44BUZd~Ija4546pdQNxyLeFNxKxLREHWsWbhXqgVLqW~fjzJANYUdCVSeAxHnwh0Q-O43dqDPf4l8mT2tKMHpQ8DmWD~tIWsfQ0JQPgi~i-kR5pZE8tOhFZkf5DWX941qqZ9XyrHxTNPnwgWsTYTUiZJ16k9K8G461kERh4dgnpUOeWb6yCcsr2Q__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "highpoly_to_lowpoly",
+    "mode": "lowpoly",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "StoneSquare"
+  },
+  {
+    "task_id": "86a8c75c-605a-4def-88f1-7f9d421fcd43",
+    "timestamp": "2025-10-16T18:42:07.419060",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251016/86a8c75c-605a-4def-88f1-7f9d421fcd43/tripo_poly_86a8c75c-605a-4def-88f1-7f9d421fcd43.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTYvODZhOGM3NWMtNjA1YS00ZGVmLTg4ZjEtN2Y5ZDQyMWZjZDQzL3RyaXBvX3BvbHlfODZhOGM3NWMtNjA1YS00ZGVmLTg4ZjEtN2Y5ZDQyMWZjZDQzLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MDY1OTIwMH19fV19&Signature=V60-PAy0-~VwInF2FT1T9yXYWtbvqihnfp1UmthQEImOja2CLpP3A4MYLFEFbHgHpXQwVBZhX2ckrSWpffLCIN8Og~Ne07JTQA2DDsSjbSLIFKb-BUjfoFfyuRp2hkcmWyB0ivVlfu-OAiNEmtY4wCQVYlnu~wRe9N9u386DVYFmwSJ8AEdPb9TDyOJJUMpE09QHlWdB9xlo0rBKDu51TKK7WSL69ddsKSAJ~NnHEhWr8rQOIS1epMhG6rkw-9qFh7BHvOubhK1pV-1~-S7Y-2Y~Xw7w3YuMt-gyuDqKX3X7AtXMleKT72X7jivY9L4UuYfgINlnpDQcfaO5NLVgDg__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251016/86a8c75c-605a-4def-88f1-7f9d421fcd43/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTYvODZhOGM3NWMtNjA1YS00ZGVmLTg4ZjEtN2Y5ZDQyMWZjZDQzL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjA2NTkyMDB9fX1dfQ__&Signature=XV~nKx3FvA71Abp2JjrpzS-ir8VEqsfDUfBGZJF7-AMLM8h-mje5yjmnh~kPyRjHa5KQWp8-k2vBq3vDDTo1-o51~hDLIgwIF8YG6JKrzxRFB5htK5iDqlc2wTdxnnSyfYT3ikz16YXiha6MvbdLtoaDT5VN3WsdVbysjRvDbs1IoryLXrHzkNTHnc2PgowcrOuSI6lSjt81sPPfMwfpB-rY6oasDwKx8dKUIeYXysOwWVyYV7BBauXe3qsD~Ikrmw6VdhP4VVtztvJGxMjmF7Ss8r1jo2bRlKue0D9bIDBu8RgKHXfUkdilG1Jpfe8n706wCBca0gvx7JCzEhLtag__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "highpoly_to_lowpoly",
+    "mode": "lowpoly",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": "",
+    "project_name": "StoneSquare"
+  },
+  {
+    "task_id": "95c9a8a5-b502-46d4-8aca-3a65c1d53648",
+    "timestamp": "2025-10-16T18:33:52.909756",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251016/95c9a8a5-b502-46d4-8aca-3a65c1d53648/tripo_base_model_95c9a8a5-b502-46d4-8aca-3a65c1d53648.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTYvOTVjOWE4YTUtYjUwMi00NmQ0LThhY2EtM2E2NWMxZDUzNjQ4L3RyaXBvX2Jhc2VfbW9kZWxfOTVjOWE4YTUtYjUwMi00NmQ0LThhY2EtM2E2NWMxZDUzNjQ4LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MDY1OTIwMH19fV19&Signature=jQjTiMeE~92LJZVljHXKlthW1BY6yl6TKF57zv984lv49E0EiZ0z0jRXjG-0d611Wy~kt8AJVyBZmZcMJLo0xdnPM4m6QeUKpQNczOEHwrQ3Lvy0KkVaG-YkaqDue7FNB~PKS0T5yueZ1IOw2wJ1AM2ONGaULGRODKVsKh2PlX0G2hLS~HRenyErcrvHgTp2JwOBsykjjVS1r3nH5qCBxouL1rvWi193CtLgHOKa6S~o~mqML1oC8AO5yG4QTfgJvLBi260yJOQFj3xKOQ26RF-cmVps~RUfswYRCdR8iZj5MOUY~JFvw7UANtY7UgsMtm74c~2G6MZT-E7QzNrovQ__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251016/95c9a8a5-b502-46d4-8aca-3a65c1d53648/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTYvOTVjOWE4YTUtYjUwMi00NmQ0LThhY2EtM2E2NWMxZDUzNjQ4L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjA2NTkyMDB9fX1dfQ__&Signature=vS6R8JQJWR8ap9H4HBzaOZ-DDf7hNY4lxeNWMW~6ubhvjuOVWYW07PN0XdYJ2jvogCNgrkvKwsniAODHBeqUoOLw5kwb9If9IYN2IEnJ-s2QknwW3xjesixuHcCNbDIKq18vU8QXMyxm8tHtLY90jiGxyXZ3nFbSrto7BsvSz4ZLZsvU79ecEj1~TF9eZQzXqGARXBQXu1K~gqlD5c-zIXUeVF3VhQBwz4S1XS2yMw-8hEywYiira7ZqbVZ2kF3Em2R5tMw99L58wDd7ffMi64vhfEDtHHnBF-cQJT1IpCdwTxxsICGnT4Lm~FF9kRY6e9qwpGJEelEDGoHrMf4xgQ__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812"
+  },
+  {
+    "task_id": "407feb4c-425f-40c6-8257-4365e6d4fc98",
+    "timestamp": "2025-10-11T19:51:11.362260",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/407feb4c-425f-40c6-8257-4365e6d4fc98/tripo_base_model_407feb4c-425f-40c6-8257-4365e6d4fc98.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvNDA3ZmViNGMtNDI1Zi00MGM2LTgyNTctNDM2NWU2ZDRmYzk4L3RyaXBvX2Jhc2VfbW9kZWxfNDA3ZmViNGMtNDI1Zi00MGM2LTgyNTctNDM2NWU2ZDRmYzk4LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MDIyNzIwMH19fV19&Signature=AF~u8~IGaI9b-MgcUpLW-YYlUTHXZagaH6jtbpy4MTwwxM6KLgfKQdqtwftuUYO0J~ApBw62IPLT5al0Q6g6SYW1svhFY8rc3UHrBVWGDpMPSM1heH3MMbueSb8Ul2Hejh9fsVVBNM8Q12md5zI9s7IT1uF-g~t8bsyvTbCwm82fBq6zS8~7a5NcgGNgixjmu~QntJRZLbna0q~uwEtWARFQZzpqhsWBIIebGs7OWeb0Pd0Q~ihlEDoFVgLhtVsbl6b1R~vISxxIXlZCKVe4vcbfWM9jL7is20hmgE6ipeSQFajLHDMVbwPd0M9Swwkkm4CpspwqJV9XaOJfBknK~w__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/407feb4c-425f-40c6-8257-4365e6d4fc98/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvNDA3ZmViNGMtNDI1Zi00MGM2LTgyNTctNDM2NWU2ZDRmYzk4L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjAyMjcyMDB9fX1dfQ__&Signature=jdbiBD4yQLisvEEgm17yLNmW-e~HU6~ENQObD8iFLMrcAkpZxLX4xQRnTHFiN4TMkdz-VTSWk6MyJiYgfDOB3eQUrmOujP5tcV483~tpds9JnfMQ2rfeHXYI08bXVFrbbPwN3MpTJ6xwneIfD3WWvlzwrxhN6s43-GBDw4whBJNAKPJnDoxXL46A5HRB7VSy2rBJx06MDJHjmtSTQGGAVT7rWPFtrbHeo4WgcyrvhVVuRpsoLD4Hv5eQdwSHQ6iqyV5oj~mfivP8UVR2Fjr0II~AZvFqhKQ3sU3tuWKwZYY4LDUqSZzFuLbN1tGYF9C2061W7sshzlA~4QJCubtzsw__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812"
+  },
+  {
+    "task_id": "e8406704-14ff-4284-bb5c-ba6f8f03aa57",
+    "timestamp": "2025-10-11T18:54:43.153717",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/e8406704-14ff-4284-bb5c-ba6f8f03aa57/tripo_poly_e8406704-14ff-4284-bb5c-ba6f8f03aa57.fbx?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvZTg0MDY3MDQtMTRmZi00Mjg0LWJiNWMtYmE2ZjhmMDNhYTU3L3RyaXBvX3BvbHlfZTg0MDY3MDQtMTRmZi00Mjg0LWJiNWMtYmE2ZjhmMDNhYTU3LmZieCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MDIyNzIwMH19fV19&Signature=AzFsBEMudWbRKKiCMEHSA4geOUs6Y90TCSM~SpTeoqsEJbuzrNZPHp4Ea5b-O7uzEu9HrWdC-~WYjUymfelFpBlBThAlDwbPkTNtNOm8Y6t2qrw7j5OOlpHghA0z8weL1t8DTvOF92Tw8OFLRtnCqN2~ZAQeXbhGxA5aFOMpk-p3REFj73sSox3T5yF0J9TIK31oiXdq6Aro86e9E~z2UN8Ovz9taGLCYOjUmCKKotFxmr1ZNGV-sciqgZU2TawWWJIFVyuY8D01htHJUwKY-2KOo-HwvfBmMk-f2sbYRowqLVLnoLrqEmRBUQqe6EeDikoru1Af~NFDEpSIatXqtw__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/e8406704-14ff-4284-bb5c-ba6f8f03aa57/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvZTg0MDY3MDQtMTRmZi00Mjg0LWJiNWMtYmE2ZjhmMDNhYTU3L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjAyMjcyMDB9fX1dfQ__&Signature=uYKv43YkZ67bo2PfopqNQW0Vh3FAjQvNOAfVSeuWgZ6lV1kc~-Voo9VXbpt~guebC0og3VKslHj7rLqbIRX~zlmpLT2i-O--FRlNw1eWot8vFeMdzS6Vm10Ld9mAStLXIfypvw428ZKZPbF0iu~~Kz3ov~suYPdMQdeJOA5emiguY9Yg4sGjpuEoNrkZvLWRfCJUrxA71iJOrOSwiACw3zQFYvHCrjo1MSIfDgy0I7uhHqb8VIMryTjnjXnpeF6uQX8Vejy0tdW6oxEs1UUywApNoPHIJIJWyBXGlY~wccmvAl1UY-aV6soyrwx~Cun522vJCTOk1k8CxlwBzW12fA__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "highpoly_to_lowpoly",
+    "mode": "lowpoly",
+    "quad_enabled": false,
+    "model_type": "lowpoly",
+    "model_version": ""
+  },
+  {
+    "task_id": "bc658197-63e8-4a2a-91b6-8c6539e67895",
+    "timestamp": "2025-10-11T18:31:49.251420",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/bc658197-63e8-4a2a-91b6-8c6539e67895/tripo_base_model_bc658197-63e8-4a2a-91b6-8c6539e67895.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvYmM2NTgxOTctNjNlOC00YTJhLTkxYjYtOGM2NTM5ZTY3ODk1L3RyaXBvX2Jhc2VfbW9kZWxfYmM2NTgxOTctNjNlOC00YTJhLTkxYjYtOGM2NTM5ZTY3ODk1LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MDIyNzIwMH19fV19&Signature=XcZsxzvbbbaSi0s4StaU-Vt9INSMrmtYZ5ToO8QLMcOUM~jEXqBnMetXFdQghKIBaV798C9MFHvAv6oqJe-56Tu7eXu1bIA0cRUXi2tFimfyLppfTt0j8kRoVErIv9iS9BsdXa6kZblixRmFOLajU6cnepv6fujwONFd~KJSCDsirPhSx3tlVSYqYLxAemn9Yjyds0XqwZCV4ZKW4IWddYpn2YVtKaRey07Maxq5Nc-NvvIn0nniOgrdv1ZnNFLF0chQPwEWlCje7fO22mYQ5qSUaV76gv3~W4Vpvvbs9EllvgeXBgoRKSiphONS3LhWRL0eDDaLAGY48HYxoycN8A__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/bc658197-63e8-4a2a-91b6-8c6539e67895/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvYmM2NTgxOTctNjNlOC00YTJhLTkxYjYtOGM2NTM5ZTY3ODk1L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjAyMjcyMDB9fX1dfQ__&Signature=bE6EcydtwRdLVeqe~jL~-LVxCryMo5m2BgvakMkCcWYR0HRg-FoJ0HjX39jFII-0GGo8QfWff3I2ywdkwslk6M1~CJSJGdVmhVd8gAdZhLfPfLYe01bd6QX94tGFROr26bDxlv7IO~-mQSHq5z1~SxPq5iP~ZhKHI-0mmaPxwzPHP23TYRLDIoblCen51WuEEmIHw~~sJMUJmxJErsm4rL4AVbvBn7aO2k~35QnhI7IV5~minEoDPjXdec7p3Hoztu3xBj9b4QFiKwZTKBTDoNUIcA8viorxKjOk1UuhvVPahGRrD9UuG2j0pS1WLVHmtKmUTeIQVYyS~wpmMA6oDg__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812"
+  },
+  {
+    "task_id": "ee0b8915-34ba-49b3-8ecd-f73ef9743d6e",
+    "timestamp": "2025-10-11T18:00:30.358808",
+    "status": "success",
+    "output": {
+      "model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/ee0b8915-34ba-49b3-8ecd-f73ef9743d6e/tripo_convert_ee0b8915-34ba-49b3-8ecd-f73ef9743d6e.zip?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvZWUwYjg5MTUtMzRiYS00OWIzLThlY2QtZjczZWY5NzQzZDZlL3RyaXBvX2NvbnZlcnRfZWUwYjg5MTUtMzRiYS00OWIzLThlY2QtZjczZWY5NzQzZDZlLnppcCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MDIyNzIwMH19fV19&Signature=oGobGAHvUcXLSJB0cUkwr9mlBYEiY~t0OGbg5~zkE0Rv63k7HF0cou~SKBtA0dsAWGZw1Rgnm-hPj05RDFrJmKZhpBemKiqq3Lh~FG6RPm3u7WLjmqlF6Xr~YxlfWvEJ4U1sx2OqkaloYpIjiaWVPDN-HE-jHRlt70s2zbCTnCUo~ekPIgKhd3T3Zmv1WBSzE37~zuror2r49oxTX0iPJ4CgcqeafpH4DCw8JG3rQnNM4UjU1bovi~aa4Bebd5szRHlT8SkQ6RqeCKw6x-KpQN1tIroqo5vdyYpoRfaYA~H1oCXH7MMKPJ8BjX0POR96XQGd-pLHsRhz8n6tsJvq4Q__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "convert_model",
+    "mode": "convert",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812",
+    "converted_format": "OBJ"
+  },
+  {
+    "task_id": "f60089bb-d9ad-4338-99d8-806960648cfc",
+    "timestamp": "2025-10-11T18:00:26.058068",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/f60089bb-d9ad-4338-99d8-806960648cfc/tripo_base_model_f60089bb-d9ad-4338-99d8-806960648cfc.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvZjYwMDg5YmItZDlhZC00MzM4LTk5ZDgtODA2OTYwNjQ4Y2ZjL3RyaXBvX2Jhc2VfbW9kZWxfZjYwMDg5YmItZDlhZC00MzM4LTk5ZDgtODA2OTYwNjQ4Y2ZjLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MDIyNzIwMH19fV19&Signature=wtGz~VDUFGcTcKSlIttS2i-rTMFJe5UEloBveYYgTuiOG9jkZBv0H6NWCIJd9QsVDM-cIJDBYJ7NXicHWukw50hNn~wKoEZiNtcH8vgJHZ1~TP5Dazyn9G6jdP9VZO8bdfzQfxYknbRR-IWaoSRZrr-QgfVlc~9F3VE6X1W2P8u~hrnz~bhg6hLwqvFvPIH7v1-ajNWmJvS~wY55k8cvl108~StGVj13NegJY5prJbbA2gNI10CcWzybsV8ktGttrVbAGm8X04Id~1GMvOCpubdeQBrWlFNaS4s8qZevi59WRsRKF-MCLsq3FjzSRM3iwXGOI6fF7MtyzKJZlFRL2Q__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/f60089bb-d9ad-4338-99d8-806960648cfc/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvZjYwMDg5YmItZDlhZC00MzM4LTk5ZDgtODA2OTYwNjQ4Y2ZjL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjAyMjcyMDB9fX1dfQ__&Signature=k6XikhpOxFaFRago6kJvM5NFaqOS9ufsHGIXfdoJhgY8h4zWuJNRa7q8K2VaDHP~zIsA-fDyqYro5QVP6Pc-nEZrl1uKTwpYBn-4l19R0Sl6PXXj9RR6ozjkbgaIB~Qw8p6ZATtwlw9C--IvV5sheoEl4Bdt7OywWE4j9tcDhNInfO1wcN6oi9Ulqb--h1ugwh3q5JM4tMUmqw3izteS-b6RgLBNDxBH9U0YL7DVzunC8Q5hkZPBD7KJDgHLKdJdwKZOTDP1QKX7penzxsfr3XlDnVToOGiXCY8u4Lw7vyU2yQhIXkjWq2gD7e3CTlwAAhGvdy6sw-IDcXXriWCElg__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812"
+  },
+  {
+    "task_id": "898fccea-fc79-4c41-9e16-a4cbd7141738",
+    "timestamp": "2025-10-11T17:58:27.498870",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/898fccea-fc79-4c41-9e16-a4cbd7141738/tripo_base_model_898fccea-fc79-4c41-9e16-a4cbd7141738.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvODk4ZmNjZWEtZmM3OS00YzQxLTllMTYtYTRjYmQ3MTQxNzM4L3RyaXBvX2Jhc2VfbW9kZWxfODk4ZmNjZWEtZmM3OS00YzQxLTllMTYtYTRjYmQ3MTQxNzM4LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MDIyNzIwMH19fV19&Signature=HarLztL5SDvBJA1KZH~xlhoTm-5WLd0MWC~axKObb4P33VRLQvVjHZrarfqZ4MDERH8ndjAO79hoAaXTBICTUE4QUgLKDeh1PBkoUpaCVvD5JbFrTVNjMjKMTaoJLzonSj3AVVk5MEBExT6OK~hAriBoGNuctTMtEMsTFBNiQn36ytVTwziezKXAC4lV7F9Xg-pTiMtEo5nBwt4HweZwHP~5CiQivzQoGFVJtqlKIRUnLsfDmMdcXggXDL13O4KrS1tzQ-64TtOC2GE6kdHv3TBhWXY-4by4N4trfODKpkd9eoGoL4Mua5lJpg8iZraeC-FMEcZ4e6-JS3VOJ6Isxw__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/898fccea-fc79-4c41-9e16-a4cbd7141738/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvODk4ZmNjZWEtZmM3OS00YzQxLTllMTYtYTRjYmQ3MTQxNzM4L2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjAyMjcyMDB9fX1dfQ__&Signature=nxfT~Lh70oZ-LFBHIfIF2gZCWo7h0r4neBV4IKrQCO7gAah3Kjae4bJRMhmHWHqQxRUMWMm4yPwSd~yl6fn-zRt0kGedpg5FGFC4MNeShFt2Gv2CCw2GazFWkxieJq5uq~rYE3oGVQtM~b5okrVAinx9~TvUm2YNckxwdXd12yIf9ZkqK0qfcFiWkPx7YSAPZh-kto3SWhE1nyijIg-vvD~VCF4qgF1tk4QeFGGNlmbb~6YwklbdPKjvewoLYDAvdzU2D-D~ezTtuQ~18ITIRHX2CcOGpeme5zkigmSoNCFtVb2APwLNtyt3luZIrcbytZzcxzPVEsL86G8sOTiFZw__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "type": "image_to_model",
+    "mode": "image_to_model",
+    "quad_enabled": false,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812"
+  },
+  {
+    "task_id": "6d10bc05-f424-4edc-9d11-19f19078a87f",
+    "timestamp": "2025-10-11T17:19:31.824268",
+    "status": "success",
+    "output": {
+      "base_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/6d10bc05-f424-4edc-9d11-19f19078a87f/tripo_base_model_6d10bc05-f424-4edc-9d11-19f19078a87f.fbx?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvNmQxMGJjMDUtZjQyNC00ZWRjLTlkMTEtMTlmMTkwNzhhODdmL3RyaXBvX2Jhc2VfbW9kZWxfNmQxMGJjMDUtZjQyNC00ZWRjLTlkMTEtMTlmMTkwNzhhODdmLmZieCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MDIyNzIwMH19fV19&Signature=ITKLy1MfIv~dvgaCemnvQZFe8GbOkSMTp5p1qF~UGykKrws7Dtka7krTsBEuL18Xc1E4bnfAcinb0RBemJMyR6YcQXcMHRl28FGhPZxyvSXXUh8G-~BFfGPgvhzqjYQF0aoBao51grD~bTp5GzG-BrhFBMBasLQbpBx3k~75~HiuISq7ACGTxL5X49M7YXXAyj4E4icubmT~Q92etZ1SConyQNjKkn9HlCh-ItkiVReFixyH-vdyaE3FFyQ9jLv5zxzZ7HJzP2KOHMpm0~xKcYZ0YrDxeS9X3ghBw~JSzhdtBE-Yk5Xpqzaq9bWOp9eUq-gstayhZOO9f-ldxFDc6Q__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/6d10bc05-f424-4edc-9d11-19f19078a87f/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvNmQxMGJjMDUtZjQyNC00ZWRjLTlkMTEtMTlmMTkwNzhhODdmL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjAyMjcyMDB9fX1dfQ__&Signature=wFjwS7FEPkFQs1h~FuQwoLNR69EHCPd6JS79MB7I~DRvaV5X34w5-YLb-Vkf4Wff8OQl1sb-lVSGuz4nkpta8iSfW4YywotK-M4Ck5o5S5hCjum2YM~s9faOuv-cqFS-xBsfESR9QKZcu~uTa~IWBgTUv-d-xDorBKXsFvXv~YIzY6IbM52wldGNzrNuTudA5h4Ad06ZDBsP2bpo5bAPHhpRP~FtwO97Sz6eefgaiuFrb3yRX-b9qsICvmktdQRjzUZUC1o91iDOFvcJd4g7Mi~DlwbtFyW4F75Qf8aHxaN2js51LTSxoqOw5BElipVhuyIGkJ~XJvXkG1qvzpbEoQ__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "mode": "image_to_model",
+    "quad_enabled": true,
+    "model_type": "white_model",
+    "model_version": "v3.0-20250812"
+  },
+  {
+    "task_id": "a60573da-18e1-4948-9554-e3c27cd0f590",
+    "timestamp": "2025-10-11T16:38:56.205571",
+    "status": "success",
+    "output": {
+      "pbr_model": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/a60573da-18e1-4948-9554-e3c27cd0f590/tripo_pbr_model_a60573da-18e1-4948-9554-e3c27cd0f590.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvYTYwNTczZGEtMThlMS00OTQ4LTk1NTQtZTNjMjdjZDBmNTkwL3RyaXBvX3Bicl9tb2RlbF9hNjA1NzNkYS0xOGUxLTQ5NDgtOTU1NC1lM2MyN2NkMGY1OTAuZ2xiIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzYwMjI3MjAwfX19XX0_&Signature=XdRXn15u~YI-AhlnQPnz4n1lMWgh4FaKr-ijaDy7H~D1TlVXAKCd~EwtbE0I2qnDNKaFnO8cRXgu4vosqRX9qiJmkmYYMAFERGrtljGkAT8QXSQvS2Nfs8gEpKuNNaBnErVqe5ykjWIOpotxjptbJrrBk-4yFVUTIPRonKH2O2TLgcJ5R1SUTTiZeGQQuehPgCjjVGFr1Zx8FAf4QrS8qCHBpBhMnEEuJzKsahX6sg9bzIDFa4Hf9W31gWbr8Np-Z4ijRj8KIykM9RflcNJcpjr2nri-Gg8-YQvrUzUvSoAQsrtG2X7EfYPZnfLgNWyPpGNA8eB4f6TNaAExhn~wGA__&Key-Pair-Id=K1676C64NMVM2J",
+      "rendered_image": "https://tripo-data.rg1.data.tripo3d.com/tcli_21cd5d3c4807493282f9f1f4f342395d/20251011/a60573da-18e1-4948-9554-e3c27cd0f590/legacy_mesh.webp?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90cmlwby1kYXRhLnJnMS5kYXRhLnRyaXBvM2QuY29tL3RjbGlfMjFjZDVkM2M0ODA3NDkzMjgyZjlmMWY0ZjM0MjM5NWQvMjAyNTEwMTEvYTYwNTczZGEtMThlMS00OTQ4LTk1NTQtZTNjMjdjZDBmNTkwL2xlZ2FjeV9tZXNoLndlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjAyMjcyMDB9fX1dfQ__&Signature=FxD1l3aLN6Zg8r0Q2i7qdDFDjN6jdAbHYr7h5g1j43H3DPX6e6nU8xF~zsMO8F-av0myBvleNMe0Z8lg6YLEZd6eHuKgJ4jUVM1EQCEWeBQFQcl2YWAaNyUM-PzBENmMvCo8AQ3f9UngvuMQmcME-HMeGXdhUotv9VvLEmMAgYCPn9heGAjuFpGBRA6h8oVdjSCpdF30BqY~1TiIyRLDZX4uHeViW6OnEmg-7MKV5NamNCQjmf2t0AqPTm70EGtR897kDyYCuFa2H2mXZXK~cc1WXnfa3cH~s3vwLSJRjcrSRe1YSnmGhSa31CpMnWig0DwoDeu01IcGVnaL6SabLQ__&Key-Pair-Id=K1676C64NMVM2J"
+    },
+    "mode": "image_to_model"
+  }
+]

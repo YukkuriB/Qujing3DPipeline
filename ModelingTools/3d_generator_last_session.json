@@ -1,0 +1,17 @@
+{
+  "mode": "image_to_model",
+  "model_version": "v3.1-20260211",
+  "prompt": "",
+  "negative_prompt": "low quality, blurry",
+  "model_type": "white_model",
+  "quad": false,
+  "geometry_quality": "detailed",
+  "face_limit": "",
+  "texture_alignment": "original_image",
+  "auto_size": false,
+  "auto_convert": false,
+  "convert_format": "GLTF",
+  "convert_quad": false,
+  "convert_flatten": false,
+  "convert_pivot": false
+}

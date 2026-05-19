@@ -1,0 +1,42 @@
+{
+  "projects": [
+    "LLQ",
+    "RPG",
+    "FPS",
+    "MMO",
+    "RTS"
+  ],
+  "asset_types": {
+    "CH": "Characters",
+    "EN": "Environment",
+    "PR": "Props",
+    "WE": "Weapons",
+    "EQ": "Equipment",
+    "GP": "Gameplay",
+    "FX": "FX"
+  },
+  "folder_structure": [
+    "01_Concepts",
+    "02_HighPoly",
+    "03_LowPoly",
+    "04_UV",
+    "05_Tex",
+    "06_Archive"
+  ],
+  "default_base_path": "Assets",
+  "last_inputs": {
+    "project": "LLQ",
+    "asset_type": "EN",
+    "asset_name": "ArchitecturalElements_A",
+    "variant": "",
+    "base_path": "E:\\Project\\0Temp\\Modeling\\LLQ",
+    "asset_series": "Tutorial"
+  },
+  "asset_series": [
+    "Bamboo",
+    "Test",
+    "Enemy",
+    "Tutorial"
+  ],
+  "unity_import_path": "E:\\Project\\250715 龙龙强Final\\LLQ_Project\\LLQ\\Assets\\ArtResources\\Models"
+}

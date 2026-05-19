@@ -1,0 +1,65 @@
+[
+  {
+    "id": "3c76fa05-5952-4f9b-ba68-8cb8de04b6c9",
+    "index": 1,
+    "file_path": "C:/Users/WIN10/OneDrive/Tools/Script/py工具/3D管线/02AssetManager.py",
+    "file_name": "02AssetManager.py",
+    "note": "目录创建"
+  },
+  {
+    "id": "e2fd6499-1814-4663-b1d9-e17398af32dc",
+    "index": 2,
+    "file_path": "C:/Users/WIN10/OneDrive/Tools/Script/py工具/3D管线/03ImageGenerator.py",
+    "file_name": "03ImageGenerator.py",
+    "note": "图像生成"
+  },
+  {
+    "id": "977427fa-349f-45f4-8567-38b86756de48",
+    "index": 3,
+    "file_path": "C:/Users/WIN10/OneDrive/Tools/Script/py工具/3D管线/043DGenerator.py",
+    "file_name": "043DGenerator.py",
+    "note": "3D生成"
+  },
+  {
+    "id": "479e3cc9-1e31-45f2-8bd4-41391afb4caa",
+    "index": 4,
+    "file_path": "C:/Users/WIN10/OneDrive/Tools/Script/py工具/3D管线/05AutoUnwrap.py",
+    "file_name": "05AutoUnwrap.py",
+    "note": "自动UV"
+  },
+  {
+    "id": "08dc67b7-059b-4b50-b0f2-f69d81ae922a",
+    "index": 5,
+    "file_path": "C:/Users/WIN10/OneDrive/Tools/Script/py工具/3D管线/04A_GLBConvertObj.py",
+    "file_name": "04A_GLBConvertObj.py",
+    "note": "GLB转换"
+  },
+  {
+    "id": "4abc600f-9b20-4d80-b40c-c19240c5ecea",
+    "index": 6,
+    "file_path": "C:/Users/WIN10/OneDrive/Tools/Script/py工具/3D管线/05AutoUnwrap.py",
+    "file_name": "05AutoUnwrap.py",
+    "note": "自动UV"
+  },
+  {
+    "id": "eb7216dd-bf02-4c14-8c10-a6b99e0b5968",
+    "index": 7,
+    "file_path": "C:/Users/WIN10/OneDrive/Tools/Script/py工具/3D管线/06AutoBaker.py",
+    "file_name": "06AutoBaker.py",
+    "note": "自动烘焙"
+  },
+  {
+    "id": "71552eba-6ece-4886-b6d5-d781ecb44de1",
+    "index": 8,
+    "file_path": "C:/Users/WIN10/OneDrive/Tools/Script/py工具/3D管线/07_AiTextureing.py",
+    "file_name": "07_AiTextureing.py",
+    "note": "AI生成贴图+PBR"
+  },
+  {
+    "id": "3a6eed73-16b1-495f-ae94-c4ee9db28867",
+    "index": 9,
+    "file_path": "C:/Users/WIN10/OneDrive/Tools/Script/py工具/3D管线/08_TextureOptimize.py",
+    "file_name": "08_TextureOptimize.py",
+    "note": "贴图整合"
+  }
+]
